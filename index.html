@@ -1,608 +1,256 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MD. Nazmul Hossan Talukder Fahim | Portfolio</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        dark: {
-                            900: '#0a0f1d',
-                            800: '#111827',
-                            700: '#1f2937',
-                            600: '#374151',
-                        },
-                        accent: {
-                            primary: '#3b82f6',
-                            secondary: '#8b5cf6',
-                            neon: '#06b6d4'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        .glass-card {
-            background: rgba(31, 41, 55, 0.5);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MD. Nazmul Hossan Talukder Fahim | Portfolio</title>
+<meta name="description" content="Portfolio of MD. Nazmul Hossan Talukder Fahim, B.Sc. EEE undergraduate at IIUC: DSP, power systems, circuit simulation and hardware projects.">
+<meta name="theme-color" content="#0d2b22">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MD. Nazmul Hossan Talukder Fahim | EEE Portfolio">
+<meta property="og:description" content="Shaping Signals, Powering Systems, Building Solutions — B.Sc. EEE undergraduate at IIUC.">
+<meta property="og:image" content="Picsart_26-04-09_15-19-53-458.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2b22'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23e0a04f' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23e0a04f'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+:root{--bg:#0d2b22;--bg2:#09201a;--ln:#27493c;--tx:#eaf2ec;--mu:#9fb8aa;--cu:#e0a04f;--d:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;--b:'Public Sans',system-ui,sans-serif}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.65 var(--b);-webkit-font-smoothing:antialiased}
+::selection{background:var(--cu);color:var(--bg)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cu);outline-offset:3px}
+img{display:block;max-width:100%}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.02}
+.hd{position:fixed;inset:0 0 auto;z-index:20;background:rgba(13,43,34,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+.nv{display:flex;align-items:center;justify-content:space-between;height:68px}
+.lg{font:800 25px var(--d);letter-spacing:.02em}
+#nav{display:flex;align-items:center;gap:28px;font-size:14px;color:var(--mu)}
+#nav a:not(.bt):hover{color:var(--tx)}
+#nav .bt{padding:9px 18px;font-size:14px}
+#mb{display:none;background:none;border:0;color:var(--tx);font-size:22px;cursor:pointer;padding:6px}
+.bt{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border:1px solid var(--cu);border-radius:999px;color:var(--cu);font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.bt:hover{background:var(--cu);color:var(--bg)}
+.bt.f{background:var(--cu);color:var(--bg)}
+.bt.f:hover{background:#f0b868}
+.hero{position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center;padding:130px 0 80px;border:0}
+.tr{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tr path{fill:none;stroke:var(--ln);stroke-width:3;stroke-linejoin:round}
+.tr circle{fill:var(--bg);stroke:var(--ln);stroke-width:3}
+.tr .pl{stroke:var(--cu);stroke-dasharray:60 1000;stroke-dashoffset:60;animation:run 4.8s ease-in-out .5s infinite}
+@keyframes run{0%{stroke-dashoffset:60}65%,100%{stroke-dashoffset:-1000}}
+.hg{position:relative;display:grid;grid-template-columns:1.5fr .5fr;gap:64px;align-items:center}
+.st{color:var(--cu);font-weight:600;font-size:15px;margin-bottom:16px;letter-spacing:.02em}
+h1{font-size:clamp(52px,8.6vw,112px);line-height:.92;font-weight:800}
+.tag{font:700 clamp(20px,2.4vw,28px)/1.2 var(--d);color:var(--tx);letter-spacing:.03em;margin-top:18px}
+.lead{max-width:56ch;color:var(--mu);font-size:18px;margin:18px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.inf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 24px;margin-top:48px;border-top:1px solid var(--ln)}
+.inf div{padding-top:16px;font-size:14px;color:var(--mu)}
+.inf b{display:block;color:var(--tx);font-weight:600}
+.soc{display:flex;gap:10px;margin-top:28px}
+.soc a{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--ln);border-radius:50%;color:var(--mu);transition:.2s}
+.soc a:hover{background:var(--cu);border-color:var(--cu);color:var(--bg)}
+.ph{justify-self:end;width:min(100%,330px);padding:14px;border:2px solid var(--cu);border-radius:22px;background-color:var(--bg);background-image:radial-gradient(circle at 9px 9px,var(--bg2) 3.5px,transparent 4.5px),radial-gradient(circle at calc(100% - 9px) 9px,var(--bg2) 3.5px,transparent 4.5px),radial-gradient(circle at 9px calc(100% - 9px),var(--bg2) 3.5px,transparent 4.5px),radial-gradient(circle at calc(100% - 9px) calc(100% - 9px),var(--bg2) 3.5px,transparent 4.5px)}
+.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:10px}
+section{padding:104px 0;border-top:1px solid var(--ln)}
+.alt{background:var(--bg2)}
+.sc{display:grid;grid-template-columns:minmax(220px,.8fr) 3fr;gap:56px}
+.sc>h2{font-size:clamp(38px,4.4vw,58px);position:sticky;top:100px;align-self:start}
+.sc>div>p.in{color:var(--mu);margin-bottom:28px}
+.vs>div{padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid var(--ln)}
+.vs>div:last-child{padding:0;margin:0;border:0}
+.vs h3{font-size:34px;margin-bottom:12px}
+.vs p,.pr p,.ld p{color:var(--mu);max-width:62ch}
+.tl{list-style:none;padding:0 0 0 38px;position:relative}
+.tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:3px;background:var(--cu);opacity:.5}
+.tl li{position:relative;padding-bottom:36px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-38px;top:5px;width:21px;height:21px;border-radius:50%;background:var(--bg);border:3px solid var(--cu)}
+.tl small{display:block;color:var(--mu);font-size:14px}
+.tl h3{font-size:32px;margin:2px 0 4px}
+.tl .hl h3{font-size:46px}
+.tl p{color:var(--mu)}
+.bom{border-top:1px solid var(--ln)}
+.bom div{display:grid;grid-template-columns:minmax(170px,.6fr) 2fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--ln)}
+.bom dt{font:700 30px/1.1 var(--d)}
+.bom dd{font-size:17px;color:var(--mu);align-self:center}
+.pj{border-top:1px solid var(--ln)}
+.pr{display:grid;grid-template-columns:1fr 1.4fr;gap:12px 48px;padding:38px 0;border-bottom:1px solid var(--ln)}
+.cat{color:var(--cu);font-size:14px;font-weight:600;margin-bottom:6px}
+.pr h3{font-size:36px}
+.tools{margin-top:14px;font-size:14px;color:var(--tx)}
+.pdf{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-weight:600;font-size:14px;color:var(--cu);border-bottom:1px solid transparent}
+.pdf:hover{border-color:var(--cu)}
+.ld>div{border-left:3px solid var(--cu);padding-left:24px}
+.ld>div+div{margin-top:40px}
+.ld small{color:var(--mu);font-size:14px}
+.ld h3{font-size:38px;margin:2px 0 4px}
+.or{color:var(--cu);font-weight:600;margin-bottom:10px}
+.big{font-size:clamp(48px,8.4vw,112px);line-height:.95;max-width:14ch}
+.cn p{color:var(--mu);max-width:56ch;font-size:18px;margin-top:24px}
+.mail{display:inline-block;margin:32px 0 28px;font:700 clamp(26px,5vw,58px)/1.1 var(--d);color:var(--cu);border-bottom:3px solid currentColor;word-break:break-all}
+.mail:hover{color:#f0b868}
+footer{padding:28px 0 40px;color:var(--mu);font-size:13px;border-top:1px solid var(--ln)}
+@media(max-width:900px){.hg{grid-template-columns:1fr;gap:40px}.ph{order:-1;justify-self:start;width:min(100%,270px)}.sc{grid-template-columns:1fr;gap:32px}.sc>h2{position:static}.pr{grid-template-columns:1fr}.bom div{grid-template-columns:1fr;gap:6px}}
+@media(max-width:760px){#mb{display:block}#nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:22px 28px;background:var(--bg2);border-bottom:1px solid var(--ln)}#nav.open{display:flex}section{padding:80px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tr .pl{animation:none}*{transition:none!important}}
+</style>
 </head>
-<body class="bg-dark-900 text-gray-100 selection:bg-accent-primary selection:text-white">
+<body>
 
-    <!-- Header / Navigation -->
-    <header class="fixed top-0 left-0 right-0 z-50 glass-card border-b border-gray-800">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="#home" class="text-xl font-extrabold bg-gradient-to-r from-blue-400 via-indigo-400 to-cyan-400 bg-clip-text text-transparent">
-                Fahim.Talukder
-            </a>
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
-                <a href="#about" class="text-gray-300 hover:text-accent-primary transition-colors">Vision</a>
-                <a href="#education" class="text-gray-300 hover:text-accent-primary transition-colors">Education</a>
-                <a href="#skills" class="text-gray-300 hover:text-accent-primary transition-colors">Skills</a>
-                <a href="#projects" class="text-gray-300 hover:text-accent-primary transition-colors">Projects</a>
-                <a href="#leadership" class="text-gray-300 hover:text-accent-primary transition-colors">Leadership</a>
-                <a href="#contact" class="px-4 py-2 rounded-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white font-semibold hover:opacity-90 transition-opacity">Let's Connect</a>
-            </nav>
-            <button id="menu-btn" class="md:hidden text-2xl text-gray-300 focus:outline-none">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-        </div>
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden glass-card border-b border-gray-800 px-6 py-4 space-y-3">
-            <a href="#about" class="block text-gray-300 hover:text-accent-primary">Vision</a>
-            <a href="#education" class="block text-gray-300 hover:text-accent-primary">Education</a>
-            <a href="#skills" class="block text-gray-300 hover:text-accent-primary">Skills</a>
-            <a href="#projects" class="block text-gray-300 hover:text-accent-primary">Projects</a>
-            <a href="#leadership" class="block text-gray-300 hover:text-accent-primary">Leadership</a>
-            <a href="#contact" class="block text-accent-primary font-semibold">Let's Connect</a>
-        </div>
-    </header>
+<header class="hd" id="hd">
+<div class="w nv">
+<a href="#home" class="lg">Fahim Talukder</a>
+<nav id="nav" aria-label="Main">
+<a href="#about">Vision</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a>
+<a href="#contact" class="bt f">Let's Connect</a>
+</nav>
+<button id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+</div>
+</header>
 
-    <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center justify-center relative pt-24 pb-12 overflow-hidden">
-        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-600/10 rounded-full blur-3xl pointer-events-none"></div>
+<main>
+<section id="home" class="hero">
+<svg class="tr" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<path d="M0 640H260L340 720H700L760 660H1100L1180 580H1440"/>
+<path d="M1440 140H1180L1100 220H900L840 160H600"/>
+<path d="M0 200H120L200 120H420"/>
+<path d="M1440 440H1300L1260 400H1180"/>
+<circle cx="600" cy="160" r="10"/><circle cx="420" cy="120" r="10"/><circle cx="1180" cy="400" r="10"/><circle cx="700" cy="720" r="10"/>
+<path class="pl" pathLength="1000" d="M0 640H260L340 720H700L760 660H1100L1180 580H1440"/>
+</svg>
+<div class="w hg">
+<div>
+<p class="st">B.Sc. EEE undergraduate at IIUC</p>
+<h1>Hi, I'm MD. Nazmul Hossan Talukder Fahim</h1>
+<p class="tag">Shaping Signals, Powering Systems, Building Solutions</p>
+<p class="lead">An ambitious Electrical &amp; Electronic Engineering student driven by a passion for solving complex technical challenges, building innovative systems, and transforming theoretical knowledge into impactful real-world applications.</p>
+<div class="cta">
+<a href="#projects" class="bt f">Explore projects <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+<a href="#contact" class="bt">Get in touch</a>
+</div>
+<div class="inf">
+<div><b>Birthday</b>4 January</div>
+<div><b>Home</b>Chandragona, Rangunia, Chattogram, Bangladesh</div>
+<div><b>Currently in</b>Bahaddarhat, Chandgaon, Chattogram, Bangladesh</div>
+</div>
+<div class="soc">
+<a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+<a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+<a href="https://www.instagram.com/fahimtalukder06" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+<a href="https://github.com/talukderfahim" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+</div>
+</div>
+<div class="ph"><img src="Picsart_26-04-09_15-19-53-458.jpg" alt="MD. Nazmul Hossan Talukder Fahim" width="600" height="800" fetchpriority="high"></div>
+</div>
+</section>
 
-        <div class="max-w-5xl mx-auto px-6 text-center relative z-10 w-full">
-            
-            <!-- Vertical Pill / Oval Profile Photo -->
-            <div class="relative w-64 h-[22rem] mx-auto mb-8 group">
-                <div class="absolute inset-0 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-[6rem] blur-xl opacity-40 group-hover:opacity-70 transition-opacity duration-300"></div>
-                <img src="Picsart_26-04-09_15-19-53-458.jpg" alt="MD. Nazmul Hossan Talukder Fahim" class="relative w-full h-full object-cover rounded-[6rem] border-4 border-dark-900 shadow-2xl">
-            </div>
+<section id="about" class="alt">
+<div class="w sc">
+<h2>Engineering mindset &amp; technical perspective</h2>
+<div class="vs">
+<div><h3>The intersection of theory and simulation</h3><p>True engineering excellence requires bridging rigorous mathematical formulation with empirical validation through simulation. Whether evaluating signal integrity in discrete-time processing or load flows in power systems, my approach is grounded in first principles, systematic debugging, and computational precision.</p></div>
+<div><h3>Computational methodology</h3><p>Modern engineering cannot rely on paper calculations alone. By combining Python scripting with industry-standard EDA software like LTspice, NI Multisim, Proteus, and PowerWorld, I build verifiable simulation environments that mirror real-world physical dynamics.</p></div>
+<div><h3>Sustainable infrastructure &amp; innovation</h3><p>I envision a future where electrical engineering innovations directly optimize power grid efficiency, enhance biomedical diagnostics, and streamline hardware automation. Technology is most powerful when it solves tangible operational challenges with elegance and reliability.</p></div>
+</div>
+</div>
+</section>
 
-            <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full glass-card border border-blue-500/30 text-blue-400 text-xs font-semibold mb-6 uppercase tracking-wider">
-                <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
-                B.Sc. EEE Undergrad • IIUC
-            </div>
-            
-            <!-- Responsive Heading -->
-            <h1 class="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 leading-tight px-2">
-                Hi, I'm <span class="bg-gradient-to-r from-blue-400 via-indigo-400 to-cyan-400 bg-clip-text text-transparent">MD. Nazmul Hossan Talukder Fahim</span>
-            </h1>
+<section id="education">
+<div class="w sc">
+<h2>Educational journey</h2>
+<ol class="tl">
+<li class="hl"><small>Undergraduate</small><h3>International Islamic University Chittagong</h3><p>B.Sc. in Electrical and Electronic Engineering (EEE)</p><small>Expected graduation: 2027</small></li>
+<li><small>Higher secondary</small><h3>Rangunia Government College</h3><p>Science Group</p></li>
+<li><small>Secondary education</small><h3>Rangunia Public School and College</h3></li>
+<li><small>Secondary education</small><h3>Chittagong Engineering University School and College</h3></li>
+<li><small>Primary education</small><h3>J. C. Das Govt. Primary School</h3></li>
+</ol>
+</div>
+</section>
 
-            <p class="text-base sm:text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed px-4">
-                An ambitious Electrical & Electronic Engineering student driven by a passion for solving complex technical challenges, building innovative systems, and transforming theoretical knowledge into impactful real-world applications.
-            </p>
+<section id="skills" class="alt">
+<div class="w sc">
+<h2>Engineering &amp; technical skills</h2>
+<dl class="bom">
+<div><dt>Simulation &amp; EDA</dt><dd>NI Multisim, LTspice, Proteus, PowerWorld, Cadence, Materials Studio</dd></div>
+<div><dt>Programming</dt><dd>Python, MATLAB, MikroC, LaTeX</dd></div>
+<div><dt>Design &amp; hardware</dt><dd>AutoCAD, KiCad, Microcontrollers</dd></div>
+</dl>
+</div>
+</section>
 
-            <div class="flex flex-wrap justify-center gap-4">
-                <a href="#projects" class="px-8 py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-bold transition-all shadow-lg shadow-blue-600/30 flex items-center space-x-2">
-                    <span>Explore Projects</span>
-                    <i class="fa-solid fa-arrow-down text-sm"></i>
-                </a>
-                <a href="#contact" class="px-8 py-3.5 rounded-full glass-card hover:bg-gray-800 text-gray-200 font-bold transition-all border border-gray-700">
-                    Get in Touch
-                </a>
-            </div>
+<section id="projects">
+<div class="w sc">
+<h2>Complex engineering projects &amp; works</h2>
+<div>
+<p class="in">Featured engineering projects, Python simulations, hardware prototypes, and research presentations.</p>
+<div class="pj">
 
-            <!-- Basic Info Bar with Full Addresses -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto mt-12 text-sm text-gray-300">
-                <div class="glass-card py-4 px-4 rounded-xl flex items-center justify-center space-x-3 border-gray-700/50">
-                    <i class="fa-solid fa-cake-candles text-blue-400 text-lg"></i>
-                    <span>4 January</span>
-                </div>
-                <div class="glass-card py-4 px-4 rounded-xl flex items-center justify-center space-x-3 border-gray-700/50">
-                    <i class="fa-solid fa-house text-indigo-400 text-lg"></i>
-                    <span class="text-xs sm:text-sm text-left">Chandragona, Rangunia, Chattogram, Bangladesh</span>
-                </div>
-                <div class="glass-card py-4 px-4 rounded-xl flex items-center justify-center space-x-3 border-gray-700/50">
-                    <i class="fa-solid fa-location-dot text-cyan-400 text-lg"></i>
-                    <span class="text-xs sm:text-sm text-left">Bahaddarhat, Chandgoan, Chattogram, Bangladesh</span>
-                </div>
-            </div>
+<article class="pr"><div><p class="cat">Biomedical DSP</p><h3>ECG Noise Removal &amp; Pulse Rate Estimation</h3></div><div><p>Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.</p><p class="tools">Python, PyWavelets, SciPy</p><a class="pdf" href="open%20ended%20lab%20DSP.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-            <!-- Social Icons Bar -->
-            <div class="flex justify-center space-x-6 mt-12 text-xl text-gray-400">
-                <a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" class="hover:text-blue-500 transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/fahimtalukder06?stkn=MTQyeWxhdndjNnBvbA==" target="_blank" class="hover:text-pink-500 transition-colors"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://github.com/talukderfahim" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
-            </div>
-        </div>
-    </section>
+<article class="pr"><div><p class="cat">DSP sessional</p><h3>Speech Enhancement via Spectral Subtraction</h3></div><div><p>Multi-stage DSP pipeline combining custom FIR bandpass filtering, STFT spectral subtraction, and IIR smoothing to suppress stationary background noise from recorded voice.</p><p class="tools">Python, STFT, FIR/IIR</p><a class="pdf" href="ReportNoiseCancellation.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-    <!-- Vision & Philosophy Section -->
-    <section id="about" class="py-24 bg-dark-800/50 relative">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <span class="text-accent-primary font-semibold tracking-wider text-sm uppercase">Vision & Philosophy</span>
-                <h2 class="text-3xl md:text-4xl font-bold mb-3 mt-2">Engineering Mindset & Technical Perspective</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div class="glass-card p-8 rounded-3xl border border-gray-700/50 hover:border-blue-500/50 transition-all">
-                    <h3 class="text-xl font-bold text-gray-100 mb-4 flex items-center space-x-3">
-                        <i class="fa-solid fa-compass text-blue-400"></i>
-                        <span>The Intersection of Theory and Simulation</span>
-                    </h3>
-                    <p class="text-gray-300 leading-relaxed text-sm">
-                        True engineering excellence requires bridging rigorous mathematical formulation with empirical validation through simulation. Whether evaluating signal integrity in discrete-time processing or load flows in power systems, my approach is grounded in first principles, systematic debugging, and computational precision.
-                    </p>
-                </div>
-                <div class="glass-card p-8 rounded-3xl border border-gray-700/50 hover:border-indigo-500/50 transition-all">
-                    <h3 class="text-xl font-bold text-gray-100 mb-4 flex items-center space-x-3">
-                        <i class="fa-solid fa-laptop-code text-indigo-400"></i>
-                        <span>Computational Methodology</span>
-                    </h3>
-                    <p class="text-gray-300 leading-relaxed text-sm">
-                        Modern engineering cannot rely on paper calculations alone. By combining Python scripting with industry-standard EDA software like LTspice, NI Multisim, Proteus, and PowerWorld, I build verifiable simulation environments that mirror real-world physical dynamics.
-                    </p>
-                </div>
-                <div class="glass-card p-8 rounded-3xl border border-gray-700/50 md:col-span-2 hover:border-cyan-500/50 transition-all">
-                    <h3 class="text-xl font-bold text-gray-100 mb-4 flex items-center space-x-3">
-                        <i class="fa-solid fa-lightbulb text-cyan-400"></i>
-                        <span>Sustainable Infrastructure & Innovation</span>
-                    </h3>
-                    <p class="text-gray-300 leading-relaxed text-sm">
-                        I envision a future where electrical engineering innovations directly optimize power grid efficiency, enhance biomedical diagnostics, and streamline hardware automation. Technology is most powerful when it solves tangible operational challenges with elegance and reliability.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
+<article class="pr"><div><p class="cat">Communication systems</p><h3>End-to-End BPSK System Simulation</h3></div><div><p>Modeled a complete BPSK digital communication link over an AWGN channel in Python, validating simulated Bit Error Rates against theoretical complementary error functions.</p><p class="tools">Python, AWGN channel, BER analysis</p><a class="pdf" href="Project%203602%20F.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-    <!-- Education Section -->
-    <section id="education" class="py-24 relative">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-3">Educational Journey</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- University -->
-                <div class="glass-card p-8 rounded-3xl border border-blue-500/30 relative overflow-hidden group hover:border-blue-500 transition-all lg:col-span-3 md:col-span-2">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-bl-full pointer-events-none"></div>
-                    <div class="text-blue-400 text-3xl mb-4"><i class="fa-solid fa-university"></i></div>
-                    <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Undergraduate</span>
-                    <h3 class="text-xl font-bold text-gray-100 mt-1 mb-2">International Islamic University Chittagong</h3>
-                    <p class="text-gray-300 font-medium text-sm mb-1">B.Sc. in Electrical and Electronic Engineering (EEE)</p>
-                    <p class="text-gray-400 text-xs">Expected Graduation: 2027</p>
-                </div>
-                <!-- College -->
-                <div class="glass-card p-6 rounded-3xl border border-gray-700/50 relative overflow-hidden group hover:border-indigo-500 transition-all">
-                    <div class="text-indigo-400 text-2xl mb-3"><i class="fa-solid fa-school"></i></div>
-                    <span class="text-xs font-semibold text-indigo-400 uppercase tracking-wider">Higher Secondary</span>
-                    <h3 class="text-lg font-bold text-gray-100 mt-1 mb-1">Rangunia Government College</h3>
-                    <p class="text-gray-400 text-sm">Science Group</p>
-                </div>
-                <!-- School 1 -->
-                <div class="glass-card p-6 rounded-3xl border border-gray-700/50 relative overflow-hidden group hover:border-cyan-500 transition-all">
-                    <div class="text-cyan-400 text-2xl mb-3"><i class="fa-solid fa-book-open"></i></div>
-                    <span class="text-xs font-semibold text-cyan-400 uppercase tracking-wider">Secondary Education</span>
-                    <h3 class="text-lg font-bold text-gray-100 mt-1 mb-1">Rangunia Public School and College</h3>
-                </div>
-                <!-- School 2 -->
-                <div class="glass-card p-6 rounded-3xl border border-gray-700/50 relative overflow-hidden group hover:border-teal-500 transition-all">
-                    <div class="text-teal-400 text-2xl mb-3"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <span class="text-xs font-semibold text-teal-400 uppercase tracking-wider">Secondary Education</span>
-                    <h3 class="text-lg font-bold text-gray-100 mt-1 mb-1">Chittagong Engineering University School and College</h3>
-                </div>
-                <!-- Primary School -->
-                <div class="glass-card p-6 rounded-3xl border border-gray-700/50 relative overflow-hidden group hover:border-amber-500 transition-all md:col-span-2 lg:col-span-3">
-                    <div class="text-amber-400 text-2xl mb-3"><i class="fa-solid fa-child"></i></div>
-                    <span class="text-xs font-semibold text-amber-400 uppercase tracking-wider">Primary Education</span>
-                    <h3 class="text-lg font-bold text-gray-100 mt-1 mb-1">J. C. Das Govt. Primary School</h3>
-                </div>
-            </div>
-        </div>
-    </section>
+<article class="pr"><div><p class="cat">Power system</p><h3>IEEE 5-Bus Load Flow Analysis</h3></div><div><p>Evaluated steady-state behavior, bus voltage profiles, transmission line losses, and reactive power stability on an IEEE 5-bus network using PowerWorld Simulator.</p><p class="tools">PowerWorld, Newton-Raphson, MATLAB</p><a class="pdf" href="ProjectReport.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-    <!-- Skills Section -->
-    <section id="skills" class="py-24 bg-dark-800/50">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-3">Engineering & Technical Skills</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-brands fa-python text-3xl text-blue-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">Python</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-square-root-variable text-3xl text-orange-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">MATLAB</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-microchip text-3xl text-indigo-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">NI Multisim</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-bolt text-3xl text-yellow-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">LTspice</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-pen-ruler text-3xl text-red-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">AutoCAD</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-diagram-project text-3xl text-cyan-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">Proteus</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-network-wired text-3xl text-green-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">PowerWorld</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-cubes text-3xl text-purple-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">Cadence</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-atom text-3xl text-teal-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">Materials Studio</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-code text-3xl text-pink-400 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">MikroC</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-cpu text-3xl text-blue-300 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">Microcontrollers</span>
-                </div>
-                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center justify-center hover:border-blue-500 transition-all group">
-                    <i class="fa-solid fa-sliders text-3xl text-indigo-300 mb-3 group-hover:scale-110 transition-transform"></i>
-                    <span class="font-semibold text-sm text-gray-200">Kicad</span>
-                </div>
-            </div>
-        </div>
-    </section>
+<article class="pr"><div><p class="cat">Civil engineering</p><h3>6-Story Building AutoCAD Design &amp; Cost Budget</h3></div><div><p>Calculated Mouza map area, designed a 4-bed floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a 6-story building.</p><p class="tools">AutoCAD, floor planning, cost estimation</p><a class="pdf" href="CE%20PROJECT%20BY%20GROUP%207.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-    <!-- Projects Section -->
-    <section id="projects" class="py-24 relative">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-3">Complex Engineering Projects & Works</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-                <p class="text-gray-400 mt-4 max-w-xl mx-auto text-sm">Featured engineering projects, Python simulations, hardware prototypes, and research presentations.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Project 1: ECG Signal Processing -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-rose-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-rose-500/10 text-rose-400 text-xs font-semibold">Biomedical DSP</span>
-                                <i class="fa-solid fa-heart-pulse text-rose-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">ECG Noise Removal & Pulse Rate Estimation</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.
-                            </p>
-                            <a href="open%20ended%20lab%20DSP.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Python</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">PyWavelets</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">SciPy</span>
-                        </div>
-                    </div>
-                </div>
+<article class="pr"><div><p class="cat">Research study</p><h3>DFT Approaches for Hydrogen Storage in Graphene</h3></div><div><p>Evaluated Density Functional Theory (DFT) transition metal decoration and vacancy doping on graphene (DVG-4-Ti) for optimal ambient hydrogen storage.</p><p class="tools">DFT analysis, Materials Studio, research review</p><a class="pdf" href="ET233053%20Presentation%20Slide.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-                <!-- Project 2: Speech Enhancement -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-blue-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-semibold">DSP Sessional</span>
-                                <i class="fa-solid fa-wave-square text-blue-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">Speech Enhancement via Spectral Subtraction</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Multi-stage DSP pipeline combining custom FIR bandpass filtering, STFT spectral subtraction, and IIR smoothing to suppress stationary background noise from recorded voice.
-                            </p>
-                            <a href="ReportNoiseCancellation.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Python</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">STFT</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">FIR/IIR</span>
-                        </div>
-                    </div>
-                </div>
+<article class="pr"><div><p class="cat">Circuit simulation</p><h3>Hybrid Analog Circuit &amp; Resonance Analysis</h3></div><div><p>Analyzed transient behavior, DC operating points, AC frequency sweeps, and parametric damping factors of RLC diode networks using NI Multisim.</p><p class="tools">NI Multisim, LTspice, RLC filters</p><a class="pdf" href="EEE-3508_CEP_ET233053.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-                <!-- Project 3: BPSK Communication -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-indigo-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-semibold">Communication Sys</span>
-                                <i class="fa-solid fa-signal text-indigo-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">End-to-End BPSK System Simulation</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Modeled a complete BPSK digital communication link over an AWGN channel in Python, validating simulated Bit Error Rates against theoretical complementary error functions.
-                            </p>
-                            <a href="Project%203602%20F.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Python</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">AWGN Channel</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">BER Analysis</span>
-                        </div>
-                    </div>
-                </div>
+<article class="pr"><div><p class="cat">Hardware prototype</p><h3>Automatic Fire Extinguisher System</h3></div><div><p>Designed and prototyped an automated safety system using an IR receiver sensor, a BC547 transistor switching circuit, and a water pump for instant hazard response.</p><p class="tools">Proteus, IR sensor, hardware</p><a class="pdf" href="Project%20Report%2C%20ET233053%2C%20ET233057.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-                <!-- Project 4: Power System Load Flow -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-cyan-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-semibold">Power System</span>
-                                <i class="fa-solid fa-bolt-lightning text-cyan-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">IEEE 5-Bus Load Flow Analysis</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Evaluated steady-state behavior, bus voltage profiles, transmission line losses, and reactive power stability on an IEEE 5-bus network using PowerWorld Simulator.
-                            </p>
-                            <a href="ProjectReport.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">PowerWorld</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Newton-Raphson</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">MATLAB</span>
-                        </div>
-                    </div>
-                </div>
+<article class="pr"><div><p class="cat">Digital logic</p><h3>LED Chaser Circuit (555 Timer + 4017 IC)</h3></div><div><p>Built and simulated an astable multivibrator clock circuit (555 Timer) coupled with a CD4017 decade counter IC to achieve sequential LED chasing patterns.</p><p class="tools">NE555 timer, CD4017 IC, breadboard</p><a class="pdf" href="PROJECT-dld%20report.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
 
-                <!-- Project 5: Civil Building Design & Cost -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-emerald-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold">Civil Engineering</span>
-                                <i class="fa-solid fa-building text-emerald-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">6-Story Building AutoCAD Design & Cost Budget</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Calculated Mouza map area, designed a 4-bed floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a 6-story building.
-                            </p>
-                            <a href="CE%20PROJECT%20BY%20GROUP%207.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">AutoCAD</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Floor Planning</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Cost Estimation</span>
-                        </div>
-                    </div>
-                </div>
+</div>
+</div>
+</div>
+</section>
 
-                <!-- Project 6: DFT Graphene Research Presentation -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-yellow-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-yellow-500/10 text-yellow-400 text-xs font-semibold">Research Study</span>
-                                <i class="fa-solid fa-atom text-yellow-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">DFT Approaches for Hydrogen Storage in Graphene</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Evaluated Density Functional Theory (DFT) transition metal decoration and vacancy doping on graphene (DVG-4-Ti) for optimal ambient hydrogen storage.
-                            </p>
-                            <a href="ET233053%20Presentation%20Slide.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">DFT Analysis</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Materials Studio</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Research Review</span>
-                        </div>
-                    </div>
-                </div>
+<section id="leadership" class="alt">
+<div class="w sc">
+<h2>Leadership &amp; extracurriculars</h2>
+<div class="ld">
+<div><small>Current role</small><h3>Assistant General Secretary</h3><p class="or">Rangunia Students Forum, IIUC</p><p>Managing organizational operations, student communications, and major institutional events.</p></div>
+<div><small>Former position</small><h3>Creative Team Executive</h3><p class="or">IIUC EEE Club</p><p>Spearheaded layout design, promotional media creation, event posters, and digital graphics for departmental activities.</p></div>
+</div>
+</div>
+</section>
 
-                <!-- Project 7: Hybrid Analog Circuit Simulation -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-purple-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-purple-500/10 text-purple-400 text-xs font-semibold">Circuit Simulation</span>
-                                <i class="fa-solid fa-microchip text-purple-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">Hybrid Analog Circuit & Resonance Analysis</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Analyzed transient behavior, DC operating points, AC frequency sweeps, and parametric damping factors of RLC diode networks using NI Multisim.
-                            </p>
-                            <a href="EEE-3508_CEP_ET233053.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">NI Multisim</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">LTspice</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">RLC Filters</span>
-                        </div>
-                    </div>
-                </div>
+<section id="contact" class="cn">
+<div class="w">
+<h2 class="big">Let's connect &amp; collaborate</h2>
+<p>Whether you want to discuss power systems, digital signal processing projects, or engineering collaborations, my inbox is always open.</p>
+<a class="mail" href="mailto:fahimtalukder200@gmail.com">fahimtalukder200@gmail.com</a>
+<div class="cta"><a class="bt" href="https://wa.me/fahimtalukder06" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> @fahimtalukder06</a></div>
+<div class="soc">
+<a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+<a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+<a href="https://www.instagram.com/fahimtalukder06" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+<a href="https://github.com/talukderfahim" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+</div>
+</div>
+</section>
+</main>
 
-                <!-- Project 8: Automatic Fire Extinguisher -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-pink-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-pink-500/10 text-pink-400 text-xs font-semibold">Hardware Prototype</span>
-                                <i class="fa-solid fa-fire-extinguisher text-pink-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">Automatic Fire Extinguisher System</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Designed and prototyped an automated safety system using an IR receiver sensor, a BC547 transistor switching circuit, and a water pump for instant hazard response.
-                            </p>
-                            <a href="Project%20Report%2C%20ET233053%2C%20ET233057.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Proteus</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">IR Sensor</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Hardware</span>
-                        </div>
-                    </div>
-                </div>
+<footer><div class="w">&copy; 2026 MD. Nazmul Hossan Talukder Fahim.</div></footer>
 
-                <!-- Project 9: LED Chaser Circuit -->
-                <div class="glass-card rounded-3xl overflow-hidden border border-gray-700/50 hover:border-teal-500 transition-all flex flex-col">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 text-xs font-semibold">Digital Logic</span>
-                                <i class="fa-solid fa-lightbulb text-teal-400 text-xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-gray-100 mb-2">LED Chaser Circuit (555 Timer + 4017 IC)</h3>
-                            <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                                Built and simulated an astable multivibrator clock circuit (555 Timer) coupled with a CD4017 decade counter IC to achieve sequential LED chasing patterns.
-                            </p>
-                            <a href="PROJECT-dld%20report.pdf" target="_blank" class="inline-flex items-center space-x-2 text-sm text-blue-400 hover:text-blue-300 transition-colors mb-4">
-                                <i class="fa-solid fa-file-pdf"></i>
-                                <span>View Project PDF</span>
-                            </a>
-                        </div>
-                        <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">NE555 Timer</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">CD4017 IC</span>
-                            <span class="px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 text-xs">Breadboard</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Leadership & Involvement -->
-    <section id="leadership" class="py-24 bg-dark-800/50">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-3">Leadership & Extracurriculars</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Role 1 -->
-                <div class="glass-card p-8 rounded-3xl border border-gray-700/50 flex items-start space-x-6">
-                    <div class="p-4 rounded-2xl bg-blue-500/10 text-blue-400 text-2xl">
-                        <i class="fa-solid fa-users-rectangle"></i>
-                    </div>
-                    <div>
-                        <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Current Role</span>
-                        <h3 class="text-xl font-bold text-gray-100 mt-1 mb-2">Assistant General Secretary</h3>
-                        <p class="text-indigo-300 font-medium text-sm mb-3">Rangunia Students Forum, IIUC</p>
-                        <p class="text-gray-400 text-sm leading-relaxed">
-                            Managing organizational operations, student communications, and major institutional events.
-                        </p>
-                    </div>
-                </div>
-                <!-- Role 2 -->
-                <div class="glass-card p-8 rounded-3xl border border-gray-700/50 flex items-start space-x-6">
-                    <div class="p-4 rounded-2xl bg-cyan-500/10 text-cyan-400 text-2xl">
-                        <i class="fa-solid fa-palette"></i>
-                    </div>
-                    <div>
-                        <span class="text-xs font-semibold text-cyan-400 uppercase tracking-wider">Former Position</span>
-                        <h3 class="text-xl font-bold text-gray-100 mt-1 mb-2">Creative Team Executive</h3>
-                        <p class="text-indigo-300 font-medium text-sm mb-3">IIUC EEE Club</p>
-                        <p class="text-gray-400 text-sm leading-relaxed">
-                            Spearheaded layout design, promotional media creation, event posters, and digital graphics for departmental activities.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact / Footer Section -->
-    <section id="contact" class="py-24 relative">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <div class="glass-card p-12 rounded-3xl border border-blue-500/30 relative overflow-hidden">
-                <div class="absolute inset-0 bg-gradient-to-r from-blue-600/10 to-cyan-600/10 pointer-events-none"></div>
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Let's Connect & Collaborate</h2>
-                <p class="text-gray-300 max-w-xl mx-auto mb-8 leading-relaxed">
-                    Whether you want to discuss power systems, digital signal processing projects, or engineering collaborations, my inbox is always open.
-                </p>
-                <div class="flex flex-wrap justify-center gap-6 mb-8">
-                    <a href="mailto:fahimtalukder200@gmail.com" class="px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-all flex items-center space-x-3">
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>fahimtalukder200@gmail.com</span>
-                    </a>
-                    <a href="https://wa.me/fahimtalukder06" target="_blank" class="px-6 py-3 rounded-full glass-card hover:bg-gray-800 text-gray-200 font-semibold transition-all border border-gray-700 flex items-center space-x-3">
-                        <i class="fa-brands fa-whatsapp text-green-400"></i>
-                        <span>@fahimtalukder06</span>
-                    </a>
-                </div>
-                <div class="flex justify-center space-x-6 text-xl text-gray-400">
-                    <a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" class="hover:text-blue-500 transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="https://www.instagram.com/fahimtalukder06?stkn=MTQyeWxhdndjNnBvbA==" target="_blank" class="hover:text-pink-500 transition-colors"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://github.com/talukderfahim" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
-                </div>
-            </div>
-            <p class="text-gray-500 text-xs mt-12">&copy; 2026 MD. Nazmul Hossan Talukder Fahim.</p>
-        </div>
-    </section>
-
-    <!-- JavaScript for Mobile Menu -->
-    <script>
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-    </script>
+<script>
+const hd=document.getElementById('hd'),nav=document.getElementById('nav'),mb=document.getElementById('mb'),ic=mb.querySelector('i');
+const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu');ic.className=o?'fa-solid fa-xmark':'fa-solid fa-bars'};
+mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!hd.contains(e.target))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+</script>
 </body>
 </html>
