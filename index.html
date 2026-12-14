@@ -1,502 +1,965 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MD. Nazmul Hossan Talukder Fahim | Portfolio</title>
-<meta name="description" content="Portfolio of MD. Nazmul Hossan Talukder Fahim, B.Sc. EEE undergraduate at IIUC: DSP, power systems, circuit simulation and hardware projects.">
-<meta name="theme-color" content="#f3f0e8">
+<title>MD. Nazmul Hossan Talukder Fahim | Electrical &amp; Electronic Engineer</title>
+<meta name="description" content="Portfolio of MD. Nazmul Hossan Talukder Fahim (Fahim Talukder), B.Sc. EEE undergraduate at IIUC, Chattogram: education, skills, projects and leadership.">
+<meta name="author" content="MD. Nazmul Hossan Talukder Fahim">
+<link rel="canonical" href="https://talukderfahim.github.io/">
+<meta name="theme-color" content="#f2f3f5">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Fahim Talukder">
+<meta property="og:url" content="https://talukderfahim.github.io/">
 <meta property="og:title" content="MD. Nazmul Hossan Talukder Fahim | EEE Portfolio">
-<meta property="og:description" content="Shaping Signals, Powering Systems, Building Solutions — B.Sc. EEE undergraduate at IIUC.">
-<meta property="og:image" content="Picsart_26-04-09_15-19-53-458.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314161a'/%3E%3Cpath d='M8 36h10l5-14 7 24 6-18 4 8h16' fill='none' stroke='%23e8590c' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:description" content="Shaping Signals, Powering Systems, Building Solutions. B.Sc. EEE undergraduate at IIUC, Chattogram.">
+<meta property="og:image" content="https://talukderfahim.github.io/Picsart_26-04-09_15-19-53-458.jpg">
+<meta property="og:image:alt" content="Portrait of MD. Nazmul Hossan Talukder Fahim">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232554d6'/%3E%3Crect x='10' y='6' width='12' height='20' rx='1.5' fill='%23fff'/%3E%3Ccircle cx='16' cy='6' r='2.2' fill='%232554d6'/%3E%3Cg fill='%23fff'%3E%3Crect x='6.5' y='9.5' width='3.5' height='2.2'/%3E%3Crect x='6.5' y='14.9' width='3.5' height='2.2'/%3E%3Crect x='6.5' y='20.3' width='3.5' height='2.2'/%3E%3Crect x='22' y='9.5' width='3.5' height='2.2'/%3E%3Crect x='22' y='14.9' width='3.5' height='2.2'/%3E%3Crect x='22' y='20.3' width='3.5' height='2.2'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "MD. Nazmul Hossan Talukder Fahim",
+  "alternateName": "Fahim Talukder",
+  "url": "https://talukderfahim.github.io/",
+  "image": "https://talukderfahim.github.io/Picsart_26-04-09_15-19-53-458.jpg",
+  "email": "mailto:fahimtalukder200@gmail.com",
+  "jobTitle": "B.Sc. Electrical and Electronic Engineering undergraduate",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "International Islamic University Chittagong"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Chattogram", "addressCountry": "BD"},
+  "sameAs": [
+    "https://www.linkedin.com/in/fahimtalukder06",
+    "https://github.com/talukderfahim",
+    "https://www.facebook.com/share/19kDg2MuKD/",
+    "https://www.instagram.com/fahimtalukder06"
+  ]
+}
+</script>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+/* ==========================================================================
+   Fahim Talukder - engineer datasheet "NHTF"
+   A contents sidebar plus datasheet pages (.sheet), one per section. The
+   script at the end shows one page at a time; without it every page shows.
+   Colours, fonts and spacing live in :root below.
+   ========================================================================== */
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* smooth scrolling starts after load, so links like /#projects land in the right place */
+html.smooth{scroll-behavior:smooth}
 :root{
-  --paper:#f3f0e8;--paper2:#ebe7dc;--card:#faf8f3;--ink:#14161a;--mu:#5b5f66;--ln:#d6cfbf;--ln2:#bdb4a1;
-  --acc:#e8590c;--acc2:#c2410c;--scope:#101418;--trace:#ff8a3d;--trace2:#7fb4ff;
-  --h:'IBM Plex Sans Condensed','Arial Narrow',sans-serif;--b:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace
+  --bg:#f2f3f5;--paper:#fff;--soft:#f6f7f9;
+  --ink:#0d1117;--ink2:#343c48;--mute:#5a6573;
+  --line:#e2e6eb;--line2:#c4cbd4;
+  --acc:#2554d6;--acc2:#1b3fa6;--tint:#edf2fe;
+  --ok:#1a7f37;
+  --sans:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --pad:52px;--r:6px
 }
-body{background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--b);-webkit-font-smoothing:antialiased;
-  background-image:linear-gradient(var(--paper2) 1px,transparent 1px),linear-gradient(90deg,var(--paper2) 1px,transparent 1px);background-size:24px 24px}
-::selection{background:var(--acc);color:#fff}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 img{display:block;max-width:100%;height:auto}
+svg{display:block}
+a{color:inherit}
 ul,ol{list-style:none}
-.w{max-width:1200px;margin:0 auto;padding:0 28px}
-h1,h2,h3{font-family:var(--h);font-weight:700;line-height:1.02;letter-spacing:-.01em}
-.mono{font-family:var(--m)}
-.lbl{font:500 12px/1.4 var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+sub,sup{font-size:.72em;line-height:0}
+h3{font-stretch:104%}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+::selection{background:var(--acc);color:#fff}
+.sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:10px 14px;border-radius:var(--r);background:var(--ink);color:#fff;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.ico{width:1em;height:1em;flex:none}
+.lbl{font:500 11.5px/1.45 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.cap{margin-bottom:10px;font-size:12px;letter-spacing:.02em;text-transform:none}
+.cap b{color:var(--ink);font-weight:600}
 
-/* header */
-.hd{position:fixed;inset:0 0 auto;z-index:30;background:rgba(243,240,232,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
-.nv{display:flex;align-items:center;justify-content:space-between;height:64px}
-.lg{display:flex;align-items:center;gap:10px;font:700 20px var(--h);letter-spacing:.01em}
-.lg svg{width:30px;height:30px}
-#nav{display:flex;align-items:center;gap:4px;font:500 13px var(--m)}
-#nav a{padding:8px 12px;border-radius:6px;color:var(--mu)}
-#nav a span{color:var(--acc);margin-right:4px}
-#nav a:not(.bt):hover{color:var(--ink);background:var(--paper2)}
-#nav .bt{margin-left:10px;padding:9px 16px}
-#mb{display:none;background:none;border:1px solid var(--ln2);border-radius:6px;color:var(--ink);font-size:18px;cursor:pointer;width:40px;height:40px}
-.bt{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border:1.5px solid var(--ink);border-radius:6px;font:600 14px var(--m);letter-spacing:.02em;transition:background .18s,color .18s,transform .18s,box-shadow .18s}
-.bt:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
-.bt.f{background:var(--ink);color:var(--paper)!important}
-.bt.f:hover{background:var(--acc);border-color:var(--acc);box-shadow:3px 3px 0 var(--ink)}
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 14.5px/1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s,border-color .15s}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.pri{border-color:var(--acc);background:var(--acc);color:#fff}
+.btn.pri:hover{border-color:var(--acc2);background:var(--acc2)}
+.btn.ghost{border-color:var(--line2);background:transparent}
+.btn.ghost:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+.btn.sm{height:36px;padding:0 13px;font-size:13.5px}
+.btn .ico{width:16px;height:16px}
 
-/* hero */
-.hero{padding:124px 0 0}
-.hg{display:grid;grid-template-columns:1fr 340px;gap:64px;align-items:start}
-.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:28px}
-.meta span{display:inline-flex;align-items:center;gap:8px}
-.dot{width:8px;height:8px;border-radius:50%;background:#2f9e44;box-shadow:0 0 0 4px rgba(47,158,68,.18)}
-h1{font-size:clamp(46px,6.6vw,96px);line-height:.94}
-h1 em{font-style:normal;color:var(--acc)}
-.tag{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font:600 clamp(18px,1.9vw,22px)/1.2 var(--h)}
-.tag li{display:flex;align-items:baseline;gap:8px}
-.tag small{font:500 11px var(--m);color:var(--acc)}
-.lead{max-width:60ch;color:var(--mu);font-size:18px;margin:22px 0 32px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.soc{display:flex;gap:8px;margin-top:28px}
-.soc a{width:42px;height:42px;display:grid;place-items:center;border:1.5px solid var(--ln2);border-radius:6px;color:var(--mu);background:var(--card);transition:.18s}
-.soc a:hover{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+/* ---------- Top bar ---------- */
+.topbar{position:fixed;inset:0 0 auto;z-index:50;height:60px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.topbar::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--acc)}
+.tb{display:flex;align-items:center;gap:14px;max-width:1300px;height:100%;margin:0 auto;padding:3px 24px 0}
+.brand{display:flex;align-items:center;gap:10px;font:700 17px/1 var(--sans);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand svg{width:30px;height:30px}
+.tb-r{display:flex;align-items:center;gap:8px;margin-left:auto}
+.menu-btn{display:none}
 
-.fig{position:relative;background:var(--card);border:1.5px solid var(--ink);padding:12px 12px 0;box-shadow:8px 8px 0 var(--ink)}
-.fig img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;background:var(--paper2);filter:saturate(.95)}
-.fig figcaption{display:flex;justify-content:space-between;gap:10px;padding:10px 2px 12px}
-.fig figcaption b{color:var(--ink);font-weight:600}
-.fig .tick{position:absolute;width:16px;height:16px;border-color:var(--acc);border-style:solid}
-.t1{top:-9px;left:-9px;border-width:2px 0 0 2px}.t2{top:-9px;right:-9px;border-width:2px 2px 0 0}
-.t3{bottom:-9px;left:-9px;border-width:0 0 2px 2px}.t4{bottom:-9px;right:-9px;border-width:0 2px 2px 0}
+/* ---------- Layout and contents sidebar ---------- */
+.layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start;max-width:1300px;margin:0 auto;padding:84px 24px 48px}
+#toc{position:sticky;top:84px}
+.toc-h{padding:0 12px 10px;margin-bottom:6px;border-bottom:1px solid var(--line2)}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:7px 12px;border-radius:5px;color:var(--ink2);font-size:14.5px;text-decoration:none}
+.toc a span{width:14px;font:500 12px var(--mono);color:var(--mute)}
+.toc a:hover{background:#e7eaee;color:var(--ink)}
+.toc a[aria-current="page"]{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:inset 2px 0 0 var(--acc),0 1px 2px rgba(13,17,23,.06)}
+.toc a[aria-current="page"] span{color:var(--acc)}
 
-.spec{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border:1.5px solid var(--ink);background:var(--card)}
-.spec div{padding:16px 20px}
-.spec div+div{border-left:1px solid var(--ln)}
-.spec b{display:block;font:600 16px/1.4 var(--b);margin-top:4px}
+/* ---------- Pages ---------- */
+main>section[hidden]{display:none}
+h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
+.sheet{position:relative;margin-bottom:24px;padding:44px var(--pad) 22px;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 2px rgba(13,17,23,.04),0 14px 34px -22px rgba(13,17,23,.22)}
+.pagefoot{display:flex;justify-content:space-between;gap:12px;margin-top:44px;padding-top:12px;border-top:1px solid var(--line);font:500 11px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+/* previous / next page (added by the script) */
+.pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:44px}
+.pager a{display:grid;gap:3px;padding:14px 18px;border:1px solid var(--line2);border-radius:var(--r);color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.pager a:hover{border-color:var(--ink);box-shadow:0 8px 20px -16px rgba(13,17,23,.5)}
+.pager small{font:500 11px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.pager span{font:650 17px/1.3 var(--sans);font-stretch:104%}
+.pager .prev span::before{content:"\2190\00a0\00a0"}
+.pager .next{grid-column:2;text-align:right}
+.pager .next span::after{content:"\00a0\00a0\2192"}
+.pager+.pagefoot{margin-top:22px}
+.sec-h{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:16px;margin-bottom:28px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.sec-n{display:grid;place-items:center;width:34px;height:34px;border-radius:5px;background:var(--ink);color:#fff;font:600 15px/1 var(--mono)}
+.sec-h h2{font:760 clamp(28px,3.1vw,40px)/1.05 var(--sans);font-stretch:106%;letter-spacing:-.02em}
+.sec-k{text-align:right}
+.sec-lead{max-width:66ch;margin:-6px 0 30px;font-size:17px;color:var(--ink2);text-wrap:pretty}
 
-/* scope */
-.scope{margin-top:48px;background:var(--scope);color:#cfd6de;border-radius:10px;overflow:hidden;border:1.5px solid var(--ink)}
-.sbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding:12px 18px;border-bottom:1px solid #26303a;font:500 12px var(--m);letter-spacing:.04em}
-.sbar .ch{display:flex;gap:18px}
-.sbar i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:8px;vertical-align:middle}
-.sbar .r{color:#8a96a3}
-.sbar .r b{color:#fff;font-weight:600}
-#scope{display:block;width:100%;height:170px}
+/* ---------- Shared bits ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips li{flex:none;max-width:100%;padding:3px 9px;border:1px solid var(--line2);border-radius:4px;background:var(--soft);font:500 12px/1.5 var(--mono);color:var(--ink2)}
+.status{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 10px;border:1px solid #bfe3ca;border-radius:99px;background:#f0faf3;color:#14532d;font:600 12.5px/1.2 var(--sans)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(26,127,55,.18)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;margin-top:20px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--line)}
+.kv div{padding:10px 14px;background:var(--paper)}
+.kv b{display:block;margin-top:2px;font:700 24px/1.15 var(--sans);font-stretch:104%}
+.kv b small{margin-left:3px;font:500 12.5px var(--mono);color:var(--mute)}
 
-/* sections */
-section.s{padding:112px 0 0}
-.sh{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:end;padding-bottom:24px;border-bottom:1.5px solid var(--ink);margin-bottom:44px}
-.sh .n{font:600 13px var(--m);color:var(--acc)}
-.sh h2{font-size:clamp(36px,4.6vw,62px)}
-.sh p{grid-column:2;color:var(--mu);max-width:62ch;margin-top:-8px}
+/* ---------- 1 Overview ---------- */
+.sheet.hero{padding-top:0}
+.docbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin:0 calc(-1*var(--pad)) 38px;padding:12px var(--pad);border-radius:10px 10px 0 0;background:var(--ink);color:#b9c2cd;font:500 11.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.docbar b{color:#fff;font-weight:600}
+.hero-g{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:48px;align-items:start}
+h1{margin-top:20px;font:800 clamp(42px,5.2vw,68px)/.95 var(--sans);letter-spacing:-.035em}
+h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-spacing:-.015em;color:var(--ink2)}
+.tagline{display:flex;flex-wrap:wrap;gap:6px 0;margin-top:20px;font:650 clamp(16px,1.55vw,19px)/1.3 var(--sans);font-stretch:108%}
+.tagline li{display:flex;align-items:center}
+.tagline li+li::before{content:"";width:6px;height:6px;margin:0 14px;border-radius:1px;background:var(--acc)}
+.lead{max-width:58ch;margin:16px 0 0;font-size:17.5px;color:var(--ink2);text-wrap:pretty}
+.photo .frame{padding:8px;border:1px solid var(--ink);background:var(--paper)}
+.photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%;background:var(--soft)}
+.photo figcaption{margin-top:10px}
+.quals{margin-top:44px;padding-top:22px;border-top:1px solid var(--ink)}
+.quals h3{display:flex;gap:10px;align-items:baseline;margin-bottom:18px;font:700 16px/1.3 var(--sans);font-stretch:104%}
+.quals h3 span{font:500 12px var(--mono);color:var(--acc)}
+.quals dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px}
+.quals dl>div{padding-left:14px;border-left:2px solid var(--acc)}
+.quals dt{font:700 16px/1.3 var(--sans);font-stretch:104%}
+.quals dd{margin-top:4px;font-size:14.5px;line-height:1.5;color:var(--ink2);text-wrap:pretty}
+.devinfo{margin-top:34px}
+.dl{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr) minmax(0,1fr);gap:1px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--line)}
+.dl>div{padding:12px 16px;background:var(--paper)}
+.dl dt{font:500 11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.dl dd{margin-top:3px;font-size:15px;font-weight:600;line-height:1.45}
 
-.flow{display:grid;grid-template-columns:1fr 48px 1fr 48px 1fr;align-items:stretch}
-.blk{position:relative;display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--ink);transition:transform .18s,box-shadow .18s}
-.blk:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
-.out-blk{border-color:var(--acc);box-shadow:6px 6px 0 var(--acc)}
-.out-blk:hover{box-shadow:9px 9px 0 var(--acc)}
-.port{position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;background:var(--paper);border:1.5px solid var(--ink)}
-.port.in{left:-6px}.port.out{right:-6px;background:var(--acc);border-color:var(--acc)}
-.out-blk .port.in{border-color:var(--acc)}
-.bh{display:flex;justify-content:space-between;gap:10px;padding:10px 20px;border-bottom:1px solid var(--ln);font:500 11px var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
-.bh span:first-child{color:var(--acc2);font-weight:600}
-.bb{padding:24px 22px 20px;flex:1}
-.bb .ic{width:46px;height:46px;display:grid;place-items:center;background:var(--ink);color:var(--paper);border-radius:6px;margin-bottom:20px;font-size:18px}
-.out-blk .bb .ic{background:var(--acc)}
-.bb h3{font-size:28px;margin-bottom:10px}
-.bb p{color:var(--mu);font-size:15px;margin-bottom:18px}
-.bb em{font-style:italic;color:var(--ink)}
-.bb .chips li{font-size:12px;padding:4px 9px}
-.bf{display:flex;flex-direction:column;gap:6px;padding:14px 22px 18px;border-top:1px dashed var(--ln2);background:var(--paper)}
-.bf a{font:500 13px var(--m);display:flex;align-items:center;gap:8px}
-.bf a::before{content:"\2192";color:var(--acc)}
-.bf a:hover{color:var(--acc2);text-decoration:underline;text-underline-offset:3px}
-.wire{display:flex;align-items:center}
-.wire svg{width:100%;height:20px;overflow:visible}
-.wire path{fill:none;stroke:var(--ink);stroke-width:1.5}
-.wire .hd2{stroke-linejoin:round;stroke-linecap:round}
-.wire circle{fill:var(--acc)}
-.prin{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--ln)}
-.prin li{padding:16px 18px;font:600 18px var(--h);display:flex;gap:12px;align-items:baseline}
-.prin li+li{border-left:1px solid var(--ln)}
-.prin .mono{font-size:11px;color:var(--acc);font-weight:500}
+/* ---------- 2 Approach ---------- */
+.feat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.feat3 article{display:flex;flex-direction:column;padding:22px 22px 18px;border:1px solid var(--line2);border-radius:var(--r)}
+.feat3 .lbl span{color:var(--acc)}
+.feat3 h3{margin:6px 0 8px;font-size:21px;line-height:1.2}
+.feat3 article>p:not(.lbl){font-size:15px;color:var(--ink2)}
+.feat3 em{color:var(--ink)}
+.feat3 .chips{margin:14px 0 16px}
+.proven{display:grid;gap:6px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line2)}
+.proven a{display:flex;gap:8px;align-items:baseline;font:500 13px var(--mono);color:var(--ink);text-decoration:none}
+.proven a::before{content:"\2192";color:var(--acc)}
+.proven a:hover{color:var(--acc2);text-decoration:underline;text-underline-offset:3px}
+.rules-cap{margin-top:30px}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:10px;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.rules li{display:flex;gap:10px;align-items:baseline;padding:14px 16px;font:650 16.5px/1.3 var(--sans);font-stretch:106%}
+.rules li+li{border-left:1px solid var(--line)}
+.rules span{font:500 11px var(--mono);color:var(--acc)}
 
-.edu{display:grid;grid-template-columns:200px 1fr;gap:40px}
-.edu aside{position:sticky;top:96px;align-self:start}
-.edu .big{font:700 72px/1 var(--h);color:var(--acc)}
-.tl{border-left:1.5px solid var(--ink);margin-left:6px}
-.tl li{position:relative;display:grid;grid-template-columns:170px 1fr;gap:24px;padding:0 0 32px 32px}
-.tl li:last-child{padding-bottom:0}
-.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--paper);border:1.5px solid var(--ink)}
-.tl li.hl::before{background:var(--acc);border-color:var(--acc)}
-.tl h3{font-size:28px}
-.tl li.hl h3{font-size:38px}
-.tl p{color:var(--mu)}
-.pill{display:inline-block;margin-top:10px;padding:3px 10px;border:1px solid var(--acc);border-radius:99px;color:var(--acc2);font:500 12px var(--m)}
+/* ---------- 3 Education ---------- */
+.revs>li{display:grid;grid-template-columns:92px minmax(0,1fr)}
+.rv-tag{padding:1px 22px 0 0;text-align:right}
+.rv-tag b{display:block;font:600 13px var(--mono)}
+.rv-tag span{display:block;margin-top:2px;font:500 10.5px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--acc)}
+.rv-body{position:relative;padding:0 0 28px 30px;border-left:1.5px solid var(--line2)}
+.revs>li:last-child .rv-body{padding-bottom:0;border-left-color:transparent}
+.rv-body::before{content:"";position:absolute;left:-7.5px;top:5px;width:12px;height:12px;border:1.5px solid var(--ink);border-radius:2px;background:var(--paper)}
+.cur .rv-body::before{border-color:var(--acc);background:var(--acc)}
+.rv-body h3{margin:3px 0 2px;font-size:23px;line-height:1.2}
+.cur .rv-body h3{font-size:30px}
+.rv-body p:not(.lbl){color:var(--ink2)}
+.pill{display:inline-block;margin-top:10px;padding:3px 10px;border:1px solid var(--acc);border-radius:99px;font:500 12px var(--mono);color:var(--acc2)}
 
-.sk{border:1.5px solid var(--ink);background:var(--card)}
-.sk>div{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:22px 24px;align-items:center}
-.sk>div+div{border-top:1px solid var(--ln)}
-.sk h3{font-size:24px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips li{padding:6px 12px;border:1px solid var(--ln2);border-radius:5px;font:500 13px var(--m);background:var(--paper)}
+/* ---------- 4 Skills ----------
+   Each group is a .sk-grp; each skill is one <li>. Item numbers (SIM-01 ...)
+   come from a CSS counter and the "n tools" count from the script, so adding
+   or removing a skill needs no other change. */
+.sk{display:grid;gap:26px}
+.sk-grp{display:grid;grid-template-columns:200px minmax(0,1fr);gap:26px;padding-top:26px;border-top:1px solid var(--line2)}
+.sk-grp:first-child{padding-top:0;border-top:0}
+.sk-code{display:inline-block;padding:2px 7px;border-radius:4px;background:var(--ink);color:#fff;font:600 11.5px/1.5 var(--mono);letter-spacing:.04em}
+.sk-head h3{margin-top:10px;font-size:21px;line-height:1.2}
+.sk-n{margin-top:4px}
+.sk-head p:not(.lbl){margin-top:10px;font-size:14px;line-height:1.5;color:var(--ink2)}
+.sk-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;counter-reset:sk}
+.sk-items li{display:flex;flex-direction:column;padding:12px 14px 13px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);counter-increment:sk;transition:border-color .15s}
+.sk-items li:hover{border-color:var(--ink)}
+.sk-items li::before{content:var(--code) counter(sk,decimal-leading-zero);margin-bottom:4px;font:500 10.5px/1.4 var(--mono);letter-spacing:.06em;color:var(--mute)}
+.sk-items b{font-size:16px;line-height:1.3;font-stretch:104%}
+.sk-items .fn{margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--ink2)}
 
-.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-.flt button{cursor:pointer;padding:8px 14px;border:1.5px solid var(--ln2);border-radius:6px;background:var(--card);font:500 13px var(--m);color:var(--mu)}
+/* ---------- Tables ---------- */
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px}
+.tbl caption{caption-side:top;margin-bottom:10px;text-align:left}
+.tbl th,.tbl td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.tbl thead th{padding-top:9px;padding-bottom:9px;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line2);background:var(--soft);font:600 11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink2)}
+.tbl tbody tr:hover td{background:#fafbfc}
+
+/* ---------- 5 Projects ---------- */
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.flt button{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1px solid var(--line2);border-radius:var(--r);background:var(--paper);font:600 13.5px var(--sans);color:var(--ink2)}
+.flt button span{font:500 11.5px var(--mono);color:var(--mute)}
 .flt button:hover{border-color:var(--ink);color:var(--ink)}
-.flt button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.flt button span{opacity:.6;margin-left:6px}
-.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.pc{display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--ink);padding:26px 26px 22px;transition:transform .18s,box-shadow .18s}
-.pc:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+.flt button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+.flt button[aria-pressed="true"] span{color:#b9c2cd}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pc{display:flex;flex-direction:column;padding:22px 24px 20px;border:1px solid var(--line2);border-radius:8px;background:var(--paper);scroll-margin-top:12px;transition:border-color .15s,box-shadow .15s}
+.pc:hover{border-color:var(--ink);box-shadow:0 12px 28px -20px rgba(13,17,23,.4)}
 .pc[hidden]{display:none}
-.pc.feat{grid-column:span 2}
-.pt{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px}
-.pt .cat{color:var(--acc2)}
-.pc h3{font-size:30px;margin-bottom:12px}
-.pc p.d{color:var(--mu);font-size:15px}
-.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0;margin-top:20px;border:1px solid var(--ln)}
-.kv div{padding:12px 14px}
-.kv div+div{border-left:1px solid var(--ln)}
-.kv b{display:block;font:700 26px/1.1 var(--h)}
-.pf{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:20px}
-.pf .chips{margin-top:0}
-.pf .chips li{font-size:12px;padding:4px 9px}
-.pdf{display:inline-flex;gap:8px;align-items:center;font:600 13px var(--m);color:var(--ink);border-bottom:1.5px solid var(--acc);padding-bottom:2px;white-space:nowrap}
-.pdf:hover{color:var(--acc2)}
-.pdf i{color:var(--acc)}
-.pfill{height:0;margin-top:20px}
+.pc.feat{grid-column:1/-1}
+.pc-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px dashed var(--line2)}
+.pc-cat{font:600 11.5px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--acc)}
+.pc h3{margin-bottom:10px;font-size:23px;line-height:1.18;letter-spacing:-.01em}
+.pc.feat h3{font-size:30px}
+.pc .d{font-size:15px;color:var(--ink2);text-wrap:pretty}
+.feat-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
+.feat-g .kv{margin-top:4px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pc-f{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:20px}
+.pc:not(.feat) .pc-f{flex-direction:column;align-items:flex-start}
+.doc{display:inline-flex;align-items:center;gap:10px;padding:7px 12px 7px 10px;border:1px solid var(--ink);border-radius:var(--r);font:600 13.5px/1.25 var(--sans);text-decoration:none;transition:background-color .15s,color .15s}
+.doc .ico{width:18px;height:18px;color:var(--acc)}
+.doc small{display:block;font:500 11px var(--mono);color:var(--mute)}
+.doc:hover{background:var(--ink);color:#fff}
+.doc:hover .ico,.doc:hover small{color:#cfd6de}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(37,84,214,.55)}100%{box-shadow:0 0 0 14px rgba(37,84,214,0)}}
+.pc.flash{border-color:var(--acc);animation:flash 1.3s ease-out .3s 2}
 
-.ld{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.ld article{background:var(--card);border:1px solid var(--ln);border-left:4px solid var(--acc);padding:28px}
-.ld h3{font-size:32px;margin:8px 0 4px}
-.ld .or{font-weight:600;margin-bottom:12px}
-.ld p:last-child{color:var(--mu)}
+/* ---------- 6 Leadership ---------- */
+.ld{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ld article{padding:24px 26px;border:1px solid var(--line2);border-left:4px solid var(--acc);border-radius:var(--r)}
+.ld h3{margin:8px 0 4px;font-size:26px;line-height:1.15}
+.ld .org{margin-bottom:10px;font-weight:600}
+.ld article p:last-child{color:var(--ink2)}
 
-.cn{margin-top:112px;background:var(--ink);color:var(--paper);padding:104px 0 0;background-image:linear-gradient(#1f232a 1px,transparent 1px),linear-gradient(90deg,#1f232a 1px,transparent 1px);background-size:24px 24px}
-.cn .lbl{color:#9aa1aa}
-.cn h2{font-size:clamp(46px,8vw,112px);line-height:.92;margin-top:18px;max-width:13ch}
-.cn h2 em{font-style:normal;color:var(--acc)}
-.cn p{color:#b6bcc4;max-width:56ch;font-size:18px;margin-top:24px}
-.mail{display:inline-flex;align-items:center;gap:16px;margin:36px 0 28px;font:700 clamp(24px,4.4vw,52px)/1.1 var(--h);color:var(--paper);border-bottom:3px solid var(--acc);padding-bottom:6px;word-break:break-all}
-.mail i{font-size:.6em;color:var(--acc);transition:transform .2s}
-.mail:hover i{transform:translate(4px,-4px)}
-.cn .bt{border-color:var(--paper)}
-.cn .bt:hover{box-shadow:3px 3px 0 var(--acc)}
-.cn .soc a{background:transparent;border-color:#3a414a;color:#b6bcc4}
-.cn .soc a:hover{background:var(--acc);border-color:var(--acc);color:#fff}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:96px;padding:22px 0 30px;border-top:1px solid #2c323a;font:400 12px var(--m);color:#8a919a}
+/* ---------- 7 Contact ---------- */
+.dark{--fg:#e9eef4;--fg2:#a9b4c1;--dl:#29313b;border-color:#0d1117;background:#0d1117;color:var(--fg)}
+.dark .sec-h{border-bottom-color:var(--fg)}
+.dark .sec-n{background:var(--acc)}
+.dark .lbl{color:var(--fg2)}
+.cn-big{max-width:14ch;font:800 clamp(40px,6vw,78px)/.95 var(--sans);letter-spacing:-.035em}
+.cn-big em{font-style:normal;color:#7ea1ff}
+.cn-p{max-width:56ch;margin-top:20px;font-size:17.5px;color:var(--fg2)}
+.cn-p span{white-space:nowrap}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin:34px 0 40px}
+.mail{display:inline-flex;align-items:center;gap:12px;padding-bottom:4px;border-bottom:3px solid var(--acc);font:700 clamp(15px,calc((100vw - 74px)/15.8),40px)/1.15 var(--sans);text-decoration:none;overflow-wrap:anywhere}
+.mail .ico{width:.7em;height:.7em;color:#7ea1ff;transition:transform .2s}
+.mail:hover .ico{transform:translate(3px,-3px)}
+.dark .btn{border-color:#3a434e;background:transparent;color:var(--fg)}
+.dark .btn:hover{border-color:var(--fg);background:var(--fg);color:#0d1117}
+.chan{font-size:15px}
+.chan .cap b{color:var(--fg)}
+.dark .tbl thead th{border-top-color:var(--fg);border-bottom-color:var(--dl);background:#151b23;color:var(--fg2)}
+.dark .tbl th,.dark .tbl td{border-bottom-color:var(--dl)}
+.dark .tbl tbody tr:hover td,.dark .tbl tbody tr:hover th{background:#121821}
+.chan tbody th{font-weight:600;white-space:nowrap}
+.chan tbody th span{display:inline-flex;align-items:center;gap:10px}
+.chan .ico{width:16px;height:16px;color:var(--fg2)}
+.chan a{display:inline-flex;align-items:center;gap:8px;color:var(--fg);text-decoration:none;overflow-wrap:anywhere}
+.chan a .ico{width:14px;height:14px}
+.chan a:hover{color:#9db8ff;text-decoration:underline;text-underline-offset:3px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-top:48px;padding-top:16px;border-top:1px solid var(--dl);font:400 12px var(--mono);color:var(--fg2)}
+.pager+.foot{margin-top:26px}
+.dark .pager a{border-color:#3a434e;color:var(--fg)}
+.dark .pager a:hover{border-color:var(--fg)}
+.dark .pager small{color:var(--fg2)}
+.foot a{color:var(--fg);text-decoration:none}
+.foot a:hover{text-decoration:underline}
 
-.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
-.rv.in{opacity:1;transform:none}
-
-@media(max-width:980px){
-  .hg{grid-template-columns:1fr;gap:44px}.fig{max-width:300px;order:-1}
-  .flow{grid-template-columns:1fr}.wire{justify-content:center;height:44px}.wire svg{width:44px;transform:rotate(90deg)}
-  .port{top:auto;margin:0;left:50%!important;margin-left:-5px}.port.in{top:-6px}.port.out{bottom:-6px;right:auto}
-  .prin{grid-template-columns:1fr 1fr}.prin li:nth-child(3){border-left:0}.prin li:nth-child(n+3){border-top:1px solid var(--ln)}
-  .pg{grid-template-columns:1fr}.pc.feat{grid-column:auto}
-  .sh,.edu{grid-template-columns:1fr;gap:14px}.sh p{grid-column:1;margin-top:0}
-  .edu aside{position:static}.edu .big{font-size:48px}
-  .tl li{grid-template-columns:1fr;gap:4px}
-  .ld{grid-template-columns:1fr}.sk>div{grid-template-columns:1fr;gap:12px}
+/* ---------- Responsive ---------- */
+@media (max-width:1099px){
+  .layout{grid-template-columns:minmax(0,1fr);max-width:960px}
+  .menu-btn{display:inline-flex}
+  #toc{position:fixed;top:60px;left:0;right:0;z-index:45;display:none;max-height:calc(100vh - 60px);overflow:auto;padding:16px 20px 20px;border-bottom:1px solid var(--line2);background:var(--paper);box-shadow:0 18px 30px -20px rgba(13,17,23,.35)}
+  #toc.open{display:block}
+  .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
 }
-@media(max-width:760px){
-  #mb{display:grid;place-items:center}
-  #nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:14px 20px 20px;background:var(--paper);border-bottom:1.5px solid var(--ink)}
-  #nav.open{display:flex}#nav .bt{margin:10px 0 0;justify-content:center}
-  .spec{grid-template-columns:1fr}.spec div+div{border-left:0;border-top:1px solid var(--ln)}
-  section.s{padding-top:84px}.w{padding:0 20px}
-  .fig{max-width:230px;box-shadow:6px 6px 0 var(--ink)}
-  .kv{grid-template-columns:1fr 1fr}.kv div:nth-child(3){border-left:0;border-top:1px solid var(--ln)}
+@media (max-width:899px){
+  :root{--pad:32px}
+  .feat3{grid-template-columns:minmax(0,1fr)}
+  .quals dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sk-grp{grid-template-columns:minmax(0,1fr);gap:16px}
+  .sk-head{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center}
+  .sk-head h3{margin-top:0}
+  .sk-head .sk-n,.sk-head p:not(.lbl){grid-column:1/-1}
+  .pg,.feat-g{grid-template-columns:minmax(0,1fr)}
+  .feat-g{gap:22px}
+  .rules{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rules li:nth-child(3){border-left:0}
+  .rules li:nth-child(n+3){border-top:1px solid var(--line)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:759px){
+  :root{--pad:20px}
+  html{scroll-padding-top:72px}
+  .layout{padding:72px 10px 24px}
+  .tb{padding:3px 14px 0;gap:10px}
+  .tb .btn.pri,.print span{display:none}
+  .print{width:36px;padding:0}
+  .sheet{padding-top:30px;border-radius:8px}
+  .docbar{margin-bottom:28px;border-radius:8px 8px 0 0}
+  .hero-g{grid-template-columns:minmax(0,1fr);gap:26px}
+  .photo{order:-1;max-width:220px}
+  .dl{grid-template-columns:minmax(0,1fr)}
+  .ld{grid-template-columns:minmax(0,1fr)}
+  .sec-h{grid-template-columns:auto minmax(0,1fr)}
+  .sec-k{grid-column:1/-1;margin-top:10px;text-align:left}
+  .pc{padding:18px 16px}
+  .pc.feat h3{font-size:25px}
+  .revs>li{grid-template-columns:62px minmax(0,1fr)}
+  .rv-tag{padding-right:14px}
+  .rv-body{padding-left:22px}
+  .rv-body h3{font-size:20px}
+  .cur .rv-body h3{font-size:24px}
+}
+@media (max-width:559px){
+  .tagline{flex-direction:column;gap:4px}
+  .tagline li::before,.tagline li+li::before{content:"";width:6px;height:6px;margin:0 12px 0 0;border-radius:1px;background:var(--acc)}
+}
+@media (max-width:479px){
+  .quals dl{grid-template-columns:minmax(0,1fr)}
+  .rules{grid-template-columns:minmax(0,1fr)}
+  .rules li+li{border-left:0;border-top:1px solid var(--line)}
+  .toc{grid-template-columns:minmax(0,1fr)}
+  .brand span{display:none}
+  .pager{grid-template-columns:minmax(0,1fr)}
+  .pager .next{grid-column:auto;order:-1}
+  .chan thead{display:none}
+  .chan tbody tr{display:block;padding:11px 0;border-bottom:1px solid var(--dl)}
+  .chan tbody th,.chan tbody td{display:block;padding:0;border:0}
+  .chan tbody td{margin-top:3px;padding-left:26px}
+}
+@media (max-width:359px){
+  .chan{font-size:14px}
+  .foot{font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){
+  html.smooth{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+/* ---------- Print / Save as PDF ---------- */
+@media print{
+  @page{size:A4;margin:12mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  :root{--pad:0px}
+  html.smooth{scroll-behavior:auto}
+  body{background:#fff;font-size:10.5pt}
+  .topbar,#toc,.skip,.flt,.copy,.pagefoot,.pager{display:none!important}
+  main>section[hidden]{display:block!important}
+  .layout{display:block;max-width:none;padding:0}
+  .sheet{margin:0 0 9mm;padding:0;border:0;border-radius:0;box-shadow:none}
+  .docbar{margin:0 0 6mm;padding:8px 10px;border-radius:0}
+  .pc[hidden]{display:flex!important}
+  .pc,.ld article,.revs>li,.feat3 article,figure,.tbl tr,.kv{break-inside:avoid}
+  .sec-h,h3,.lbl{break-after:avoid}
+  .tagline{flex-direction:column;gap:2px}
+  .tagline li::before,.tagline li+li::before{content:"";width:6px;height:6px;margin:0 10px 0 0;border-radius:1px;background:var(--acc)}
+  .pc:hover{box-shadow:none}
+  .dark{--fg:#0d1117;--fg2:#4a5462;--dl:#d5dae0;background:#fff;color:var(--fg)}
+  .dark .tbl thead th{background:#f3f4f6}
+  .cn-big{font-size:30pt}
+  .mail{font-size:16pt}
+  .foot,.pager+.foot{margin-top:3mm;padding-top:2mm}
+  .foot a{display:none}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="hd" id="hd">
-<div class="w nv">
-<a href="#home" class="lg"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#14161a"/><path d="M8 36h10l5-14 7 24 6-18 4 8h16" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg>Fahim Talukder</a>
-<nav id="nav" aria-label="Main">
-<a href="#about"><span>01</span>Vision</a><a href="#education"><span>02</span>Education</a><a href="#skills"><span>03</span>Skills</a><a href="#projects"><span>04</span>Projects</a><a href="#leadership"><span>05</span>Leadership</a>
-<a href="#contact" class="bt f">Let's Connect</a>
-</nav>
-<button id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
-</div>
+<!-- Icon sprite.
+     Brand icons: Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com
+     License - https://fontawesome.com/license/free (Icons: CC BY 4.0).
+     Interface icons: Lucide - https://lucide.dev (ISC License). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-linkedin" viewBox="0 0 448 448"><path fill="currentColor" d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></symbol>
+  <symbol id="i-github" viewBox="0 -8 512 512"><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></symbol>
+  <symbol id="i-facebook" viewBox="-96 0 512 512"><path fill="currentColor" d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 32 448 448"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 32 448 448"><path fill="currentColor" d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></g></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></g></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="tb">
+    <a class="brand" href="#home" aria-label="Fahim Talukder, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="4" width="14" height="24" rx="2" fill="#0d1117"/><circle cx="16" cy="4" r="2.6" fill="#fff"/><g fill="#0d1117"><rect x="5" y="8.5" width="4" height="2.4" rx=".6"/><rect x="5" y="14.8" width="4" height="2.4" rx=".6"/><rect x="5" y="21.1" width="4" height="2.4" rx=".6"/><rect x="23" y="8.5" width="4" height="2.4" rx=".6"/><rect x="23" y="14.8" width="4" height="2.4" rx=".6"/><rect x="23" y="21.1" width="4" height="2.4" rx=".6"/></g><circle cx="12.6" cy="9.7" r="1.4" fill="#2554d6"/></svg>
+      <span>Fahim Talukder</span>
+    </a>
+    <div class="tb-r">
+      <button class="btn sm ghost print" type="button" data-print title="Print this page or save it as a PDF"><svg class="ico" aria-hidden="true"><use href="#i-printer"/></svg><span>Print / PDF</span></button>
+      <a class="btn sm pri" href="#contact">Let's connect</a>
+      <button id="menu-btn" class="btn sm ghost menu-btn" type="button" aria-expanded="false" aria-controls="toc"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span>Contents</span></button>
+    </div>
+  </div>
 </header>
 
-<main>
-<section id="home" class="hero">
-<div class="w">
-<div class="hg">
-<div>
-<div class="meta lbl"><span><i class="dot"></i>Open to collaboration</span><span>B.Sc. EEE · IIUC</span><span>Class of 2027</span></div>
-<h1>Hi, I'm MD. Nazmul Hossan <em>Talukder Fahim</em></h1>
-<ul class="tag">
-<li><small>01</small>Shaping Signals</li>
-<li><small>02</small>Powering Systems</li>
-<li><small>03</small>Building Solutions</li>
-</ul>
-<p class="lead">An ambitious Electrical &amp; Electronic Engineering student driven by a passion for solving complex technical challenges, building innovative systems, and transforming theoretical knowledge into impactful real-world applications.</p>
-<div class="cta">
-<a href="#projects" class="bt f">Explore projects <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
-<a href="#contact" class="bt">Get in touch</a>
+<div class="layout">
+
+  <!-- Contents (sidebar on wide screens, drop-down menu on small ones) -->
+  <aside id="toc" aria-label="Contents">
+    <p class="lbl toc-h">Contents</p>
+    <nav class="toc">
+      <a href="#home"><span>1</span>Overview</a>
+      <a href="#about"><span>2</span>Approach</a>
+      <a href="#education"><span>3</span>Education</a>
+      <a href="#skills"><span>4</span>Skills</a>
+      <a href="#projects"><span>5</span>Projects</a>
+      <a href="#leadership"><span>6</span>Leadership</a>
+      <a href="#contact"><span>7</span>Contact</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+
+    <!-- ===================== 1 · OVERVIEW ===================== -->
+    <section id="home" class="sheet hero" aria-labelledby="name">
+      <div class="docbar"><span><b>B.Sc. EEE</b> · IIUC</span><span>Class of 2027</span></div>
+      <div class="hero-g">
+        <div>
+          <p class="status"><i></i>Open to collaboration</p>
+          <h1 id="name" tabindex="-1"><span class="pre">MD. Nazmul Hossan</span> Talukder Fahim</h1>
+          <ul class="tagline" aria-label="Focus">
+            <li>Shaping Signals</li>
+            <li>Powering Systems</li>
+            <li>Building Solutions</li>
+          </ul>
+          <p class="lead">An ambitious Electrical &amp; Electronic Engineering student driven by a passion for solving complex technical challenges, building innovative systems, and transforming theoretical knowledge into impactful real-world applications.</p>
+        </div>
+        <figure class="photo">
+          <div class="frame"><img src="Picsart_26-04-09_15-19-53-458.jpg" alt="Portrait of MD. Nazmul Hossan Talukder Fahim" width="1086" height="1448" fetchpriority="high"></div>
+          <figcaption class="lbl"><b>Figure 1-1</b> · The engineer</figcaption>
+        </figure>
+      </div>
+
+      <div class="quals">
+        <h3><span>1.1</span>Personal qualities</h3>
+        <dl>
+          <div><dt>Analytical</dt><dd>Thinks problems through logically and backs decisions with evidence.</dd></div>
+          <div><dt>Curious</dt><dd>Always wants to know how things work and why.</dd></div>
+          <div><dt>Adaptable</dt><dd>Learns new tools fast and adjusts to change.</dd></div>
+          <div><dt>Organised</dt><dd>Plans ahead, meets deadlines and follows through.</dd></div>
+          <div><dt>Team player</dt><dd>Works well with others and respects different views.</dd></div>
+          <div><dt>Clear communicator</dt><dd>Explains technical ideas in simple words.</dd></div>
+        </dl>
+      </div>
+
+      <div class="devinfo">
+        <p class="lbl cap"><b>Table 1-1</b> · Device information</p>
+        <dl class="dl">
+          <div><dt>Birthday</dt><dd>4 January</dd></div>
+          <div><dt>Home</dt><dd>Chandragona, Rangunia, Chattogram, Bangladesh</dd></div>
+          <div><dt>Currently in</dt><dd>Bahaddarhat, Chandgaon, Chattogram, Bangladesh</dd></div>
+        </dl>
+      </div>
+      <div class="pagefoot"><span>NHTF · Overview</span><span>Page 1 of 7</span></div>
+    </section>
+
+    <!-- ===================== 2 · APPROACH ===================== -->
+    <section id="about" class="sheet" aria-labelledby="h-about">
+      <header class="sec-h"><span class="sec-n">2</span><h2 id="h-about" tabindex="-1">Approach</h2><p class="lbl sec-k">Engineering mindset</p></header>
+      <p class="sec-lead">I treat every project like a signal chain: the math goes in, simulation checks it, and something useful comes out. Each stage has to agree with the one before it.</p>
+
+      <div class="feat3">
+        <article>
+          <p class="lbl"><span>2.1</span> · Theory &rarr; Model</p>
+          <h3>Start from first principles</h3>
+          <p>Every design starts with the math: transfer functions, load-flow equations, device behaviour. I work out what the result <em>should</em> be before I simulate anything, so I can tell when something is wrong.</p>
+          <ul class="chips"><li>MATLAB</li><li>Python</li><li>LaTeX</li></ul>
+          <div class="proven"><p class="lbl">Proven in</p><a href="#pid-motor">PID phase margin</a><a href="#bpsk">BER vs erfc theory</a></div>
+        </article>
+        <article>
+          <p class="lbl"><span>2.2</span> · Model &rarr; Verify</p>
+          <h3>Check it in simulation</h3>
+          <p>Calculations on paper are not enough. I build simulations in Python and EDA tools that behave like the real hardware, then debug step by step until theory and simulation agree.</p>
+          <ul class="chips"><li>LTspice</li><li>Multisim</li><li>Proteus</li><li>PowerWorld</li></ul>
+          <div class="proven"><p class="lbl">Proven in</p><a href="#cmos-comparator">184.5 ps CMOS delay</a><a href="#load-flow">IEEE 5-bus load flow</a></div>
+        </article>
+        <article>
+          <p class="lbl"><span>2.3</span> · Verify &rarr; Impact</p>
+          <h3>Solve real problems</h3>
+          <p>The goal is technology that works in the real world: more efficient power grids, better biomedical diagnostics, smarter hardware automation. Simple, reliable designs come first.</p>
+          <ul class="chips"><li>Power grids</li><li>Biomedical</li><li>Automation</li></ul>
+          <div class="proven"><p class="lbl">Proven in</p><a href="#ecg">ECG heart-rate extraction</a><a href="#fire-extinguisher">Auto fire extinguisher</a></div>
+        </article>
+      </div>
+
+      <p class="lbl rules-cap"><b>Design rules</b></p>
+      <ol class="rules">
+        <li><span>01</span>First principles</li>
+        <li><span>02</span>Systematic debugging</li>
+        <li><span>03</span>Computational precision</li>
+        <li><span>04</span>Elegance &amp; reliability</li>
+      </ol>
+      <div class="pagefoot"><span>NHTF · Approach</span><span>Page 2 of 7</span></div>
+    </section>
+
+    <!-- ===================== 3 · EDUCATION ===================== -->
+    <section id="education" class="sheet" aria-labelledby="h-edu">
+      <header class="sec-h"><span class="sec-n">3</span><h2 id="h-edu" tabindex="-1">Education</h2><p class="lbl sec-k">Revision history</p></header>
+      <ol class="revs">
+        <li class="cur">
+          <div class="rv-tag"><b>Rev E</b><span>Current</span></div>
+          <div class="rv-body">
+            <p class="lbl">Undergraduate</p>
+            <h3>International Islamic University Chittagong</h3>
+            <p>B.Sc. in Electrical and Electronic Engineering (EEE)</p>
+            <p class="pill">Expected graduation: 2027</p>
+          </div>
+        </li>
+        <li>
+          <div class="rv-tag"><b>Rev D</b></div>
+          <div class="rv-body"><p class="lbl">Higher secondary</p><h3>Rangunia Government College</h3><p>Science Group</p></div>
+        </li>
+        <li>
+          <div class="rv-tag"><b>Rev C</b></div>
+          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Rangunia Public School and College</h3></div>
+        </li>
+        <li>
+          <div class="rv-tag"><b>Rev B</b></div>
+          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Chittagong Engineering University School and College</h3></div>
+        </li>
+        <li>
+          <div class="rv-tag"><b>Rev A</b></div>
+          <div class="rv-body"><p class="lbl">Primary education</p><h3>J. C. Das Govt. Primary School</h3></div>
+        </li>
+      </ol>
+      <div class="pagefoot"><span>NHTF · Education</span><span>Page 3 of 7</span></div>
+    </section>
+
+    <!-- ===================== 4 · SKILLS =====================
+         To add a skill, copy one <li>...</li> line into the right group.
+         Item numbers (SIM-01, SW-01, HW-01 ...) and the "n tools" counts update by themselves.
+         To add a new group, copy a whole <div class="sk-grp"> block and give it a new --code. -->
+    <section id="skills" class="sheet" aria-labelledby="h-skills">
+      <header class="sec-h"><span class="sec-n">4</span><h2 id="h-skills" tabindex="-1">Skills</h2><p class="lbl sec-k">Toolchain</p></header>
+      <p class="sec-lead">The tools I use from the first calculation to the finished circuit, grouped by what they do.</p>
+      <div class="sk">
+
+        <div class="sk-grp" style="--code:'SIM-'">
+          <div class="sk-head">
+            <span class="sk-code">SIM</span>
+            <h3>Simulation &amp; EDA</h3>
+            <p class="lbl sk-n"></p>
+            <p>From transistor-level SPICE runs to power-flow solvers.</p>
+          </div>
+          <ul class="sk-items">
+            <li><b>NI Multisim</b><span class="fn">Transient, DC operating-point, AC-sweep and parametric analysis</span></li>
+            <li><b>LTspice</b><span class="fn">Transistor-level transient and power simulation</span></li>
+            <li><b>Proteus</b><span class="fn">Schematic capture and microcontroller circuit simulation</span></li>
+            <li><b>PowerWorld</b><span class="fn">Load-flow and bus-voltage studies</span></li>
+            <li><b>Simulink</b><span class="fn">Block-diagram models of control systems</span></li>
+            <li><b>Cadence Virtuoso</b><span class="fn">Custom IC schematic and layout design</span></li>
+            <li><b>Microwind</b><span class="fn">CMOS layout and layout-level simulation</span></li>
+            <li><b>Materials Studio</b><span class="fn">Atomistic modelling of materials</span></li>
+          </ul>
+        </div>
+
+        <div class="sk-grp" style="--code:'SW-'">
+          <div class="sk-head">
+            <span class="sk-code">SW</span>
+            <h3>Programming</h3>
+            <p class="lbl sk-n"></p>
+            <p>Languages for analysis, firmware and documentation.</p>
+          </div>
+          <ul class="sk-items">
+            <li><b>Python</b><span class="fn">Signal processing, simulation and data analysis</span></li>
+            <li><b>HTML</b><span class="fn">Structured web pages and online documentation</span></li>
+            <li><b>MATLAB</b><span class="fn">Numerical modelling and control-system analysis</span></li>
+            <li><b>MikroC</b><span class="fn">Embedded C for microcontroller firmware</span></li>
+            <li><b>LaTeX</b><span class="fn">Technical reports and documentation</span></li>
+          </ul>
+        </div>
+
+        <div class="sk-grp" style="--code:'HW-'">
+          <div class="sk-head">
+            <span class="sk-code">HW</span>
+            <h3>Design &amp; hardware</h3>
+            <p class="lbl sk-n"></p>
+            <p>From drawings and circuit boards to working hardware.</p>
+          </div>
+          <ul class="sk-items">
+            <li><b>AutoCAD</b><span class="fn">Floor plans and electrical wiring layouts</span></li>
+            <li><b>KiCad</b><span class="fn">Schematic capture and PCB layout</span></li>
+            <li><b>Microcontrollers</b><span class="fn">Arduino programming for sensing and motor control</span></li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="pagefoot"><span>NHTF · Skills</span><span>Page 4 of 7</span></div>
+    </section>
+
+    <!-- ===================== 5 · PROJECTS ===================== -->
+    <section id="projects" class="sheet" aria-labelledby="h-projects">
+      <header class="sec-h"><span class="sec-n">5</span><h2 id="h-projects" tabindex="-1">Projects</h2><p class="lbl sec-k">Application notes</p></header>
+      <p class="sec-lead">Featured engineering projects, Python simulations, hardware prototypes, and research presentations.</p>
+
+      <div class="flt" role="group" aria-label="Filter projects">
+        <button type="button" data-f="all" aria-pressed="true">All<span>11</span></button>
+        <button type="button" data-f="sig" aria-pressed="false">Signals &amp; comms<span>3</span></button>
+        <button type="button" data-f="pow" aria-pressed="false">Power &amp; control<span>2</span></button>
+        <button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>4</span></button>
+        <button type="button" data-f="oth" aria-pressed="false">Research &amp; other<span>2</span></button>
+      </div>
+      <p id="flt-live" class="sr-only" aria-live="polite"></p>
+
+      <div class="pg">
+
+        <article id="cmos-comparator" class="pc feat" data-g="ckt">
+          <div class="pc-h"><span class="pc-cat">VLSI IC design</span></div>
+          <div class="feat-g">
+            <div>
+              <h3>1-Bit Binary Comparator IC (180 nm CMOS)</h3>
+              <p class="d">Designed a 16-transistor static CMOS 1-bit magnitude comparator using two inverters and three sized NOR2 gates for glitch-free one-hot outputs. Verified via LTspice transient analysis, achieving a 184.5 ps worst-case propagation delay and 3.65 µW average power.</p>
+            </div>
+            <div class="kv">
+              <div><p class="lbl">Delay (worst)</p><b>184.5<small>ps</small></b></div>
+              <div><p class="lbl">Avg power</p><b>3.65<small>µW</small></b></div>
+              <div><p class="lbl">Transistors</p><b>16</b></div>
+              <div><p class="lbl">Process</p><b>180<small>nm</small></b></div>
+            </div>
+          </div>
+          <div class="pc-f">
+            <ul class="chips"><li>LTspice</li><li>180 nm CMOS</li><li>Static logic design</li></ul>
+            <a class="doc" href="Vlsi%20CEP%20Report%20Group-04%20(1).pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>13 pages · 531 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="pid-motor" class="pc feat" data-g="pow">
+          <div class="pc-h"><span class="pc-cat">Control systems</span></div>
+          <div class="feat-g">
+            <div>
+              <h3>DC Gear Motor Position Control Using PID</h3>
+              <p class="d">Engineered a 100 Hz discrete PID position controller with anti-windup, integral separation, and 4×4 keypad set-point entry for a 12 V encoder gear motor. Validated in MATLAB/Simulink and Python, achieving a 75.3° phase margin, 2.2% overshoot, and 0.00° steady-state error under a 0.6 N·m load.</p>
+            </div>
+            <div class="kv">
+              <div><p class="lbl">Phase margin</p><b>75.3°</b></div>
+              <div><p class="lbl">Overshoot</p><b>2.2<small>%</small></b></div>
+              <div><p class="lbl">SS error</p><b>0.00°</b></div>
+              <div><p class="lbl">Loop rate</p><b>100<small>Hz</small></b></div>
+            </div>
+          </div>
+          <div class="pc-f">
+            <ul class="chips"><li>MATLAB/Simulink</li><li>Python</li><li>PID control</li></ul>
+            <a class="doc" href="DOC-20261209-WA0027%20(2).pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>16 pages · 1.2 MB</small></span></a>
+          </div>
+        </article>
+
+        <article id="ecg" class="pc" data-g="sig">
+          <div class="pc-h"><span class="pc-cat">Biomedical DSP</span></div>
+          <h3>ECG Noise Removal &amp; Pulse Rate Estimation</h3>
+          <p class="d">Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>Python</li><li>PyWavelets</li><li>SciPy</li></ul>
+            <a class="doc" href="open%20ended%20lab%20DSP.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>11 pages · 681 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="speech" class="pc" data-g="sig">
+          <div class="pc-h"><span class="pc-cat">DSP sessional</span></div>
+          <h3>Speech Enhancement via Spectral Subtraction</h3>
+          <p class="d">Multi-stage DSP pipeline combining custom FIR bandpass filtering, STFT spectral subtraction, and IIR smoothing to suppress stationary background noise from recorded voice.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>Python</li><li>STFT</li><li>FIR/IIR</li></ul>
+            <a class="doc" href="ReportNoiseCancellation.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>20 pages · 1.0 MB</small></span></a>
+          </div>
+        </article>
+
+        <article id="bpsk" class="pc" data-g="sig">
+          <div class="pc-h"><span class="pc-cat">Communication systems</span></div>
+          <h3>End-to-End BPSK System Simulation</h3>
+          <p class="d">Modeled a complete BPSK digital communication link over an AWGN channel in Python, validating simulated Bit Error Rates against theoretical complementary error functions.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>Python</li><li>AWGN channel</li><li>BER analysis</li></ul>
+            <a class="doc" href="Project%203602%20F.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 346 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="load-flow" class="pc" data-g="pow">
+          <div class="pc-h"><span class="pc-cat">Power system</span></div>
+          <h3>IEEE 5-Bus Load Flow Analysis</h3>
+          <p class="d">Evaluated steady-state behavior, bus voltage profiles, transmission line losses, and reactive power stability on an IEEE 5-bus network using PowerWorld Simulator.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>PowerWorld</li><li>Newton-Raphson</li><li>MATLAB</li></ul>
+            <a class="doc" href="ProjectReport.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 331 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="rlc" class="pc" data-g="ckt">
+          <div class="pc-h"><span class="pc-cat">Circuit simulation</span></div>
+          <h3>Hybrid Analog Circuit &amp; Resonance Analysis</h3>
+          <p class="d">Analyzed transient behavior, DC operating points, AC frequency sweeps, and parametric damping factors of RLC diode networks using NI Multisim.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>NI Multisim</li><li>LTspice</li><li>RLC filters</li></ul>
+            <a class="doc" href="EEE-3508_CEP_ET233053.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 265 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="fire-extinguisher" class="pc" data-g="ckt">
+          <div class="pc-h"><span class="pc-cat">Hardware prototype</span></div>
+          <h3>Automatic Fire Extinguisher System</h3>
+          <p class="d">Designed and prototyped an automated safety system using an IR receiver sensor, a BC547 transistor switching circuit, and a water pump for instant hazard response.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>Proteus</li><li>IR sensor</li><li>Hardware</li></ul>
+            <a class="doc" href="Project%20Report%2C%20ET233053%2C%20ET233057.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 741 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="led-chaser" class="pc" data-g="ckt">
+          <div class="pc-h"><span class="pc-cat">Digital logic</span></div>
+          <h3>LED Chaser Circuit (555 Timer + 4017 IC)</h3>
+          <p class="d">Built and simulated an astable multivibrator clock circuit (555 Timer) coupled with a CD4017 decade counter IC to achieve sequential LED chasing patterns.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>NE555 timer</li><li>CD4017 IC</li><li>Breadboard</li></ul>
+            <a class="doc" href="PROJECT-dld%20report.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>10 pages · 346 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="hydrogen-storage" class="pc" data-g="oth">
+          <div class="pc-h"><span class="pc-cat">Research study</span></div>
+          <h3>DFT Approaches for Hydrogen Storage in Graphene</h3>
+          <p class="d">Evaluated Density Functional Theory (DFT) transition metal decoration and vacancy doping on graphene (DVG-4-Ti) for optimal ambient hydrogen storage.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>DFT analysis</li><li>Materials Studio</li><li>Research review</li></ul>
+            <a class="doc" href="ET233053%20Presentation%20Slide.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 slides · 409 KB</small></span></a>
+          </div>
+        </article>
+
+        <article id="building-design" class="pc" data-g="oth">
+          <div class="pc-h"><span class="pc-cat">Civil engineering</span></div>
+          <h3>6-Story Building AutoCAD Design &amp; Cost Budget</h3>
+          <p class="d">Calculated Mouza map area, designed a 4-bed floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a 6-story building.</p>
+          <div class="pc-f">
+            <ul class="chips"><li>AutoCAD</li><li>Floor planning</li><li>Cost estimation</li></ul>
+            <a class="doc" href="CE%20PROJECT%20BY%20GROUP%207.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>15 pages · 6.9 MB</small></span></a>
+          </div>
+        </article>
+
+      </div>
+      <div class="pagefoot"><span>NHTF · Projects</span><span>Page 5 of 7</span></div>
+    </section>
+
+    <!-- ===================== 6 · LEADERSHIP ===================== -->
+    <section id="leadership" class="sheet" aria-labelledby="h-lead">
+      <header class="sec-h"><span class="sec-n">6</span><h2 id="h-lead" tabindex="-1">Leadership</h2><p class="lbl sec-k">Leadership &amp; extracurriculars</p></header>
+      <div class="ld">
+        <article>
+          <p class="lbl">Current role</p>
+          <h3>Assistant General Secretary</h3>
+          <p class="org">Rangunia Students Forum, IIUC</p>
+          <p>Managing organizational operations, student communications, and major institutional events.</p>
+        </article>
+        <article>
+          <p class="lbl">Former position</p>
+          <h3>Creative Team Executive</h3>
+          <p class="org">IIUC EEE Club</p>
+          <p>Spearheaded layout design, promotional media creation, event posters, and digital graphics for departmental activities.</p>
+        </article>
+      </div>
+      <div class="pagefoot"><span>NHTF · Leadership</span><span>Page 6 of 7</span></div>
+    </section>
+
+    <!-- ===================== 7 · CONTACT ===================== -->
+    <section id="contact" class="sheet dark" aria-labelledby="h-contact">
+      <header class="sec-h"><span class="sec-n">7</span><h2 id="h-contact" tabindex="-1">Contact</h2><p class="lbl sec-k">Information</p></header>
+      <p class="cn-big">Let's connect &amp; <em>collaborate</em></p>
+      <p class="cn-p">Have a question, an opportunity to share, or just want to say hello? <span>My inbox is always open.</span></p>
+      <div class="mailrow">
+        <a class="mail" href="mailto:fahimtalukder200@gmail.com">fahimtalukder200@gmail.com<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <button id="copy" class="btn sm copy" type="button" data-copy="fahimtalukder200@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy address</span></button>
+      </div>
+      <table class="tbl chan">
+        <caption class="lbl cap"><b>Table 7-1</b> · Other ways to reach me</caption>
+        <thead><tr><th scope="col">Channel</th><th scope="col">Address</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</span></th><td><a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" rel="noopener">linkedin.com/in/fahimtalukder06<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
+          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</span></th><td><a href="https://github.com/talukderfahim" target="_blank" rel="noopener">github.com/talukderfahim<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
+          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></th><td><a href="https://wa.me/fahimtalukder06" target="_blank" rel="noopener">@fahimtalukder06<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
+          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-facebook"/></svg>Facebook</span></th><td><a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" rel="noopener">Facebook profile<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
+          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</span></th><td><a href="https://www.instagram.com/fahimtalukder06" target="_blank" rel="noopener">@fahimtalukder06<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
+        </tbody>
+      </table>
+      <footer class="foot">
+        <span>&copy; 2026 MD. Nazmul Hossan Talukder Fahim</span>
+        <span>NHTF · Contact · Page 7 of 7</span>
+        <a href="#contact">Back to top &uarr;</a>
+      </footer>
+    </section>
+
+  </main>
 </div>
-<div class="soc">
-<a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-<a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-<a href="https://www.instagram.com/fahimtalukder06" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-<a href="https://github.com/talukderfahim" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-</div>
-</div>
-<figure class="fig">
-<i class="tick t1"></i><i class="tick t2"></i><i class="tick t3"></i><i class="tick t4"></i>
-<img src="Picsart_26-04-09_15-19-53-458.jpg" alt="MD. Nazmul Hossan Talukder Fahim" width="600" height="800" fetchpriority="high">
-<figcaption class="lbl"><span><b>Fig. 1</b> — The engineer</span><span>CTG, BD</span></figcaption>
-</figure>
-</div>
 
-<div class="spec">
-<div><span class="lbl">Birthday</span><b>4 January</b></div>
-<div><span class="lbl">Home</span><b>Chandragona, Rangunia, Chattogram, Bangladesh</b></div>
-<div><span class="lbl">Currently in</span><b>Bahaddarhat, Chandgaon, Chattogram, Bangladesh</b></div>
-</div>
-
-<div class="scope" aria-hidden="true">
-<div class="sbar">
-<div class="ch"><span><i style="background:var(--trace)"></i>CH1 · raw ECG + noise</span><span><i style="background:var(--trace2)"></i>CH2 · band-pass filtered</span></div>
-<div class="r">FS <b>360 Hz</b> &nbsp;·&nbsp; BPF <b>0.5–40 Hz</b> &nbsp;·&nbsp; HR <b id="hr">72</b> BPM</div>
-</div>
-<canvas id="scope"></canvas>
-</div>
-</div>
-</section>
-
-<section id="about" class="s">
-<div class="w">
-<div class="sh rv"><span class="n">01 / Vision</span><h2>Engineering mindset &amp; technical perspective</h2><p>I treat every project like a signal chain: the math goes in, simulation checks it, and something useful comes out. Each stage has to agree with the one before it.</p></div>
-
-<div class="flow rv">
-<article class="blk">
-<i class="port in"></i><i class="port out"></i>
-<div class="bh"><span>Stage 01</span><span>Theory &rarr; Model</span></div>
-<div class="bb">
-<div class="ic"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i></div>
-<h3>Start from first principles</h3>
-<p>Every design starts with the math: transfer functions, load-flow equations, device behaviour. I work out what the result <em>should</em> be before I simulate anything, so I can tell when something is wrong.</p>
-<ul class="chips"><li>MATLAB</li><li>Python</li><li>LaTeX</li></ul>
-</div>
-<div class="bf"><span class="lbl">Proven in</span><a href="#p02">P-02 · PID phase margin</a><a href="#p05">P-05 · BER vs erfc theory</a></div>
-</article>
-
-<div class="wire" aria-hidden="true"><svg viewBox="0 0 48 20" preserveAspectRatio="none"><path d="M0 10H40"/><path class="hd2" d="M36 4l8 6-8 6"/><circle r="3" cy="10"><animate attributeName="cx" from="0" to="40" dur="1.6s" repeatCount="indefinite"/></circle></svg></div>
-
-<article class="blk">
-<i class="port in"></i><i class="port out"></i>
-<div class="bh"><span>Stage 02</span><span>Model &rarr; Verify</span></div>
-<div class="bb">
-<div class="ic"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
-<h3>Check it in simulation</h3>
-<p>Calculations on paper are not enough. I build simulations in Python and EDA tools that behave like the real hardware, then debug step by step until theory and simulation agree.</p>
-<ul class="chips"><li>LTspice</li><li>Multisim</li><li>Proteus</li><li>PowerWorld</li></ul>
-</div>
-<div class="bf"><span class="lbl">Proven in</span><a href="#p01">P-01 · 184.5 ps CMOS delay</a><a href="#p06">P-06 · IEEE 5-bus load flow</a></div>
-</article>
-
-<div class="wire" aria-hidden="true"><svg viewBox="0 0 48 20" preserveAspectRatio="none"><path d="M0 10H40"/><path class="hd2" d="M36 4l8 6-8 6"/><circle r="3" cy="10"><animate attributeName="cx" from="0" to="40" dur="1.6s" begin=".8s" repeatCount="indefinite"/></circle></svg></div>
-
-<article class="blk out-blk">
-<i class="port in"></i>
-<div class="bh"><span>Stage 03</span><span>Verify &rarr; Impact</span></div>
-<div class="bb">
-<div class="ic"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
-<h3>Solve real problems</h3>
-<p>The goal is technology that works in the real world: more efficient power grids, better biomedical diagnostics, smarter hardware automation. Simple, reliable designs come first.</p>
-<ul class="chips"><li>Power grids</li><li>Biomedical</li><li>Automation</li></ul>
-</div>
-<div class="bf"><span class="lbl">Proven in</span><a href="#p03">P-03 · ECG heart-rate extraction</a><a href="#p08">P-08 · Auto fire extinguisher</a></div>
-</article>
-</div>
-
-<ul class="prin rv">
-<li><span class="mono">01</span>First principles</li>
-<li><span class="mono">02</span>Systematic debugging</li>
-<li><span class="mono">03</span>Computational precision</li>
-<li><span class="mono">04</span>Elegance &amp; reliability</li>
-</ul>
-</div>
-</section>
-
-<section id="education" class="s">
-<div class="w">
-<div class="sh rv"><span class="n">02 / Education</span><h2>Educational journey</h2></div>
-<div class="edu">
-<aside class="rv"><div class="big">2027</div><p class="lbl">Expected graduation</p></aside>
-<ol class="tl rv">
-<li class="hl"><span class="lbl">Undergraduate</span><div><h3>International Islamic University Chittagong</h3><p>B.Sc. in Electrical and Electronic Engineering (EEE)</p><span class="pill">Expected graduation: 2027</span></div></li>
-<li><span class="lbl">Higher secondary</span><div><h3>Rangunia Government College</h3><p>Science Group</p></div></li>
-<li><span class="lbl">Secondary education</span><div><h3>Rangunia Public School and College</h3></div></li>
-<li><span class="lbl">Secondary education</span><div><h3>Chittagong Engineering University School and College</h3></div></li>
-<li><span class="lbl">Primary education</span><div><h3>J. C. Das Govt. Primary School</h3></div></li>
-</ol>
-</div>
-</div>
-</section>
-
-<section id="skills" class="s">
-<div class="w">
-<div class="sh rv"><span class="n">03 / Skills</span><h2>Engineering &amp; technical skills</h2></div>
-<div class="sk rv">
-<div><h3>Simulation &amp; EDA</h3><ul class="chips"><li>NI Multisim</li><li>LTspice</li><li>Proteus</li><li>PowerWorld</li><li>Simulink</li><li>Cadence Virtuoso</li><li>Microwind</li><li>Materials Studio</li></ul></div>
-<div><h3>Programming</h3><ul class="chips"><li>Python</li><li>html</li><li>MATLAB</li><li>MikroC</li><li>LaTeX</li></ul></div>
-<div><h3>Design &amp; hardware</h3><ul class="chips"><li>AutoCAD</li><li>KiCad</li><li>Microcontrollers</li></ul></div>
-</div>
-</div>
-</section>
-
-<section id="projects" class="s">
-<div class="w">
-<div class="sh rv"><span class="n">04 / Projects</span><h2>Complex engineering projects &amp; works</h2><p>Featured engineering projects, Python simulations, hardware prototypes, and research presentations.</p></div>
-
-<div class="flt" role="group" aria-label="Filter projects">
-<button type="button" data-f="all" aria-pressed="true">All<span>11</span></button>
-<button type="button" data-f="sig" aria-pressed="false">Signals &amp; comms<span>3</span></button>
-<button type="button" data-f="pow" aria-pressed="false">Power &amp; control<span>2</span></button>
-<button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>4</span></button>
-<button type="button" data-f="oth" aria-pressed="false">Research &amp; other<span>2</span></button>
-</div>
-
-<div class="pg">
-
-<article id="p01" class="pc feat" data-g="ckt"><div class="pt lbl"><span class="cat">VLSI IC design</span><span>P-01</span></div><h3>1-Bit Binary Comparator IC (180 nm CMOS)</h3><p class="d">Designed a 16-transistor static CMOS 1-bit magnitude comparator using two inverters and three sized NOR2 gates for glitch-free one-hot outputs. Verified via LTspice transient analysis, achieving a 184.5 ps worst-case propagation delay and 3.65 µW average power.</p>
-<div class="kv"><div><span class="lbl">Delay (worst)</span><b>184.5 ps</b></div><div><span class="lbl">Avg power</span><b>3.65 µW</b></div><div><span class="lbl">Transistors</span><b>16</b></div><div><span class="lbl">Process</span><b>180 nm</b></div></div>
-<div class="pf"><ul class="chips"><li>LTspice</li><li>180 nm CMOS</li><li>Static logic design</li></ul><a class="pdf" href="Vlsi%20CEP%20Report%20Group-04%20(1).pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p02" class="pc feat" data-g="pow"><div class="pt lbl"><span class="cat">Control systems</span><span>P-02</span></div><h3>DC Gear Motor Position Control Using PID</h3><p class="d">Engineered a 100 Hz discrete PID position controller with anti-windup, integral separation, and 4×4 keypad set-point entry for a 12 V encoder gear motor. Validated in MATLAB/Simulink and Python, achieving a 75.3° phase margin, 2.2% overshoot, and 0.00° steady-state error under a 0.6 N·m load.</p>
-<div class="kv"><div><span class="lbl">Phase margin</span><b>75.3°</b></div><div><span class="lbl">Overshoot</span><b>2.2%</b></div><div><span class="lbl">SS error</span><b>0.00°</b></div><div><span class="lbl">Loop rate</span><b>100 Hz</b></div></div>
-<div class="pf"><ul class="chips"><li>MATLAB/Simulink</li><li>Python</li><li>PID control</li></ul><a class="pdf" href="DOC-20261209-WA0027%20(2).pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p03" class="pc" data-g="sig"><div class="pt lbl"><span class="cat">Biomedical DSP</span><span>P-03</span></div><h3>ECG Noise Removal &amp; Pulse Rate Estimation</h3><p class="d">Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.</p>
-<div class="pf"><ul class="chips"><li>Python</li><li>PyWavelets</li><li>SciPy</li></ul><a class="pdf" href="open%20ended%20lab%20DSP.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p04" class="pc" data-g="sig"><div class="pt lbl"><span class="cat">DSP sessional</span><span>P-04</span></div><h3>Speech Enhancement via Spectral Subtraction</h3><p class="d">Multi-stage DSP pipeline combining custom FIR bandpass filtering, STFT spectral subtraction, and IIR smoothing to suppress stationary background noise from recorded voice.</p>
-<div class="pf"><ul class="chips"><li>Python</li><li>STFT</li><li>FIR/IIR</li></ul><a class="pdf" href="ReportNoiseCancellation.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p05" class="pc" data-g="sig"><div class="pt lbl"><span class="cat">Communication systems</span><span>P-05</span></div><h3>End-to-End BPSK System Simulation</h3><p class="d">Modeled a complete BPSK digital communication link over an AWGN channel in Python, validating simulated Bit Error Rates against theoretical complementary error functions.</p>
-<div class="pf"><ul class="chips"><li>Python</li><li>AWGN channel</li><li>BER analysis</li></ul><a class="pdf" href="Project%203602%20F.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p06" class="pc" data-g="pow"><div class="pt lbl"><span class="cat">Power system</span><span>P-06</span></div><h3>IEEE 5-Bus Load Flow Analysis</h3><p class="d">Evaluated steady-state behavior, bus voltage profiles, transmission line losses, and reactive power stability on an IEEE 5-bus network using PowerWorld Simulator.</p>
-<div class="pf"><ul class="chips"><li>PowerWorld</li><li>Newton-Raphson</li><li>MATLAB</li></ul><a class="pdf" href="ProjectReport.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p07" class="pc" data-g="ckt"><div class="pt lbl"><span class="cat">Circuit simulation</span><span>P-07</span></div><h3>Hybrid Analog Circuit &amp; Resonance Analysis</h3><p class="d">Analyzed transient behavior, DC operating points, AC frequency sweeps, and parametric damping factors of RLC diode networks using NI Multisim.</p>
-<div class="pf"><ul class="chips"><li>NI Multisim</li><li>LTspice</li><li>RLC filters</li></ul><a class="pdf" href="EEE-3508_CEP_ET233053.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p08" class="pc" data-g="ckt"><div class="pt lbl"><span class="cat">Hardware prototype</span><span>P-08</span></div><h3>Automatic Fire Extinguisher System</h3><p class="d">Designed and prototyped an automated safety system using an IR receiver sensor, a BC547 transistor switching circuit, and a water pump for instant hazard response.</p>
-<div class="pf"><ul class="chips"><li>Proteus</li><li>IR sensor</li><li>Hardware</li></ul><a class="pdf" href="Project%20Report%2C%20ET233053%2C%20ET233057.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p09" class="pc" data-g="ckt"><div class="pt lbl"><span class="cat">Digital logic</span><span>P-09</span></div><h3>LED Chaser Circuit (555 Timer + 4017 IC)</h3><p class="d">Built and simulated an astable multivibrator clock circuit (555 Timer) coupled with a CD4017 decade counter IC to achieve sequential LED chasing patterns.</p>
-<div class="pf"><ul class="chips"><li>NE555 timer</li><li>CD4017 IC</li><li>Breadboard</li></ul><a class="pdf" href="PROJECT-dld%20report.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p10" class="pc" data-g="oth"><div class="pt lbl"><span class="cat">Research study</span><span>P-10</span></div><h3>DFT Approaches for Hydrogen Storage in Graphene</h3><p class="d">Evaluated Density Functional Theory (DFT) transition metal decoration and vacancy doping on graphene (DVG-4-Ti) for optimal ambient hydrogen storage.</p>
-<div class="pf"><ul class="chips"><li>DFT analysis</li><li>Materials Studio</li><li>Research review</li></ul><a class="pdf" href="ET233053%20Presentation%20Slide.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-<article id="p11" class="pc" data-g="oth"><div class="pt lbl"><span class="cat">Civil engineering</span><span>P-11</span></div><h3>6-Story Building AutoCAD Design &amp; Cost Budget</h3><p class="d">Calculated Mouza map area, designed a 4-bed floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a 6-story building.</p>
-<div class="pf"><ul class="chips"><li>AutoCAD</li><li>Floor planning</li><li>Cost estimation</li></ul><a class="pdf" href="CE%20PROJECT%20BY%20GROUP%207.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View project PDF</a></div></article>
-
-</div>
-</div>
-</section>
-
-<section id="leadership" class="s">
-<div class="w">
-<div class="sh rv"><span class="n">05 / Leadership</span><h2>Leadership &amp; extracurriculars</h2></div>
-<div class="ld">
-<article class="rv"><span class="lbl">Current role</span><h3>Assistant General Secretary</h3><p class="or">Rangunia Students Forum, IIUC</p><p>Managing organizational operations, student communications, and major institutional events.</p></article>
-<article class="rv"><span class="lbl">Former position</span><h3>Creative Team Executive</h3><p class="or">IIUC EEE Club</p><p>Spearheaded layout design, promotional media creation, event posters, and digital graphics for departmental activities.</p></article>
-</div>
-</div>
-</section>
-
-<section id="contact" class="cn">
-<div class="w">
-<span class="lbl">06 / Contact</span>
-<h2>Let's connect &amp; <em>collaborate</em></h2>
-<p>Whether you want to discuss power systems, digital signal processing projects, or engineering collaborations, my inbox is always open.</p>
-<a class="mail" href="mailto:fahimtalukder200@gmail.com">fahimtalukder200@gmail.com <i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></a>
-<div class="cta"><a class="bt" href="https://wa.me/fahimtalukder06" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> @fahimtalukder06</a></div>
-<div class="soc">
-<a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-<a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-<a href="https://www.instagram.com/fahimtalukder06" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-<a href="https://github.com/talukderfahim" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-</div>
-<footer><span>&copy; 2026 MD. Nazmul Hossan Talukder Fahim.</span><span>Chattogram, Bangladesh</span></footer>
-</div>
-</section>
-</main>
 
 <script>
-// mobile menu
-const hd=document.getElementById('hd'),nav=document.getElementById('nav'),mb=document.getElementById('mb'),ic=mb.querySelector('i');
-const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu');ic.className=o?'fa-solid fa-xmark':'fa-solid fa-bars'};
-mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!hd.contains(e.target))setMenu(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// project filter
-const fb=document.querySelectorAll('.flt button'),cards=document.querySelectorAll('.pc');
-fb.forEach(b=>b.addEventListener('click',()=>{
-  const f=b.dataset.f;fb.forEach(x=>x.setAttribute('aria-pressed',x===b));
-  cards.forEach(c=>{c.hidden=!(f==='all'||c.dataset.g===f)});
-}));
+  /* Smooth in-page scrolling, switched on once the page (and its fonts) have loaded */
+  addEventListener('load', () => document.documentElement.classList.add('smooth'));
 
-// 'Proven in' links: show all projects, then jump to the card
-document.querySelectorAll('.bf a').forEach(a=>a.addEventListener('click',()=>{const all=document.querySelector('.flt [data-f=all]');if(all.getAttribute('aria-pressed')!=='true')all.click();const c=document.querySelector(a.getAttribute('href'));if(c){c.animate([{boxShadow:'0 0 0 4px #e8590c'},{boxShadow:'0 0 0 0 transparent'}],{duration:1600,delay:500})}}));
-
-// reveal on scroll
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if('IntersectionObserver'in window&&!reduce){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
-
-// oscilloscope: synthetic ECG, raw (noisy) vs filtered
-(()=>{
-  const cv=document.getElementById('scope'),cx=cv.getContext('2d');let W,H,dpr;
-  const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};
-  size();addEventListener('resize',size);
-  const g=(x,m,s,a)=>a*Math.exp(-((x-m)**2)/(2*s*s));
-  const ecg=p=>g(p,.18,.025,.12)-g(p,.36,.008,.14)+g(p,.4,.011,1)-g(p,.44,.01,.25)+g(p,.66,.045,.3);
-  const per=0.833; // 72 BPM
-  const clean=t=>ecg((t%per)/per);
-  const noisy=t=>clean(t)+.12*Math.sin(2*Math.PI*.33*t)+.07*Math.sin(2*Math.PI*50*t)+(Math.random()-.5)*.12;
-  let t0=performance.now();
-  const draw=now=>{
-    const t=(now-t0)/1000,span=3.2;
-    cx.clearRect(0,0,W,H);
-    cx.strokeStyle='#1d252e';cx.lineWidth=1;
-    for(let x=0;x<=W;x+=W/16){cx.beginPath();cx.moveTo(x,0);cx.lineTo(x,H);cx.stroke()}
-    for(let y=0;y<=H;y+=H/6){cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.stroke()}
-    const tr=(fn,col,base,amp,glow)=>{
-      cx.beginPath();cx.strokeStyle=col;cx.lineWidth=1.6;cx.shadowColor=col;cx.shadowBlur=glow;
-      for(let i=0;i<=W;i+=2){const tt=t-span+(i/W)*span,y=base-fn(tt)*amp;i?cx.lineTo(i,y):cx.moveTo(i,y)}
-      cx.stroke();cx.shadowBlur=0;
-    };
-    tr(noisy,'#ff8a3d',H*.42,H*.3,6);
-    tr(clean,'#7fb4ff',H*.9,H*.3,6);
-    if(!reduce)requestAnimationFrame(draw);
+  /* Contents menu on small screens */
+  const toc = $('#toc'), menuBtn = $('#menu-btn');
+  const setMenu = open => {
+    toc.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    $('use', menuBtn).setAttribute('href', open ? '#i-x' : '#i-menu');
   };
-  requestAnimationFrame(draw);
+  menuBtn.addEventListener('click', () => setMenu(!toc.classList.contains('open')));
+  $$('a', toc).forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('click', e => {
+    if (toc.classList.contains('open') && !toc.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && toc.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+
+  /* Print / save as PDF */
+  $$('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
+
+  /* Project filter */
+  const fbtns = $$('.flt button'), cards = $$('.pc'), live = $('#flt-live');
+  fbtns.forEach(b => b.addEventListener('click', () => {
+    const f = b.dataset.f;
+    let shown = 0;
+    fbtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    cards.forEach(c => {
+      const show = f === 'all' || c.dataset.g === f;
+      c.hidden = !show;
+      if (show) shown++;
+    });
+    live.textContent = `Showing ${shown} of ${cards.length} projects`;
+  }));
+
+  /* Pages: each item in the contents opens as its own page, chosen by the
+     address (#skills, #projects ...). A link to anything inside a page, such
+     as a project card, opens that page and scrolls to it. */
+  const root = document.documentElement;
+  const pages = $$('main > section.sheet');
+  const tocLinks = new Map($$('.toc a').map(a => [a.hash.slice(1), a]));
+  const nameOf = page => { const a = tocLinks.get(page.id); return a ? a.lastChild.textContent.trim() : page.id; };
+  const baseTitle = document.title;
+  const pageOf = el => (el ? el.closest('main > section.sheet') : null);
+  let current = null;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+  // Previous / next buttons at the foot of every page
+  pages.forEach((page, i) => {
+    const nav = document.createElement('nav');
+    nav.className = 'pager';
+    nav.setAttribute('aria-label', 'Previous and next page');
+    [[pages[i - 1], 'prev', 'Previous'], [pages[i + 1], 'next', 'Next']].forEach(([to, cls, word]) => {
+      if (!to) return;
+      const a = document.createElement('a'), small = document.createElement('small'), name = document.createElement('span');
+      a.className = cls;
+      a.href = '#' + to.id;
+      small.textContent = `${word} · Page ${pages.indexOf(to) + 1}`;
+      name.textContent = nameOf(to);
+      a.append(small, name);
+      nav.append(a);
+    });
+    page.insertBefore(nav, $('.pagefoot, .foot', page));
+  });
+
+  const show = (id, { focus = false } = {}) => {
+    const target = id ? document.getElementById(id) : null;
+    const page = pageOf(target) || (target ? current : null) || pages[0];
+    pages.forEach(p => { p.hidden = p !== page; });
+    current = page;
+    tocLinks.forEach((a, key) => {
+      if (key === page.id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    document.title = page === pages[0] ? baseTitle : `${nameOf(page)} | MD. Nazmul Hossan Talukder Fahim`;
+    const card = target && target.classList.contains('pc') ? target : null;
+    if (card && card.hidden) $('.flt [data-f="all"]').click();   // hidden by the project filter
+    // jump straight to the new page rather than smooth-scrolling across it
+    const smooth = root.classList.contains('smooth');
+    root.classList.remove('smooth');
+    void root.offsetHeight;
+    if (target && target !== page) target.scrollIntoView(); else scrollTo(0, 0);
+    if (smooth) root.classList.add('smooth');
+    if (focus) {
+      const f = target && target !== page ? target : $('h1, h2', page);
+      if (!f.hasAttribute('tabindex')) f.setAttribute('tabindex', '-1');
+      f.focus({ preventScroll: true });
+    }
+    if (focus && card && !reduce) { card.classList.remove('flash'); void card.offsetWidth; card.classList.add('flash'); }
+  };
+
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!pageOf(id && document.getElementById(id))) return;   // e.g. the skip link
+    e.preventDefault();
+    if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+    show(id, { focus: true });
+  });
+  const fromAddress = () => show(decodeURIComponent(location.hash.slice(1)));
+  addEventListener('popstate', fromAddress);
+  addEventListener('hashchange', fromAddress);
+  fromAddress();
+
+  /* Skills: count the tools in each group, so adding an <li> is all it takes */
+  $$('.sk-grp').forEach(g => {
+    const n = $$('.sk-items li', g).length, out = $('.sk-n', g);
+    if (out) out.textContent = `${n} ${n === 1 ? 'tool' : 'tools'}`;
+  });
+
+  /* Copy the e-mail address */
+  const copy = $('#copy');
+  if (copy) copy.addEventListener('click', async () => {
+    const text = copy.dataset.copy, label = $('span', copy), icon = $('use', copy);
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; }
+    catch {
+      const t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.append(t); t.select();
+      try { ok = document.execCommand('copy'); } catch { ok = false; }
+      t.remove();
+    }
+    label.textContent = ok ? 'Copied' : 'Copy failed';
+    icon.setAttribute('href', ok ? '#i-check' : '#i-copy');
+    setTimeout(() => { label.textContent = 'Copy address'; icon.setAttribute('href', '#i-copy'); }, 2000);
+  });
 })();
 </script>
 </body>
