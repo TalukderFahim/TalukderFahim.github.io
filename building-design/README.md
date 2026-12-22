@@ -14,6 +14,7 @@ A piece of land is measured and divided, a floor with four bedrooms and its wiri
 |---|---|
 | `floor_plan.dxf` | Plot, floor plan and wiring on separate layers. Lights, fans and switches are blocks, so a drawing program can count them. |
 | `land_plot.dxf` | The land with its four sides, divided into five equal parts. |
+| `quantities.py` | Calculates the materials from the floor plan. It needs only [Python](https://www.python.org): `python quantities.py`. |
 
 DXF files open in AutoCAD and in free programs such as [LibreCAD](https://librecad.org). One unit is one inch.
 
@@ -40,6 +41,29 @@ DXF files open in AutoCAD and in free programs such as [LibreCAD](https://librec
 | **Whole building** | **12,189,570** |
 
 This is 2,031,595 TK per floor. The construction alone costs about 1,807 TK per sq ft. The prices are from 2024.
+
+## Materials
+
+For the whole building with foundation and waste, calculated from the floor plan:
+
+| Material | Quantity |
+|---|---:|
+| Cement | 2,050 bags |
+| Sand | 6,320 cu ft |
+| Aggregate | 5,880 cu ft |
+| Steel | 19,300 kg |
+| Bricks | 56,300 |
+| Paint | 345 liters |
+| Flooring | 5,400 sq ft |
+| Tiles, 1 × 1 ft | 5,940 |
+| Doors | 60 |
+| Windows | 60 |
+
+Wall lengths, doors, windows and areas come from the plan. There is no structural drawing, so usual sizes are assumed:
+
+- 10 ft from floor to floor, 5-inch slab, beams 10 × 18 inches, 12 columns of 12 × 15 inches with footings of 6.25 × 6.25 ft
+- concrete 1 : 1.5 : 3, brickwork 5 inches thick with mortar 1 : 5, half an inch of plaster on both sides
+- the openings to the kitchen and to the balcony count as doors
 
 ## If you use it
 
