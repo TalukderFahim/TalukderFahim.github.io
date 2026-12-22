@@ -40,11 +40,7 @@ The load resistor R2 is parallel to the capacitor. This gives the natural freque
 \omega_0 = \sqrt{\frac{1 + R_1/R_2}{L_1 C_1}} \qquad \zeta = \frac{1}{2\,\omega_0}\left(\frac{R_1}{L_1} + \frac{1}{R_2 C_1}\right)
 ```
 
-## Corrections to the report
-
-The report first calculated with L1 = 10 mH and added R2 in series with R1. This gave a resonance at 1.59 kHz and a wider band for a larger R1, which does not fit the circuit. The last page of the report now has the corrected calculation, with the same values as above.
-
 ## More
 
-- Full report: [PDF, 7 pages](https://talukderfahim.github.io/EEE-3508_CEP_ET233053.pdf), corrections on the last page
+- Full report: [PDF, 6 pages](https://talukderfahim.github.io/EEE-3508_CEP_ET233053.pdf)
 - All my projects: https://talukderfahim.github.io/
