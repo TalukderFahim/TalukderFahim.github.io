@@ -1341,11 +1341,11 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <div class="pc-h"><span class="pc-cat">Circuit simulation</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M14 3V28H56M35.5 11V28"/><path d="M16.5 25.5C27 24.5 30.5 21 32.6 12.5C33.7 8 34.4 6 35.5 6S37.3 8 38.4 12.5C40.5 21 44 24.5 54.5 25.5"/></svg></div>
           <h3>Hybrid Analog Circuit &amp; Resonance Analysis</h3>
           <p class="d">Analyzed transient behavior, DC operating points, AC frequency sweeps, and parametric damping factors of RLC diode networks using NI Multisim.</p>
-          <div class="kv"><div><p class="lbl">Resonance</p><b>1.59<small>kHz</small></b></div><div><p class="lbl">Capacitor, DC</p><b>2.5<small>V</small></b></div><div><p class="lbl">Inductor current</p><b>2.5<small>mA</small></b></div><div><p class="lbl">R sweep</p><b>0.1–2<small>kΩ</small></b></div></div>
-          <details class="more"><summary>How it was done</summary><ul><li>The 1N4148 diode is reverse-biased at the operating point and carries no current.</li><li>With the AC source on, the capacitor voltage swings as a sine wave around its DC value.</li><li>Sweep over 100 Ω, 500 Ω, 1 kΩ and 2 kΩ: more resistance gives more damping and a wider band.</li></ul></details>
+          <div class="kv"><div><p class="lbl">AC source</p><b>1<small>kHz</small></b></div><div><p class="lbl">Capacitor, DC</p><b>2.5<small>V</small></b></div><div><p class="lbl">Inductor current</p><b>2.5<small>mA</small></b></div><div><p class="lbl">R sweep</p><b>0.1–2<small>kΩ</small></b></div></div>
+          <details class="more"><summary>How it was done</summary><ul><li>The 1N4148 diode is reverse-biased at the operating point and carries no current.</li><li>With the AC source on, the capacitor voltage swings as a sine wave around its DC value.</li><li>Sweep over 100 Ω, 500 Ω, 1 kΩ and 2 kΩ: more resistance gives more damping and a narrower band.</li></ul></details>
           <div class="pc-f">
             <ul class="chips"><li>NI Multisim</li><li>LTspice</li><li>RLC filters</li></ul>
-            <a class="doc" href="EEE-3508_CEP_ET233053.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 265 KB</small></span></a>
+            <div class="docs"><a class="doc" href="EEE-3508_CEP_ET233053.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 265 KB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/rlc-resonance" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View circuit<small>LTspice</small></span></a></div>
           </div>
         </article>
 

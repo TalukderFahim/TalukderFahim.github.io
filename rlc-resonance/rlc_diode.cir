@@ -1,0 +1,39 @@
+* Hybrid analog circuit: DC and AC source, R1, L1, capacitor with load resistor and diode
+* Rebuilt from the project report. Run all analyses with: ngspice -b rlc_diode.cir
+
+V2 dc  0   DC 5
+V1 in  dc  DC 0 AC 1 SIN(0 1 1k)
+R1 in  a   1k
+L1 a   out 1m
+C1 out 0   1u
+R2 out 0   1k
+D1 0   out D1N4148
+.model D1N4148 D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n)
+
+.control
+set noaskquit
+op
+echo "DC operating point: capacitor voltage, inductor current, diode current"
+print v(out) i(L1) @d1[id]
+
+tran 2u 5m
+echo "Transient, 3 to 5 ms: lowest and highest capacitor voltage and inductor current"
+meas tran v_low  MIN v(out) from=3m to=5m
+meas tran v_high MAX v(out) from=3m to=5m
+meas tran i_low  MIN i(L1) from=3m to=5m
+meas tran i_high MAX i(L1) from=3m to=5m
+
+echo "Frequency response for R1 = 10, 100, 500, 1000 and 2000 ohm"
+foreach r 10 100 500 1000 2000
+  alter R1 = $r
+  ac dec 500 10 1meg
+  echo "R1 = $r ohm: highest gain and its frequency, frequency where the gain is 3 dB lower than at 10 Hz"
+  meas ac low   FIND vm(out) AT=10
+  meas ac g_max MAX vm(out)
+  meas ac f_max MAX_AT vm(out)
+  let edge = low / sqrt(2)
+  meas ac f_3dB WHEN vm(out)=edge FALL=1
+end
+quit
+.endc
+.end

@@ -21,6 +21,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 | Speech Enhancement via Spectral Subtraction | Python | [`speech-enhancement`](speech-enhancement) |
 | End-to-End BPSK System Simulation | Python | [`bpsk-ber-simulation`](bpsk-ber-simulation) |
 | IEEE 5-Bus Load Flow Analysis | MATLAB | [`ieee-5-bus-load-flow`](ieee-5-bus-load-flow) |
+| Hybrid Analog Circuit & Resonance Analysis | LTspice | [`rlc-resonance`](rlc-resonance) |
 
 ## Files
 
@@ -29,7 +30,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 | `index.html` | The whole website: content, styles and scripts in one file |
 | `Picsart_26-04-09_15-19-53-458.jpg` | Portrait |
 | `*.pdf` | Project reports, linked from the project cards |
-| `cmos-comparator/`, `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/`, `ieee-5-bus-load-flow/` | Code, figures and descriptions of these projects |
+| `cmos-comparator/`, `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/`, `ieee-5-bus-load-flow/`, `rlc-resonance/` | Code, figures and descriptions of these projects |
 
 ## How to change it
 
