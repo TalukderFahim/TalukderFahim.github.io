@@ -22,7 +22,7 @@ Removes the noise from a real ECG recording in two ways, then measures the heart
 - Only the Butterworth filter removes the slow drift of the baseline. The wavelet method leaves the lowest frequencies as they are.
 - The spectrum gives the heart rate only in steps of 3.75 BPM, which explains the small difference between the two values.
 
-![Raw signal, both filtered signals with the detected R peaks, both histograms of the RR intervals and the spectra](ecg_result.png)
+![Raw signal, both filtered signals with the detected R peaks, both histograms of the RR intervals and the spectra](ECG%20result.png)
 
 ## Run it
 
@@ -36,7 +36,7 @@ Removes the noise from a real ECG recording in two ways, then measures the heart
 3. Start the script:
 
    ```bash
-   python ecg_pulse_rate.py
+   python Noise_Removal_and_Pulse_Rate_Estimation_from_an_ECG_Signal.py
    ```
 
 It prints the four heart rates and shows the figure.

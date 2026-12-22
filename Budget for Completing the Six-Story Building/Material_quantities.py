@@ -2,7 +2,7 @@
 
 Lengths are in feet, areas in square feet and volumes in cubic feet. The report has no
 structural drawing, so the sizes of slab, beams, columns and footings are usual values.
-Run with: python quantities.py
+Run with: python Material_quantities.py
 """
 INCH = 1 / 12
 

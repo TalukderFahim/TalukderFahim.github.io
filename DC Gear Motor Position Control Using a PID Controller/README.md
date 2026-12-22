@@ -2,11 +2,11 @@
 
 A Simulink model that turns the shaft of a 12 V gear motor to an angle typed on a 4×4 keypad and holds it there under load. This is a simulation; no hardware was built.
 
-![Simulink run: the keys pressed, the typed angle and the shaft angle with a load after 5 seconds](simulink_run.png)
+![Simulink run: the keys pressed, the typed angle and the shaft angle with a load after 5 seconds](Simulink%20result.png)
 
 ## How it works
 
-![The Simulink model: keypad, PID controller, motor and encoder](simulink_model.png)
+![The Simulink model: keypad, PID controller, motor and encoder](Simulink%20model.png)
 
 - **Keypad:** the model presses the keys 1, 2, C (clear), 9, 5, B (delete), 0 and E (enter). A decoder builds the angle from them, here 90°.
 - **Controller:** Kp = 14, Ki = 12, Kd = 1.4. The angle is measured every 10 ms, so 100 times per second.

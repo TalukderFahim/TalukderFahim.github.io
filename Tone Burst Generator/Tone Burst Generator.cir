@@ -1,5 +1,5 @@
 * Tone burst generator with NE555 and 2N2222
-* Rebuilt from the project report. Run with: ngspice -b tone_burst.cir
+* Rebuilt from the project report. Run with: ngspice -b "Tone Burst Generator.cir"
 
 .param rtone=47k      ; R2 sets the tone: a smaller value makes it higher
 .param rhold=10k      ; R4 sets how long the tone goes on after the button is released

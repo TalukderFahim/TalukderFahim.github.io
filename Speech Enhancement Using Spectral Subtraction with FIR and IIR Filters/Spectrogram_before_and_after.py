@@ -1,8 +1,8 @@
 # Spectrograms before and after the whole pipeline.
-# The import runs speech_enhancement.py first.
+# The import runs the speech enhancement first.
 import numpy as np
 import matplotlib.pyplot as plt
-from speech_enhancement import data, iir_output, sample_rate
+from Speech_Enhancement_Using_Spectral_Subtraction_with_FIR_and_IIR_Filters import data, iir_output, sample_rate
 
 def spec_db(x, n=1024, hop=512):
     w = np.hamming(n)
@@ -10,7 +10,7 @@ def spec_db(x, n=1024, hop=512):
     return 20 * np.log10(np.abs(np.fft.rfft(frames, axis=1)).T + 1e-6)
 
 sample_title = "Audio Sample -2, Environment: Beside Highway"
-out_png = 'spectrogram_highway.png'
+out_png = 'Spectrogram before and after.png'
 
 orig = data.astype(float)
 ref = spec_db(orig).max()

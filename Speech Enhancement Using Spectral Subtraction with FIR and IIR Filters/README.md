@@ -2,7 +2,7 @@
 
 Reduces steady background noise in a recorded voice, in Python. All filters are written from their equations, without ready-made filter functions.
 
-![Spectrogram of the recording beside a highway, before and after the three stages](spectrogram_highway.png)
+![Spectrogram of the recording beside a highway, before and after the three stages](Spectrogram%20before%20and%20after.png)
 
 ## How it works
 
@@ -26,14 +26,14 @@ Reduces steady background noise in a recorded voice, in Python. All filters are 
 3. Start the script:
 
    ```bash
-   python speech_enhancement.py
+   python Speech_Enhancement_Using_Spectral_Subtraction_with_FIR_and_IIR_Filters.py
    ```
 
-It saves a WAV file after each stage and shows the four signals. `spectrogram.py` does the same and then draws the picture above. For another recording, change `file_path` and the title of the figure.
+It saves a WAV file after each stage and shows the four signals. `Spectrogram_before_and_after.py` does the same and then draws the picture above. For another recording, change `file_path` and the title of the figure.
 
 ## Result
 
-![Recording beside a highway: the original signal and the signal after each stage](waveform_highway.png)
+![Recording beside a highway: the original signal and the signal after each stage](Waveforms%20after%20each%20stage.png)
 
 Tested with three recordings: at home, beside a highway and in a busy street. The clearest result is beside the highway, where the noise is steady. The saved result for the busy street was made with `alpha = 4`, the other two with `alpha = 2`.
 

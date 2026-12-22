@@ -4,25 +4,25 @@ Simulates a circuit with a DC source, an AC source, an inductor, a capacitor wit
 
 **About these files:** the project was done in NI Multisim, but the original file is lost. The files here were rebuilt later from the circuit in the report.
 
-![The circuit in Multisim: V1 and V2 in series with R1 and L1, and C1, R2 and the diode D1 in parallel](circuit.png)
+![The circuit in Multisim: V1 and V2 in series with R1 and L1, and C1, R2 and the diode D1 in parallel](Circuit%20diagram.png)
 
 ## Files
 
-| File | What it is |
+| File type | What it is |
 |---|---|
-| `rlc_diode.asc` | The circuit for [LTspice](https://www.analog.com/ltspice), which is free. It shows the frequency response for five values of R1. |
-| `rlc_diode.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b rlc_diode.cir` runs all analyses and prints the results. |
+| `.asc` | The circuit for [LTspice](https://www.analog.com/ltspice), which is free. It shows the frequency response for five values of R1. |
+| `.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b "Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques.cir"` runs all analyses and prints the results. |
 
 ## Operating point and transient response
 
 - At the operating point, the capacitor has 2.5 V and the inductor carries 2.5 mA. The diode is reverse-biased and carries no current.
 - With the 1 kHz source, the capacitor voltage swings by ±0.15 V around 2.5 V and the inductor current by ±0.97 mA around 2.5 mA. The voltage never comes near 0 V, so the diode stays off.
 
-![Capacitor voltage and inductor current over 5 ms](transient.png)
+![Capacitor voltage and inductor current over 5 ms](Transient%20analysis.png)
 
 ## Frequency response
 
-![Frequency response for five values of R1. Only 10 ohm gives a resonance peak](frequency_response.png)
+![Frequency response for five values of R1. Only 10 ohm gives a resonance peak](Frequency%20response.png)
 
 | R1 | Damping ratio | Resonance peak | -3 dB frequency |
 |---:|---:|---|---:|

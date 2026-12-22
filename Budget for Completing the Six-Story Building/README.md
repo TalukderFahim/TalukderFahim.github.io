@@ -4,7 +4,7 @@ A piece of land is measured and divided, a floor with four bedrooms and its wiri
 
 | Floor plan | Wiring plan |
 |---|---|
-| ![Floor plan with four bedrooms, dining area, kitchen, three toilets, balcony and stairs](floor_plan.png) | ![The same floor with lights, fans, switches and wires](wiring_plan.png) |
+| ![Floor plan with four bedrooms, dining area, kitchen, three toilets, balcony and stairs](Floor%20plan.png) | ![The same floor with lights, fans, switches and wires](Wiring%20plan.png) |
 
 **About these files:** the plans were made in AutoCAD. The files here were drawn later from the report, in real size, with the plot at exactly 44 × 50 ft.
 
@@ -12,9 +12,9 @@ A piece of land is measured and divided, a floor with four bedrooms and its wiri
 
 | File | What it is |
 |---|---|
-| `floor_plan.dxf` | Plot, floor plan and wiring on separate layers. Lights, fans and switches are blocks, so a drawing program can count them. |
-| `land_plot.dxf` | The land with its four sides, divided into five equal parts. |
-| `quantities.py` | Calculates the materials from the floor plan. It needs only [Python](https://www.python.org): `python quantities.py`. |
+| `Floor plan.dxf` | Plot, floor plan and wiring on separate layers. Lights, fans and switches are blocks, so a drawing program can count them. |
+| `Land plot.dxf` | The land with its four sides, divided into five equal parts. |
+| `Material_quantities.py` | Calculates the materials from the floor plan. It needs only [Python](https://www.python.org): `python Material_quantities.py`. |
 
 DXF files open in AutoCAD and in free programs such as [LibreCAD](https://librecad.org). One unit is one inch.
 
@@ -22,7 +22,7 @@ DXF files open in AutoCAD and in free programs such as [LibreCAD](https://librec
 
 | Plot and road | Land |
 |---|---|
-| ![The house in the middle of the plot, with the 24 ft road on the north side](site_plan.png) | ![The land with four sides and five parts of 5,172 sq ft each](land_plot.png) |
+| ![The house in the middle of the plot, with the 24 ft road on the north side](Site%20plan.png) | ![The land with four sides and five parts of 5,172 sq ft each](Land%20plot.png) |
 
 - The plot has 44 × 50 ft and a 24 ft road on the north side. The house measures 32 × 32 ft outside, with walls 6 inches thick.
 - One floor has four bedrooms, a dining area, a kitchen, three toilets and a balcony. Without the walls, this is about 900 sq ft.

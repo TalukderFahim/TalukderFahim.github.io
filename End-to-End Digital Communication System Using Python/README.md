@@ -2,7 +2,7 @@
 
 A complete digital link in Python: random bits, BPSK modulation, a channel with white Gaussian noise (AWGN), a threshold detector and an error counter. The measured bit error rate (BER) is compared with the theoretical curve.
 
-![Bit error rate against Eb/N0, simulated points on the theoretical curve](ber.png)
+![Bit error rate against Eb/N0, simulated points on the theoretical curve](Bit%20error%20rate.png)
 
 ## How it works
 
@@ -18,7 +18,7 @@ pip install -r requirements.txt
 ```
 
 ```bash
-python bpsk_ber.py
+python End-to-End_Digital_Communication_System_Using_Python.py
 ```
 
 The script prints the table and shows the figure.

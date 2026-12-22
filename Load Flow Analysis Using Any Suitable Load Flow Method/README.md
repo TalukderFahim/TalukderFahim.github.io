@@ -4,16 +4,16 @@ Calculates the voltages, power flows and losses in a 138 kV network with two gen
 
 **About these files:** the project was done in PowerWorld, but its original files are lost. The script and the case file here were rebuilt later from the data in the report. They give the same results.
 
-![Single-line diagram of the five buses with the calculated voltages and power flows](one_line.png)
+![Single-line diagram of the five buses with the calculated voltages and power flows](Single-line%20diagram.png)
 
 The arrows show the direction of the active power. Every value is given where the power enters the line.
 
 ## Files
 
-| File | What it is |
+| File type | What it is |
 |---|---|
-| `load_flow.m` | Load flow with the Newton-Raphson method, written out step by step. Runs in MATLAB and in the free [GNU Octave](https://octave.org), without any toolbox. |
-| `five_bus.raw` | The same network as a PSS/E case, version 33. PowerWorld and other power system programs can open this format. It was tested with MATPOWER and ANDES. It contains no drawing. |
+| `.m` | Load flow with the Newton-Raphson method, written out step by step. Runs in MATLAB and in the free [GNU Octave](https://octave.org), without any toolbox. |
+| `.raw` | The same network as a PSS/E case, version 33. PowerWorld and other power system programs can open this format. It was tested with MATPOWER and ANDES. It contains no drawing. |
 
 ## Data
 
@@ -39,7 +39,7 @@ Base 100 MVA, line limit 100 MVA. The network has the layout of the well-known 5
 
 ## Result
 
-| | Report (PowerWorld) | `load_flow.m` |
+| | Report (PowerWorld) | Script |
 |---|---:|---:|
 | Voltage at bus 1 | 1.06000 pu | 1.06000 pu |
 | Voltage at bus 2 | 1.04596 pu | 1.04596 pu |

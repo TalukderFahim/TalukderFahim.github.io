@@ -2,20 +2,20 @@
 
 Ten LEDs light up one after another. An NE555 timer gives the clock, a CD4017 decade counter moves the light one LED further at every clock pulse, and a potentiometer sets the speed.
 
-![The circuit on the breadboard with a 9 V battery, the two ICs, the potentiometer and the row of LEDs](photo.jpg)
+![The circuit on the breadboard with a 9 V battery, the two ICs, the potentiometer and the row of LEDs](Photo%20of%20the%20circuit.jpg)
 
 **About these files:** the project was simulated in Proteus and built on a breadboard. The files here were drawn later from the report. Unlike the Proteus picture in the report, they include the LED resistor and the grounded reset pin.
 
 ## Files
 
-| File | What it is |
+| File type | What it is |
 |---|---|
-| `led_chaser.kicad_sch` | The circuit for [KiCad](https://www.kicad.org) 7 or newer, which is free. |
-| `led_chaser.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b led_chaser.cir` runs it and prints the clock frequency, the time for one run and the LED current. |
+| `.kicad_sch` | The circuit for [KiCad](https://www.kicad.org) 7 or newer, which is free. |
+| `.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b "LED Chaser Circuit Using 555 Timer IC + 4017 IC.cir"` runs it and prints the clock frequency, the time for one run and the LED current. |
 
 ## Circuit
 
-![Schematic: NE555 as clock generator, CD4017 as counter, ten LEDs with one shared resistor](schematic.png)
+![Schematic: NE555 as clock generator, CD4017 as counter, ten LEDs with one shared resistor](Circuit%20diagram.png)
 
 - **Clock:** C1 charges through R1 and RV1 and discharges through RV1, always between one third and two thirds of the supply voltage.
 - **Counter:** at every rising edge of the clock, the CD4017 switches to its next output. Pin 13 (clock inhibit) and pin 15 (reset) are at ground, so it never stops and starts again with D1 after D10.
@@ -37,7 +37,7 @@ f = \frac{1.44}{(R_1 + 2\,R_{V1})\,C_1}
 
 The simulation gives the same values. This is the slowest setting, 10 kΩ:
 
-![Clock and the ten LEDs over 2.5 seconds: one LED after the other is on, then it starts again](timing.png)
+![Clock and the ten LEDs over 2.5 seconds: one LED after the other is on, then it starts again](Timing%20diagram.png)
 
 ## If you build it
 

@@ -2,7 +2,7 @@
 
 Press the button, and a short tone comes out of the speaker. An NE555 timer makes the tone, a 2N2222 transistor drives the speaker, and a capacitor keeps the tone going for a moment after the button is released.
 
-![The finished circuit on a perforated board with a 9 V battery and a small speaker](photo.jpg)
+![The finished circuit on a perforated board with a 9 V battery and a small speaker](Photo%20of%20the%20circuit.jpg)
 
 [Video of the circuit](https://youtube.com/shorts/0nkjljsExag)
 
@@ -10,14 +10,14 @@ Press the button, and a short tone comes out of the speaker. An NE555 timer make
 
 ## Files
 
-| File | What it is |
+| File type | What it is |
 |---|---|
-| `tone_burst.kicad_sch` | The circuit for [KiCad](https://www.kicad.org) 7 or newer, which is free. |
-| `tone_burst.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b tone_burst.cir` runs it and prints the frequency, the start and end of the tone and the speaker current. |
+| `.kicad_sch` | The circuit for [KiCad](https://www.kicad.org) 7 or newer, which is free. |
+| `.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b "Tone Burst Generator.cir"` runs it and prints the frequency, the start and end of the tone and the speaker current. |
 
 ## Circuit
 
-![Schematic: push button and hold circuit, NE555, transistor and speaker](schematic.png)
+![Schematic: push button and hold circuit, NE555, transistor and speaker](Circuit%20diagram.png)
 
 - **Button:** as long as the reset pin of the NE555 (pin 4) is at ground, there is no tone. Pressing the button connects it to 9 V, and the timer starts to oscillate.
 - **Burst:** the button also charges C2 through R3. After it is released, C2 keeps the reset pin high until it has discharged through R4 to about 0.7 V. With 10 kΩ this takes up to about 2 seconds. With 100 kΩ it would take about 10 times as long.
@@ -40,7 +40,7 @@ f = \frac{1.44}{(R_1 + 2\,R_2)\,C_1}
 
 The first line is this circuit. In the simulation the button is pressed for 0.3 seconds, and the tone stops 1.7 seconds after it is released:
 
-![Button, reset voltage and tone over 2.5 seconds, and the speaker current over 3 milliseconds](simulation.png)
+![Button, reset voltage and tone over 2.5 seconds, and the speaker current over 3 milliseconds](Tone%20and%20speaker%20current.png)
 
 ## If you build it
 

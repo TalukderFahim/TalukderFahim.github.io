@@ -1,5 +1,5 @@
 * Automatic fire extinguisher: infrared sensor, BC547 transistor and water pump
-* Rebuilt from the project report. Run with: ngspice -b fire_extinguisher.cir
+* Rebuilt from the project report. Run with: ngspice -b "Automatic Fire Extinguisher System.cir"
 * The report has no measured currents. Transistor, LED, sensor and pump have typical values.
 
 VBAT  plus 0 3.7

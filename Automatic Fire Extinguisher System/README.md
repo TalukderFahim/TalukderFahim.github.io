@@ -4,20 +4,20 @@ An infrared receiver sees the flame, a BC547 transistor switches on a small wate
 
 | Fire detected | Fire out |
 |---|---|
-| ![The paper burns, the green LED is on and water runs from the tube](photo_fire.jpg) | ![The burnt paper after the fire, the LED is off](photo_after.jpg) |
+| ![The paper burns, the green LED is on and water runs from the tube](Photo%20during%20the%20fire.jpg) | ![The burnt paper after the fire, the LED is off](Photo%20after%20the%20fire.jpg) |
 
 **About these files:** the prototype was built and tested, and its circuit was drawn in Proteus. The files here were drawn later from the report.
 
 ## Files
 
-| File | What it is |
+| File type | What it is |
 |---|---|
-| `fire_extinguisher.kicad_sch` | The circuit for [KiCad](https://www.kicad.org) 7 or newer, which is free. |
-| `fire_extinguisher.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b fire_extinguisher.cir` runs it and prints the sensor current at which the pump starts and the LED lights up. |
+| `.kicad_sch` | The circuit for [KiCad](https://www.kicad.org) 7 or newer, which is free. |
+| `.cir` | The same circuit as a netlist for [ngspice](https://ngspice.sourceforge.io), which is also free. `ngspice -b "Automatic Fire Extinguisher System.cir"` runs it and prints the sensor current at which the pump starts and the LED lights up. |
 
 ## Circuit
 
-![Schematic: battery, infrared receiver, three resistors, BC547, water pump and green LED](schematic.png)
+![Schematic: battery, infrared receiver, three resistors, BC547, water pump and green LED](Circuit%20diagram.png)
 
 - **No fire:** almost no current flows through the infrared receiver D1. R1 holds the base of Q1 at minus, so the transistor, the pump and the LED are off.
 - **Fire:** the infrared light of the flame lets a current flow through D1. From about 70 µA, the voltage at R1 is high enough for the base of Q1 (about 0.65 V). The transistor switches on, the pump sprays water and the LED lights up.
@@ -27,7 +27,7 @@ R2 limits the base current and R3 the LED current. All parts together cost 125 T
 
 ## Simulation
 
-![Pump and LED current over the current of the infrared sensor: the pump starts at 0.07 mA and passes 100 mA at 0.75 mA](simulation.png)
+![Pump and LED current over the current of the infrared sensor: the pump starts at 0.07 mA and passes 100 mA at 0.75 mA](Pump%20and%20LED%20current.png)
 
 The report has no measured currents, so the simulation uses typical values: a BC547B, a green LED and a pump that takes about 150 mA at 3.7 V.
 

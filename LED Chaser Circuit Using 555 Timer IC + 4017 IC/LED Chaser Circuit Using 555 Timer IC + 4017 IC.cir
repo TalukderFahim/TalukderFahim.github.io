@@ -1,5 +1,5 @@
 * LED chaser with NE555 and CD4017
-* Rebuilt from the project report. Run with: ngspice -b led_chaser.cir
+* Rebuilt from the project report. Run with: ngspice -b "LED Chaser Circuit Using 555 Timer IC + 4017 IC.cir"
 
 .param rpot=10k       ; potentiometer: 0 to 10k. A smaller value makes the chaser faster.
 
