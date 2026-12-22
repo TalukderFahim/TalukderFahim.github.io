@@ -13,25 +13,23 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 
 ## Project code
 
-| Project | Made with | License |
-|---|---|---|
-| [Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits](Design%20of%20an%20Integrated%20Circuit%20%28IC%29%20for%20Comparison%20of%20Two%20Binary%20Digits) | LTspice | ask first |
-| [DC Gear Motor Position Control Using a PID Controller](DC%20Gear%20Motor%20Position%20Control%20Using%20a%20PID%20Controller) | MATLAB | ask first |
-| [Noise Removal and Pulse Rate Estimation from an ECG Signal](Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal) | Python | MIT |
-| [Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters](Speech%20Enhancement%20Using%20Spectral%20Subtraction%20with%20FIR%20and%20IIR%20Filters) | Python | ask first |
-| [End-to-End Digital Communication System Using Python](End-to-End%20Digital%20Communication%20System%20Using%20Python) | Python | MIT |
-| [Load Flow Analysis Using Any Suitable Load Flow Method](Load%20Flow%20Analysis%20Using%20Any%20Suitable%20Load%20Flow%20Method) | MATLAB | MIT |
-| [Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques](Hybrid%20Analog%20Circuit%20Analysis%20Using%20Circuit-Simulation%20Techniques) | LTspice | MIT |
-| [Automatic Fire Extinguisher System](Automatic%20Fire%20Extinguisher%20System) | KiCad | MIT |
-| [LED Chaser Circuit Using 555 Timer IC + 4017 IC](LED%20Chaser%20Circuit%20Using%20555%20Timer%20IC%20%2B%204017%20IC) | KiCad | MIT |
-| [Tone Burst Generator](Tone%20Burst%20Generator) | KiCad | MIT |
-| [Budget for Completing the Six-Story Building](Budget%20for%20Completing%20the%20Six-Story%20Building) | AutoCAD | ask first |
+| Project | Made with |
+|---|---|
+| [Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits](Design%20of%20an%20Integrated%20Circuit%20%28IC%29%20for%20Comparison%20of%20Two%20Binary%20Digits) | LTspice |
+| [DC Gear Motor Position Control Using a PID Controller](DC%20Gear%20Motor%20Position%20Control%20Using%20a%20PID%20Controller) | MATLAB |
+| [Noise Removal and Pulse Rate Estimation from an ECG Signal](Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal) | Python |
+| [Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters](Speech%20Enhancement%20Using%20Spectral%20Subtraction%20with%20FIR%20and%20IIR%20Filters) | Python |
+| [End-to-End Digital Communication System Using Python](End-to-End%20Digital%20Communication%20System%20Using%20Python) | Python |
+| [Load Flow Analysis Using Any Suitable Load Flow Method](Load%20Flow%20Analysis%20Using%20Any%20Suitable%20Load%20Flow%20Method) | MATLAB |
+| [Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques](Hybrid%20Analog%20Circuit%20Analysis%20Using%20Circuit-Simulation%20Techniques) | LTspice |
+| [Automatic Fire Extinguisher System](Automatic%20Fire%20Extinguisher%20System) | KiCad |
+| [LED Chaser Circuit Using 555 Timer IC + 4017 IC](LED%20Chaser%20Circuit%20Using%20555%20Timer%20IC%20%2B%204017%20IC) | KiCad |
+| [Tone Burst Generator](Tone%20Burst%20Generator) | KiCad |
+| [Budget for Completing the Six-Story Building](Budget%20for%20Completing%20the%20Six-Story%20Building) | AutoCAD |
 
 ## License
 
-- **MIT:** you may use, change and share the code and circuit files of these projects under the [MIT License](LICENSE).
-- **Ask first:** these files were made by the whole group, so please ask before you use them.
-- The reports, the photos and pictures, and the website itself are not covered.
+You may use, change and share the code, circuit files and drawings of all projects under the [MIT License](LICENSE). The reports, the photos and pictures, and the website itself are not covered.
 
 ## Files
 

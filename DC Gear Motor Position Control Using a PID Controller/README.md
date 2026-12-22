@@ -51,5 +51,6 @@ The model has no static friction. The shaft therefore moves back and forth by on
 ## More
 
 - Full report: [PDF, 16 pages](https://talukderfahim.github.io/DC%20Gear%20Motor%20Position%20Control%20Using%20a%20PID%20Controller.pdf)
-- Group project by four students. Their names are in the report. The code belongs to the whole group, so please ask before you use it.
+- Group project by four students. Their names are in the report.
+- The code may be used under the [MIT License](../LICENSE).
 - All my projects: https://talukderfahim.github.io/

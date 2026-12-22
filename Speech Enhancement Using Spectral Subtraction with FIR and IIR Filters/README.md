@@ -42,5 +42,6 @@ Tested with three recordings: at home, beside a highway and in a busy street. Th
 ## More
 
 - Full report: [PDF, 20 pages](https://talukderfahim.github.io/Speech%20Enhancement%20Using%20Spectral%20Subtraction%20with%20FIR%20and%20IIR%20Filters.pdf)
-- Group project by three students. Their names are in the report. The code belongs to the whole group, so please ask before you use it.
+- Group project by three students. Their names are in the report.
+- The code may be used under the [MIT License](../LICENSE).
 - All my projects: https://talukderfahim.github.io/
