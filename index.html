@@ -1305,10 +1305,10 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <h3>Speech Enhancement via Spectral Subtraction</h3>
           <p class="d">Multi-stage DSP pipeline combining custom FIR bandpass filtering, STFT spectral subtraction, and IIR smoothing to suppress stationary background noise from recorded voice.</p>
           <div class="kv"><div><p class="lbl">FIR filter</p><b>401<small>taps</small></b></div><div><p class="lbl">Speech band</p><b>100–4000<small>Hz</small></b></div><div><p class="lbl">Frame length</p><b>1024<small>samples</small></b></div><div><p class="lbl">Recordings</p><b>3</b></div></div>
-          <details class="more"><summary>How it was done</summary><ul><li>All filters written from the equations, without ready-made filter functions.</li><li>Noise estimated from the first 12 frames; over-subtraction 2.0, spectral floor 0.08.</li><li>A first-order low-pass at 3500 Hz smooths what is left.</li><li>Tested at home, beside a highway and in a busy street: good with steady noise, limited with sudden traffic noise.</li></ul></details>
+          <details class="more"><summary>How it was done</summary><ul><li>All filters written from the equations, without ready-made filter functions.</li><li>Noise estimated from the first 12 frames; over-subtraction 2.0, spectral floor 0.08.</li><li>A first-order low-pass at 3500 Hz smooths what is left.</li><li>Tested at home, beside a highway and in a busy street; the clearest result is beside the highway, where the noise is steady.</li></ul></details>
           <div class="pc-f">
             <ul class="chips"><li>Python</li><li>STFT</li><li>FIR/IIR</li></ul>
-            <a class="doc" href="ReportNoiseCancellation.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>20 pages · 1.0 MB</small></span></a>
+            <div class="docs"><a class="doc" href="ReportNoiseCancellation.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>20 pages · 1.0 MB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/speech-enhancement" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View code<small>Python</small></span></a></div>
           </div>
         </article>
 
