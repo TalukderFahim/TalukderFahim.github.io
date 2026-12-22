@@ -158,11 +158,13 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
    last line is full again. */
 .hero-g>div{container-type:inline-size}
 .lead{max-width:564px;margin:16px 0 0;font-size:17.7px;font-size:min(17.7px,calc(100cqi/31.86));line-height:1.58;color:var(--ink2);text-align:justify;text-align-last:justify}
-@container (max-width:499px){.lead{font-size:calc(100cqi/28.14);line-height:1.55}}
-@media (max-width:1099px){
+@media screen{
+  @container (max-width:499px){.lead{font-size:calc(100cqi/28.14);line-height:1.55}}
+}
+@media screen and (max-width:1099px){
   @container (max-width:424px){.lead{font-size:calc(100cqi/23.72);line-height:1.45}}
 }
-@media (max-width:759px){
+@media screen and (max-width:759px){
   @container (max-width:368px){.lead{font-size:calc(100cqi/21.37);font-stretch:88%;line-height:1.6}}
 }
 .photo .frame{position:relative;padding:8px;border:1px solid var(--line2);border-radius:12px;background:var(--paper)}
@@ -410,7 +412,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .circuit text{font:600 9px var(--mono);letter-spacing:.14em;fill:var(--side-mute);text-anchor:middle}
 .circuit .pulse{fill:var(--dk-acc)}
 .circuit .halo{fill:var(--dk-acc);opacity:.2}
-@media (max-width:1099px),(max-height:700px){.circuit{display:none}}
+@media screen and (max-width:1099px),screen and (max-height:700px){.circuit{display:none}}
 
 /* ---------- More motion ----------
    The contents highlight glides between sections, the logo's pins light up
@@ -423,7 +425,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .toc{position:relative}
 .toc a{position:relative;z-index:1}
 .wiper{display:none}
-@media (min-width:1100px){
+@media screen and (min-width:1100px){
   .wiper{display:block;position:absolute;inset:0 0 auto;height:var(--wh,0);transform:translateY(var(--wy,0));border-radius:5px;background:var(--paper);box-shadow:inset 2px 0 0 var(--acc),0 1px 2px rgba(13,17,23,.06);pointer-events:none}
   .wiper.ready{transition:transform .45s cubic-bezier(.2,.7,.2,1),height .45s cubic-bezier(.2,.7,.2,1)}
   .toc a[aria-current="true"]{background:transparent;box-shadow:none;transition-delay:0s,.1s,0s}
@@ -594,11 +596,11 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 /* looping animations rest while they are off screen (the script sets .idle) */
 .idle,.idle *,.idle::before,.idle::after,.idle *::before,.idle *::after{animation-play-state:paused!important}
 
-/* ---------- Responsive ---------- */
-@media (min-width:900px) and (max-width:1240px),(max-width:359px){
+/* ---------- Responsive (screens only, paper has its own layout below) ---------- */
+@media screen and (min-width:900px) and (max-width:1240px),screen and (max-width:359px){
   .feat3 .fig text{font-size:13.5px}
 }
-@media (max-width:1099px){
+@media screen and (max-width:1099px){
   .layout{grid-template-columns:minmax(0,1fr);max-width:960px}
   .menu-btn{display:inline-flex}
   #toc{position:fixed;top:60px;left:0;right:0;z-index:45;display:none;max-height:calc(100vh - 60px);overflow:auto;padding:16px 20px 20px;border-bottom:1px solid var(--line2);background:var(--paper);box-shadow:0 18px 30px -20px rgba(13,17,23,.35)}
@@ -607,7 +609,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   #toc :focus-visible{outline-color:var(--acc)}
   .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
 }
-@media (max-width:899px){
+@media screen and (max-width:899px){
   .hero-g{gap:32px}
   :root{--pad:32px}
   .feat3{grid-template-columns:minmax(0,1fr)}
@@ -626,7 +628,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .rules li:nth-child(3){border-left:0}
   .rules li:nth-child(n+3){border-top:1px solid var(--line)}
 }
-@media (max-width:759px){
+@media screen and (max-width:759px){
   :root{--pad:20px}
   html{scroll-padding-top:72px}
   .layout{padding:72px 10px 24px}
@@ -658,10 +660,10 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .sk-head .sk-n,.sk-head p:not(.lbl){grid-column:1/3}
   .sk-head .fig{grid-area:1/3/4;height:auto;margin:0}
 }
-@media (max-width:559px){
+@media screen and (max-width:559px){
   .tagline{flex-direction:column;gap:4px}
 }
-@media (max-width:479px){
+@media screen and (max-width:479px){
   .xf{top:auto;bottom:-5px;width:66px;margin:0;stroke-width:3.4}
   .quals dl{grid-template-columns:minmax(0,1fr)}
   .rules{grid-template-columns:minmax(0,1fr)}
@@ -673,7 +675,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .chan tbody th,.chan tbody td{display:block;padding:0;border:0}
   .chan tbody td{margin-top:3px;padding-left:26px}
 }
-@media (max-width:359px){
+@media screen and (max-width:359px){
   .chan{font-size:14px}
   .foot{font-size:11px}
 }
@@ -683,7 +685,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .feat3::after,.circuit .pulse-g{display:none}
 }
 
-/* ---------- Print / Save as PDF ---------- */
+/* ---------- Paper: print or save as PDF ---------- */
 @media print{
   @page{size:A4;margin:12mm}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -691,13 +693,48 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   html.smooth{scroll-behavior:auto}
   body{background:#fff;font-size:10.5pt}
   .topbar,#toc,.skip,.flt,.copy,.pwr,.pagefoot{display:none!important}
-  .layout{display:block;max-width:none;padding:0}
-  .sheet{margin:0 0 9mm;padding:0;border:0;border-radius:0;box-shadow:none}
+  .layout{display:block;max-width:none;padding:0 1px 0 0}
+  .sheet{margin:0 0 6mm;padding:0;border:0;border-radius:0;box-shadow:none}
   .docbar{margin:0 0 6mm;padding:8px 10px;border-radius:0}
   .pc[hidden]{display:flex!important}
-  .pc,.ld article,.revs>li,.feat3 article,figure,.tbl tr,.kv{break-inside:avoid}
+  .pc,.ld article,.revs>li,.feat3 article,.sk-items li,.sk-head,figure,.tbl tr,.kv,#education,#leadership,#contact{break-inside:avoid}
   .sec-h,h3,.lbl{break-after:avoid}
-  #projects{break-before:page}
+  #about,#skills,#projects{break-before:page}
+  .sec-h{margin-bottom:20px;padding-bottom:12px}
+  .sec-lead{margin-bottom:20px;font-size:15px}
+  .hero-g{gap:36px}
+  .feat3{gap:12px;margin-top:16px}
+  .feat3 article{padding:16px}
+  .feat3 h3{font-size:18px}
+  .feat3 article>p:not(.lbl){font-size:13.5px}
+  .rules-cap{margin-top:20px}
+  .rules li{padding:10px 12px;font-size:14px}
+  .rv-body{padding-bottom:20px}
+  .rv-body h3,.cur .rv-body h3{font-size:20px}
+  .sk{gap:18px}
+  .sk-grp{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:18px}
+  .sk-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;break-after:avoid}
+  .sk-head h3,.sk-n,.sk-head p:not(.lbl){margin:0}
+  .sk-head p:not(.lbl){flex-basis:100%}
+  .sk-items{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sk-items li{padding:10px 12px}
+  .sk-items .fn{font-size:12.5px}
+  .pg{gap:12px}
+  .pc{padding:14px 18px}
+  .pc-h{margin-bottom:10px;padding-bottom:8px}
+  .pc h3,.pc.feat h3{margin-bottom:6px;font-size:19px}
+  .pc .d{font-size:13px;line-height:1.5}
+  .pc-f{gap:8px;padding-top:12px}
+  .pc:last-child:nth-child(odd){grid-column:1/-1}   /* no empty place beside a last single card */
+  .kv b{font-size:20px}
+  .doc{padding:4px 10px;font-size:12.5px}
+  .doc small{display:inline;margin-left:4px}
+  .ld{gap:12px}
+  .ld article{padding:16px 20px}
+  .ld h3{margin-top:12px;font-size:18px}
+  .cn-p{margin-top:12px;font-size:15px}
+  .mailrow{margin:12px 0 16px}
+  .chan tbody th,.chan tbody td{padding:6px 12px}
   .tagline{flex-direction:column;gap:2px}
   .lead{font-size:calc(100cqi/28.14);line-height:1.65}
   .pc:hover{box-shadow:none}
@@ -705,10 +742,10 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .photo figcaption{margin-top:8px}
   .dark{--fg:var(--ink);--fg2:var(--ink2);--dl:var(--line);background:#fff;color:var(--fg)}
   .dark .tbl thead th{background:#f3f4f6}
-  .cn-big{font-size:30pt}
-  .mail{font-size:16pt}
+  .cn-big{max-width:none;font-size:24pt}
+  .mail{font-size:15pt}
   .foot{margin-top:3mm;padding-top:2mm}
-  .foot a{display:none}
+  .foot a,.foot span+span{display:none}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv{opacity:1!important;transform:none!important}
   .sec-h.rv::after{transform:none!important}
