@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Md. Nazmul Hossan Talukder Fahim | Electrical &amp; Electronic Engineer</title>
 <meta name="description" content="Portfolio of Md. Nazmul Hossan Talukder Fahim (Fahim Talukder), B.Sc. EEE undergraduate at IIUC, Chattogram: education, skills, projects and leadership.">
 <meta name="author" content="Md. Nazmul Hossan Talukder Fahim">
 <link rel="canonical" href="https://talukderfahim.github.io/">
-<meta name="theme-color" content="#0f1b2d">
+<meta name="theme-color" content="#dce8e7">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fahim Talukder">
 <meta property="og:url" content="https://talukderfahim.github.io/">
@@ -16,7 +17,7 @@
 <meta property="og:image" content="https://talukderfahim.github.io/Picsart_26-04-09_15-19-53-458.jpg">
 <meta property="og:image:alt" content="Portrait of Md. Nazmul Hossan Talukder Fahim">
 <meta name="twitter:card" content="summary">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232554d6'/%3E%3Crect x='10' y='6' width='12' height='20' rx='1.5' fill='%23fff'/%3E%3Ccircle cx='16' cy='6' r='2.2' fill='%232554d6'/%3E%3Cg fill='%23fff'%3E%3Crect x='6.5' y='9.5' width='3.5' height='2.2'/%3E%3Crect x='6.5' y='14.9' width='3.5' height='2.2'/%3E%3Crect x='6.5' y='20.3' width='3.5' height='2.2'/%3E%3Crect x='22' y='9.5' width='3.5' height='2.2'/%3E%3Crect x='22' y='14.9' width='3.5' height='2.2'/%3E%3Crect x='22' y='20.3' width='3.5' height='2.2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6575'/%3E%3Crect x='10' y='6' width='12' height='20' rx='1.5' fill='%23fff'/%3E%3Ccircle cx='16' cy='6' r='2.2' fill='%230b6575'/%3E%3Cg fill='%23fff'%3E%3Crect x='6.5' y='9.5' width='3.5' height='2.2'/%3E%3Crect x='6.5' y='14.9' width='3.5' height='2.2'/%3E%3Crect x='6.5' y='20.3' width='3.5' height='2.2'/%3E%3Crect x='22' y='9.5' width='3.5' height='2.2'/%3E%3Crect x='22' y='14.9' width='3.5' height='2.2'/%3E%3Crect x='22' y='20.3' width='3.5' height='2.2'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
@@ -42,34 +43,44 @@
 </script>
 <style>
 /* ==========================================================================
-   Fahim Talukder - engineer datasheet "NHTF"
-   A contents sidebar plus a stack of datasheet pages (.sheet), one per section.
-   Colours, fonts and spacing live in :root below.
+   Fahim Talukder - portfolio
+   A contents sidebar plus a stack of pages (.sheet), one per section, made of
+   frosted glass in front of a 3D landscape. The colours follow the light
+   of the landscape: day in :root, evening in .dusk (Projects), night in .eve
+   (Leadership and Contact).
    ========================================================================== */
 
 /* ---------- Base ---------- */
 *,*::before,*::after{box-sizing:border-box}
 *{margin:0;padding:0}
-html{scroll-padding-top:80px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{overflow-x:hidden;scroll-padding-top:80px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* smooth scrolling starts after load, so links like /#projects land in the right place */
 html.smooth{scroll-behavior:smooth}
 :root{
-  /* page background, with the top bar and contents sidebar that sit on it */
-  --bg:#16243a;--bar:rgba(15,27,45,.94);
-  --side-fg:#c9d4e2;--side-mute:#8fa1b9;--side-line:#2c3d57;--side-hover:#1f3049;
-  /* sheets */
-  --paper:#fff;--soft:#f3f6fa;--hover:#dde5ef;
-  --ink:#0f1b2d;--ink2:#33405a;--mute:#55627a;
-  --line:#dde3eb;--line2:#c2cbd7;
-  --acc:#2554d6;--acc2:#1b3fa6;--tint:#edf2fe;--tint2:#d9e4f6;
-  /* dark surfaces: top bar, name bar and Contact page */
-  --dk:#0f1b2d;--dk-head:#14233a;--dk-hover:#132036;--dk-line:#26354c;--dk-edge:#35455f;
-  --dk-fg:#e8eef6;--dk-fg2:#a9b7ca;--dk-acc:#7ea1ff;
+  /* pages: glass that lets the landscape shine through, cards on it, and the solid colour for small parts */
+  --glass:rgba(247,251,250,.9);--rim:rgba(255,255,255,.8);--card:rgba(255,255,255,.66);--paper:#fbfdfc;
+  --soft:rgba(15,58,66,.055);
+  --ink:#0f2a32;--ink2:#2a464e;--mute:#456068;--on:#fff;
+  --line:rgba(15,42,50,.16);--line2:rgba(15,42,50,.34);
+  /* water and hills give the accent, the sun gives the light */
+  --acc:#0b6575;--tint2:rgba(11,101,117,.18);--glow:255,174,30;--lit:#ffb21e;
+  /* top bar and contents; they turn dark in the evening (.night, set by the script) */
+  --bar:rgba(238,245,244,.985);--bar-solid:#e6efee;--side:rgba(247,251,250,.9);--b-fg:#0f2a32;--b-mute:#456068;--b-line:rgba(15,42,50,.2);--b-hover:rgba(15,58,66,.1);--b-now:#fff;--b-now-fg:#0f2a32;--b-acc:#0b6575;
+  /* the name bar on the first page */
+  --dk:#0f2a32;--dk-fg:#eef6f5;--dk-fg2:#aec6ca;
   --sans:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
   --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --pad:52px;--r:6px
+  --pad:52px;--r:6px;
+  /* height of the open view at the top, and between two pages */
+  --cover:clamp(170px,37vh,390px);--view:clamp(250px,47vh,470px);
+  /* the colour of lines that show light */
+  --sun:#c97a00
 }
-body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.night{--bar:rgba(11,30,38,.985);--bar-solid:#0f2a33;--side:rgba(9,27,35,.88);--b-fg:#e9f2f1;--b-mute:#a3babf;--b-line:rgba(170,205,212,.25);--b-hover:rgba(170,205,212,.14);--b-now:#eef6f5;--b-now-fg:#0f2a32;--b-acc:#ffc35c}
+.dusk{--glass:rgba(30,38,56,.92);--rim:rgba(226,214,226,.24);--card:rgba(226,220,236,.07);--paper:#2b3448;--soft:rgba(226,220,236,.09);--ink:#f9f6f7;--ink2:#e3e1e9;--mute:#cfd0de;--on:#222b3e;--line:rgba(226,220,236,.2);--line2:rgba(226,220,236,.38);--acc:#ffbd85;--sun:#ffc35c;--tint2:rgba(255,189,133,.2);color:var(--ink)}
+.eve{--glass:rgba(9,28,36,.88);--rim:rgba(170,205,212,.22);--card:rgba(160,200,208,.08);--paper:#102a34;--soft:rgba(170,205,212,.1);--ink:#f0f7f6;--ink2:#cddcde;--mute:#b4c9cd;--on:#0f2a32;--line:rgba(170,205,212,.2);--line2:rgba(170,205,212,.38);--acc:#ffc35c;--sun:#ffc35c;--tint2:rgba(255,195,92,.2);color:var(--ink)}
+html{background:#d3e0e0}
+body{color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 img{display:block;max-width:100%;height:auto}
 svg{display:block}
 a{color:inherit}
@@ -80,55 +91,84 @@ h3{font-stretch:104%}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 ::selection{background:var(--acc);color:#fff}
 .sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:10px 14px;border-radius:var(--r);background:var(--ink);color:#fff;font-weight:600;text-decoration:none}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:10px 14px;border-radius:var(--r);background:var(--ink);color:var(--on);font-weight:600;text-decoration:none}
 .skip:focus{top:12px}
 .ico{width:1em;height:1em;flex:none}
 .lbl{font:500 11.5px/1.45 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
 .cap{margin-bottom:10px;font-size:12px;letter-spacing:.02em;text-transform:none}
 .cap b{color:var(--ink);font-weight:600}
 
+/* ---------- Landscape ---------- */
+.sky,.still,#world{position:fixed;left:0;top:0;z-index:-1;pointer-events:none}
+.sky{left:-50vw;top:-100vh;top:-100lvh;width:200vw;height:300vh;height:300lvh;z-index:-2;transform:translate3d(12vw,-15.5vh,0)}
+.sky i,.sky b{position:absolute;display:block}
+.sky i{inset:0;opacity:0}
+.sky .l0{opacity:1;background:radial-gradient(ellipse 58vw 46vh at 50% 50%,rgba(255,214,158,.95),transparent 72%),linear-gradient(#a9c6d4 28%,#d3e0e0 40%,#fbe3c6 50%,#fbe3c6 50.4%,#dfe3dc 57.5%)}
+.sky .l1{background:radial-gradient(ellipse 62vw 40vh at 50% 50%,rgba(255,255,255,.55),transparent 72%),linear-gradient(#8fbfd6 28%,#c3dfe6 40%,#f0f3ea 50%,#f0f3ea 50.4%,#cfe0de 57.5%)}
+.sky .l2{background:radial-gradient(ellipse 62vw 40vh at 50% 50%,rgba(255,240,205,.6),transparent 72%),linear-gradient(#8db2c2 28%,#d3dcd2 40%,#f8dfb6 50%,#f8dfb6 50.4%,#d8dccd 57.5%)}
+.sky .l3{background:radial-gradient(ellipse 62vw 44vh at 50% 50%,rgba(238,178,150,.5),transparent 72%),linear-gradient(#274a62 28%,#7d86a3 40%,#e2ac98 50%,#e2ac98 50.4%,#566f83 57.5%)}
+.sky .l4{background:radial-gradient(circle at 26% 42.3%,rgba(255,255,255,0.51) 0.6px,transparent 1.6px),radial-gradient(circle at 61% 36.5%,rgba(255,255,255,0.53) 1px,transparent 1.6px),radial-gradient(circle at 62.2% 36.6%,rgba(255,255,255,0.73) 0.9px,transparent 1.6px),radial-gradient(circle at 65.2% 32.1%,rgba(255,255,255,0.56) 1px,transparent 1.6px),radial-gradient(circle at 59.5% 29.3%,rgba(255,255,255,0.73) 0.8px,transparent 1.6px),radial-gradient(circle at 70.3% 40.6%,rgba(255,255,255,0.42) 0.9px,transparent 1.6px),radial-gradient(circle at 70.3% 38.8%,rgba(255,255,255,0.70) 0.9px,transparent 1.6px),radial-gradient(circle at 69.8% 42.1%,rgba(255,255,255,0.55) 0.7px,transparent 1.6px),radial-gradient(circle at 66.2% 33.5%,rgba(255,255,255,0.43) 0.7px,transparent 1.6px),radial-gradient(circle at 46.6% 32.9%,rgba(255,255,255,0.87) 0.9px,transparent 1.6px),radial-gradient(circle at 61% 41.7%,rgba(255,255,255,0.38) 0.7px,transparent 1.6px),radial-gradient(circle at 52.9% 36.1%,rgba(255,255,255,0.58) 0.6px,transparent 1.6px),radial-gradient(circle at 69.6% 29.3%,rgba(255,255,255,0.55) 0.7px,transparent 1.6px),radial-gradient(circle at 57.9% 42.4%,rgba(255,255,255,0.63) 0.6px,transparent 1.6px),radial-gradient(circle at 45.5% 32.8%,rgba(255,255,255,0.55) 0.8px,transparent 1.6px),radial-gradient(circle at 42% 36.5%,rgba(255,255,255,0.69) 0.7px,transparent 1.6px),radial-gradient(circle at 69.5% 35.4%,rgba(255,255,255,0.82) 0.9px,transparent 1.6px),radial-gradient(circle at 56.4% 36.2%,rgba(255,255,255,0.63) 1px,transparent 1.6px),radial-gradient(circle at 71.1% 34.5%,rgba(255,255,255,0.74) 0.7px,transparent 1.6px),radial-gradient(circle at 54.2% 33.8%,rgba(255,255,255,0.53) 0.8px,transparent 1.6px),radial-gradient(circle at 64.1% 41.7%,rgba(255,255,255,0.41) 1.1px,transparent 1.6px),radial-gradient(circle at 29.7% 34.6%,rgba(255,255,255,0.43) 0.6px,transparent 1.6px),radial-gradient(circle at 73.8% 31.8%,rgba(255,255,255,0.70) 0.6px,transparent 1.6px),radial-gradient(circle at 47.9% 37.4%,rgba(255,255,255,0.43) 1.1px,transparent 1.6px),radial-gradient(circle at 68.5% 41.9%,rgba(255,255,255,0.84) 1.1px,transparent 1.6px),radial-gradient(circle at 62.5% 32.6%,rgba(255,255,255,0.36) 0.7px,transparent 1.6px),radial-gradient(circle at 29.6% 28.5%,rgba(255,255,255,0.69) 0.7px,transparent 1.6px),radial-gradient(circle at 61.6% 35.8%,rgba(255,255,255,0.73) 0.7px,transparent 1.6px),radial-gradient(circle at 68.3% 32%,rgba(255,255,255,0.56) 1.1px,transparent 1.6px),radial-gradient(circle at 31.7% 35.8%,rgba(255,255,255,0.35) 1.1px,transparent 1.6px),radial-gradient(circle at 56.6% 42.3%,rgba(255,255,255,0.36) 1.1px,transparent 1.6px),radial-gradient(circle at 35% 43%,rgba(255,255,255,0.66) 1px,transparent 1.6px),radial-gradient(circle at 38.8% 31.8%,rgba(255,255,255,0.46) 0.9px,transparent 1.6px),radial-gradient(circle at 28.5% 40%,rgba(255,255,255,0.74) 1px,transparent 1.6px),radial-gradient(ellipse 60vw 46vh at 50% 50%,rgba(120,160,175,.28),transparent 72%),linear-gradient(#071219 28%,#0d212c 40%,#24424f 50%,#24424f 50.4%,#10242e 57.5%)}
+.sky .sun{left:calc(50% - 5vh);top:calc(50% - 16vh);width:10vh;height:10vh;border-radius:50%;background:radial-gradient(#fffdf4 34%,rgba(255,238,200,.75) 37%,rgba(255,226,170,0) 71%)}
+.sky .moon{left:calc(50% - 3.4vh);top:50%;width:6.8vh;height:6.8vh;border-radius:50%;opacity:0;background:radial-gradient(circle at 36% 36%,rgba(180,196,196,.5) 9%,transparent 10%),radial-gradient(circle at 62% 56%,rgba(180,196,196,.45) 13%,transparent 14%),radial-gradient(circle at 44% 72%,rgba(180,196,196,.4) 7%,transparent 8%),#f1f3ea;box-shadow:0 0 7vh 1vh rgba(222,234,230,.35)}
+.still,#world{width:100%;height:100vh;height:100lvh}
+#world{opacity:0}
+.gl #world{opacity:1}
+.gl .sky{display:none}
+.js:not(.flat) .still{display:none}
+.a0{stop-color:#b9c6bf}.a1{stop-color:#9fb6b3}.a2{stop-color:#86a5a4}.a3{stop-color:#7d9f9f}.a4{stop-color:#6d9294}.a5{stop-color:#5f878a}.a6{stop-color:#b3bfb3}
+.b0,.b1,.b2,.b3,.b4{stop-color:#e9d9c0}.b5{stop-color:#b9c0b0}.b6{stop-color:#6f9698}
+.dam{fill:#ddd0ba}.fall{fill:#fffaf0}.steel{fill:none;stroke:#1d3d45;stroke-width:1.5}.wires{fill:none;stroke:#0a0d0f;stroke-width:1.2}
+.night .a0,.night .a1,.night .a2,.night .a3{stop-color:#23424e}.night .a4,.night .a5{stop-color:#19333e}.night .a6{stop-color:#23424e}
+.night stop[class^=b]{stop-color:#142c37}.night .dam{fill:#2b4a56}.night .fall{fill:#6f8d96}
+
 /* ---------- Buttons ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 14.5px/1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s,border-color .15s}
-.btn:hover{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:var(--r);background:var(--card);color:var(--ink);font:600 14.5px/1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s,border-color .15s}
+.btn:hover{background:var(--ink);color:var(--on)}
 .btn.ghost{border-color:var(--line2);background:transparent}
-.btn.ghost:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+.btn.ghost:hover{border-color:var(--ink);background:var(--ink);color:var(--on)}
 .btn.sm{height:36px;padding:0 13px;font-size:13.5px}
 .btn .ico{width:16px;height:16px}
 
 /* ---------- Top bar ---------- */
-.topbar{position:fixed;inset:0 0 auto;z-index:50;height:60px;background:var(--bar);color:var(--dk-fg);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--dk-line)}
-/* reading progress along the top edge: the script sets --read from 0 to 1 */
-.topbar::before,.topbar::after{content:"";position:absolute;inset:0 0 auto;height:3px}
-.topbar::before{background:var(--dk-line)}
-.topbar::after{background:var(--acc);transform:scaleX(var(--read,1));transform-origin:0 50%}
-.topbar .btn{border-color:var(--dk-edge);color:var(--dk-fg)}
-.topbar .btn:hover{border-color:var(--dk-fg);background:var(--dk-fg);color:var(--dk)}
-.topbar :focus-visible{outline-color:var(--dk-acc)}
+.topbar{position:fixed;inset:0 0 auto;z-index:50;height:60px;background:var(--bar);color:var(--b-fg);border-bottom:1px solid var(--b-line);transition:background-color .6s,color .6s}
+/* reading progress along the top edge: the script stretches .read from 0 to the full width */
+.topbar::before,.read{content:"";position:absolute;inset:0 0 auto;height:3px}
+.topbar::before{background:var(--b-line)}
+.read{background:var(--b-acc);transform-origin:0 50%;will-change:transform}
+.topbar .btn{border-color:var(--b-fg);color:var(--b-fg)}
+.topbar .btn:hover{background:var(--b-fg);color:var(--bar-solid)}
+.topbar :focus-visible{outline-color:var(--b-acc)}
 .tb{display:flex;align-items:center;gap:14px;max-width:1300px;height:100%;margin:0 auto;padding:3px 24px 0}
 .brand{display:flex;align-items:center;gap:10px;font:700 17px/1 var(--sans);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
 .brand svg{width:30px;height:30px}
-.brand .notch{fill:var(--dk)}
+.brand .notch{fill:var(--bar-solid);transition:fill .6s}
+.brand .pin1{fill:var(--b-acc)}
 .tb-r{display:flex;align-items:center;gap:8px;margin-left:auto}
 .menu-btn{display:none}
 
 /* ---------- Layout and contents sidebar ---------- */
 .layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start;max-width:1300px;margin:0 auto;padding:84px 24px 48px}
-#toc{position:sticky;top:84px}
-/* light text on the page background; the small-screen menu swaps in dark text on white */
-#toc{--t-fg:var(--side-fg);--t-mute:var(--side-mute);--t-line:var(--side-line);--t-hover:var(--side-hover);--t-hover-fg:#fff}
-#toc :focus-visible{outline-color:var(--dk-acc)}
+#toc{position:sticky;top:84px;padding:16px 12px 12px;border:1px solid var(--b-line);border-radius:10px;background:var(--side);transition:background-color .6s}
+#toc{--t-fg:var(--b-fg);--t-mute:var(--b-mute);--t-line:var(--b-line);--t-hover:var(--b-hover);--t-hover-fg:var(--b-fg)}
+#toc :focus-visible{outline-color:var(--b-acc)}
 .toc-h{padding:0 12px 10px;margin-bottom:6px;border-bottom:1px solid var(--t-line);color:var(--t-mute)}
 .toc a{display:flex;gap:10px;align-items:baseline;padding:7px 12px;border-radius:5px;color:var(--t-fg);font-size:14.5px;text-decoration:none;transition:background-color .2s,color .2s,box-shadow .2s}
 .toc a span{width:14px;font:500 12px var(--mono);color:var(--t-mute)}
 .toc a:hover{background:var(--t-hover);color:var(--t-hover-fg)}
-.toc a[aria-current="true"]{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:inset 2px 0 0 var(--acc),0 1px 2px rgba(13,17,23,.06)}
-.toc a[aria-current="true"] span{color:var(--acc)}
+.toc a[aria-current="true"]{background:var(--b-now);color:var(--b-now-fg);font-weight:600;box-shadow:inset 3px 0 0 var(--b-acc)}
+.toc a[aria-current="true"] span{color:inherit}
 
 /* ---------- Pages ---------- */
-.sheet{position:relative;margin-bottom:24px;padding:44px var(--pad) 22px;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 2px rgba(13,17,23,.04),0 14px 34px -22px rgba(13,17,23,.22)}
-.pagefoot{display:flex;justify-content:space-between;gap:12px;margin-top:44px;padding-top:12px;border-top:1px solid var(--line);font:500 11px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.sheet{position:relative;padding:44px var(--pad);background:var(--glass);border:1px solid var(--rim);border-radius:12px;box-shadow:0 14px 34px -24px rgba(6,28,36,.6)}
+/* the first page starts below the panorama; links to it lead to the very top */
+#home{margin-top:calc(var(--cover) - 24px);scroll-margin-top:calc(var(--cover) + 60px)}
+.sheet+.sheet{margin-top:var(--view)}
+#contact{margin-bottom:min(38vh,380px)}
+@media screen and (max-width:1099px){
+  .eve{--glass:rgba(9,28,36,.9)}
+}
 .sec-h{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:16px;margin-bottom:28px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
-.sec-n{display:grid;place-items:center;width:34px;height:34px;border-radius:5px;background:var(--ink);color:#fff;font:600 15px/1 var(--mono)}
+.sec-n{display:grid;place-items:center;width:34px;height:34px;border-radius:5px;background:var(--ink);color:var(--on);font:600 15px/1 var(--mono)}
 .sec-h h2{font:760 clamp(28px,3.1vw,40px)/1.05 var(--sans);font-stretch:106%;letter-spacing:-.02em}
 .sec-k{text-align:right}
 .sec-lead{max-width:66ch;margin:-6px 0 30px;font-size:17px;color:var(--ink2);text-wrap:pretty}
@@ -136,8 +176,8 @@ h3{font-stretch:104%}
 /* ---------- Shared bits ---------- */
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips li{flex:none;max-width:100%;padding:3px 9px;border:1px solid var(--line2);border-radius:4px;background:var(--soft);font:500 12px/1.5 var(--mono);color:var(--ink2)}
-.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;margin-top:20px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--line)}
-.kv div{padding:10px 14px;background:var(--paper)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;margin-top:20px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r)}
+.kv div{padding:10px 14px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
 .kv b{display:block;margin-top:2px;font:700 24px/1.15 var(--sans);font-stretch:104%}
 .kv b small{margin-left:3px;font:500 12.5px var(--mono);color:var(--mute)}
 
@@ -145,19 +185,20 @@ h3{font-stretch:104%}
 .sheet.hero{padding-top:0}
 .docbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 calc(-1*var(--pad)) 38px;padding:12px var(--pad);border-radius:10px 10px 0 0;background:var(--dk);color:var(--dk-fg2);font:500 11.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .docbar b{color:#fff;font-weight:600}
-.hero-g{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:48px;align-items:start}
+.hero-g{display:grid;grid-template-columns:minmax(0,1fr) clamp(250px,22vw,300px);gap:44px}
 h1{font:800 clamp(42px,5.2vw,68px)/.95 var(--sans);letter-spacing:-.035em}
 h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-spacing:-.015em;color:var(--ink2)}
 .tagline{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;font:650 clamp(16px,1.55vw,18px)/1.3 var(--sans);font-stretch:108%}
 .tagline li{display:flex;align-items:center}
-.tagline li::before{content:"";flex:none;width:6px;height:6px;margin-right:9px;border-radius:1px;background:var(--acc)}
+.tagline li::before{content:"";flex:none;width:8px;height:8px;margin-right:9px;border:1px solid var(--ink);border-radius:2px;background:var(--lit)}
 /* The introduction is a straight-edged block, as wide as the tagline above it. Its
    letters scale with the column (100cqi), so the lines break at the same words on
    every screen, at places where the last line is full as well. After changing the
    text, adjust the numbers after "100cqi/" (four here, one for print) until the
    last line is full again. */
-.hero-g>div{container-type:inline-size}
-.lead{max-width:564px;margin:16px 0 0;font-size:17.7px;font-size:min(17.7px,calc(100cqi/31.86));line-height:1.58;color:var(--ink2);text-align:justify;text-align-last:justify}
+.hero-g>div{container-type:inline-size;display:flex;flex-direction:column;justify-content:space-between}
+@container (min-width:560px){.tagline{justify-content:space-between;column-gap:0}}
+.lead{margin:16px 0 0;font-size:18.1px;font-size:min(19px,calc(100cqi/31.86));line-height:1.64;color:var(--ink2);text-align:justify;text-align-last:justify}
 @media screen{
   @container (max-width:499px){.lead{font-size:calc(100cqi/28.14);line-height:1.55}}
 }
@@ -167,29 +208,32 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 @media screen and (max-width:759px){
   @container (max-width:368px){.lead{font-size:calc(100cqi/21.37);font-stretch:88%;line-height:1.6}}
 }
-.photo .frame{position:relative;padding:8px;border:1px solid var(--line2);border-radius:12px;background:var(--paper)}
-.photo img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%;border-radius:6px;background:var(--soft)}
+.photo .frame{position:relative;padding:10px;border:1px solid var(--line2);border-radius:12px;background:#fff}
+/* the whole picture, nothing cut off */
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1086/1448;border-radius:5px}
 .photo figcaption{margin-top:14px}
 .quals{margin-top:44px;padding-top:22px;border-top:1px solid var(--ink)}
-.quals h3{display:flex;gap:10px;align-items:baseline;margin-bottom:18px;font:700 16px/1.3 var(--sans);font-stretch:104%}
-.quals h3 span{font:500 12px var(--mono);color:var(--acc)}
+.quals h2{display:flex;gap:10px;align-items:baseline;margin-bottom:18px;font:700 16px/1.3 var(--sans);font-stretch:104%}
+.quals h2 span{font:500 12px var(--mono);color:var(--acc)}
 .quals dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px}
 .quals dl>div{padding-left:14px;border-left:2px solid var(--acc)}
 .quals dt{font:700 16px/1.3 var(--sans);font-stretch:104%}
 .quals dd{margin-top:4px;font-size:14.5px;line-height:1.5;color:var(--ink2);text-wrap:pretty}
 .devinfo{margin-top:34px}
-.dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--line)}
-.dl>div{padding:12px 16px;background:var(--paper)}
+.dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r)}
+.dl>div{padding:12px 16px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
 .dl dt{font:500 11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
 .dl dd{margin-top:3px;font-size:15px;font-weight:600;line-height:1.45}
 
 /* ---------- 2 Approach ---------- */
 .feat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
-.feat3 article{display:flex;flex-direction:column;padding:22px;border:1px solid var(--line2);border-radius:var(--r)}
+.feat3 article{display:flex;flex-direction:column;padding:22px;border:1px solid var(--line2);border-radius:var(--r);background:var(--paper)}
 .feat3 .lbl span{color:var(--acc)}
 .feat3 h3{margin:6px 0 8px;font-size:21px;line-height:1.2}
 .feat3 article>p:not(.lbl){font-size:15px;color:var(--ink2)}
 .feat3 em{color:var(--ink)}
+.feat3 article>p.fcap{margin:0 0 16px;font:500 11.5px/1.45 var(--mono);color:var(--mute)}
+.fcap b{font-weight:600;color:var(--ink)}
 .rules-cap{margin-top:30px}
 .rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:10px;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
 .rules li{display:flex;gap:10px;align-items:baseline;padding:14px 16px;font:650 16.5px/1.3 var(--sans);font-stretch:106%}
@@ -197,14 +241,19 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .rules span{font:500 11px var(--mono);color:var(--acc)}
 
 /* ---------- 3 Education ---------- */
-.revs>li{display:grid;grid-template-columns:92px minmax(0,1fr)}
-.rv-tag{padding:1px 22px 0 0;text-align:right}
+.revs>li{display:grid;grid-template-columns:86px minmax(0,1fr)}
+.rv-tag{padding-top:1px}
 .rv-tag b{display:block;font:600 13px var(--mono)}
 .rv-tag span{display:block;margin-top:2px;font:500 10.5px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--acc)}
-.rv-body{position:relative;padding:0 0 28px 30px;border-left:1.5px solid var(--line2)}
-.revs>li:last-child .rv-body{padding-bottom:0;border-left-color:transparent}
-.rv-body::before{content:"";position:absolute;left:-7.5px;top:5px;width:12px;height:12px;border:1.5px solid var(--ink);border-radius:2px;background:var(--paper)}
-.cur .rv-body::before{border-color:var(--acc);background:var(--acc)}
+/* the line: pale underneath, coloured on top; it runs from the first point to the last one */
+.rv-body{position:relative;padding:0 0 34px 32px;background:linear-gradient(var(--line2),var(--line2)) 0 0/2px 100% no-repeat}
+.rv-body::after{content:"";position:absolute;left:0;top:0;bottom:-1px;width:2px;background:var(--acc);transform-origin:50% 100%}
+.revs>li:first-child .rv-body{background-position:0 11px}
+.revs>li:first-child .rv-body::after{top:11px}
+.revs>li:last-child .rv-body{padding-bottom:0;background-size:2px 11px}
+.revs>li:last-child .rv-body::after{bottom:auto;height:11px}
+.rv-body::before{content:"";position:absolute;z-index:1;left:-6px;top:4px;width:14px;height:14px;border:2px solid var(--acc);border-radius:3px;background:var(--acc)}
+.cur .rv-body::before{border-color:var(--ink);background:var(--lit)}
 .rv-body h3{margin:3px 0 2px;font-size:23px;line-height:1.2}
 .cur .rv-body h3{font-size:30px}
 .rv-body p:not(.lbl){color:var(--ink2)}
@@ -216,12 +265,12 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .sk{display:grid;gap:26px}
 .sk-grp{display:grid;grid-template-columns:200px minmax(0,1fr);gap:26px;padding-top:26px;border-top:1px solid var(--line2)}
 .sk-grp:first-child{padding-top:0;border-top:0}
-.sk-code{display:inline-block;padding:2px 7px;border-radius:4px;background:var(--ink);color:#fff;font:600 11.5px/1.5 var(--mono);letter-spacing:.04em}
+.sk-code{display:inline-block;padding:2px 7px;border-radius:4px;background:var(--ink);color:var(--on);font:600 11.5px/1.5 var(--mono);letter-spacing:.04em}
 .sk-head h3{margin-top:10px;font-size:21px;line-height:1.2}
 .sk-n{margin-top:4px}
 .sk-head p:not(.lbl){margin-top:10px;font-size:14px;line-height:1.5;color:var(--ink2)}
 .sk-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;counter-reset:sk}
-.sk-items li{display:flex;flex-direction:column;padding:12px 14px 13px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);counter-increment:sk;transition:border-color .15s,transform .2s}
+.sk-items li{display:flex;flex-direction:column;padding:12px 14px 13px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);counter-increment:sk;transition:border-color .15s,transform .2s}
 .sk-items li:hover{border-color:var(--ink);transform:translateY(-2px)}
 .sk-items li::before{content:var(--code) counter(sk,decimal-leading-zero);margin-bottom:4px;font:500 10.5px/1.4 var(--mono);letter-spacing:.06em;color:var(--mute)}
 .sk-items b{font-size:16px;line-height:1.3;font-stretch:104%}
@@ -232,17 +281,17 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .tbl caption{caption-side:top;margin-bottom:10px;text-align:left}
 .tbl th,.tbl td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .tbl thead th{padding-top:9px;padding-bottom:9px;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line2);background:var(--soft);font:600 11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink2)}
-.tbl tbody tr:hover td{background:#fafbfc}
+.tbl tbody tr:hover td{background:var(--soft)}
 
 /* ---------- 5 Projects ---------- */
 .flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.flt button{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1px solid var(--line2);border-radius:var(--r);background:var(--paper);font:600 13.5px var(--sans);color:var(--ink2)}
+.flt button{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1px solid var(--line2);border-radius:var(--r);background:var(--card);font:600 13.5px var(--sans);color:var(--ink2)}
 .flt button span{font:500 11.5px var(--mono);color:var(--mute)}
 .flt button:hover{border-color:var(--ink);color:var(--ink)}
-.flt button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
-.flt button[aria-pressed="true"] span{color:var(--dk-fg2)}
+.flt button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--on)}
+.flt button[aria-pressed="true"] span{color:inherit}
 .pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.pc{display:flex;flex-direction:column;padding:22px 24px 20px;border:1px solid var(--line2);border-radius:8px;background:var(--paper);scroll-margin-top:12px;transition:border-color .15s,box-shadow .15s}
+.pc{display:flex;flex-direction:column;padding:22px 24px 20px;border:1px solid var(--line2);border-radius:8px;background:var(--card);scroll-margin-top:12px;transition:border-color .15s,box-shadow .15s}
 .pc:hover{border-color:var(--ink);box-shadow:0 12px 28px -20px rgba(13,17,23,.4)}
 .pc[hidden]{display:none}
 .pc.feat{grid-column:1/-1}
@@ -251,6 +300,18 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .pc h3{margin-bottom:10px;font-size:23px;line-height:1.18;letter-spacing:-.01em}
 .pc.feat h3{font-size:30px}
 .pc .d{font-size:15px;color:var(--ink2);text-wrap:pretty}
+.pc>.kv{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+.pc>.kv b{font-size:19px}
+.pc>.kv b small{display:inline-block;white-space:nowrap}
+.more{margin-top:16px;border-top:1px dashed var(--line2)}
+.more summary{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;font-size:15px;cursor:pointer;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"";flex:none;width:15px;height:15px;border:1px solid var(--line2);border-radius:3px;background:linear-gradient(var(--acc),var(--acc)) 50%/9px 1.6px no-repeat,linear-gradient(var(--acc),var(--acc)) 50%/1.6px 9px no-repeat}
+.more[open] summary::before{background:linear-gradient(var(--acc),var(--acc)) 50%/9px 1.6px no-repeat}
+.more summary:hover{color:var(--acc)}
+.more ul{display:grid;gap:8px;padding:2px 0 8px}
+.more li{position:relative;padding-left:25px;font-size:14.5px;line-height:1.5;color:var(--ink2)}
+.more li::before{content:"";position:absolute;left:5px;top:.55em;width:5px;height:5px;background:var(--acc)}
 .feat-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
 .feat-g .kv{margin-top:4px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .pc-f{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:20px}
@@ -258,46 +319,36 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .doc{display:inline-flex;align-items:center;gap:10px;padding:7px 12px 7px 10px;border:1px solid var(--ink);border-radius:var(--r);font:600 13.5px/1.25 var(--sans);text-decoration:none;transition:background-color .15s,color .15s}
 .doc .ico{width:18px;height:18px;color:var(--acc)}
 .doc small{display:block;font:500 11px var(--mono);color:var(--mute)}
-.doc:hover{background:var(--ink);color:#fff}
-.doc:hover .ico,.doc:hover small{color:#cfd6de}
+.doc:hover{background:var(--ink);color:var(--on)}
+.doc:hover .ico,.doc:hover small{color:inherit}
 
 /* ---------- 6 Leadership ---------- */
 .ld{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.ld article{padding:24px 26px;border:1px solid var(--line2);border-left:4px solid var(--acc);border-radius:var(--r)}
+.ld article{padding:24px 26px;border:1px solid var(--line2);border-left:4px solid var(--acc);border-radius:var(--r);background:var(--card)}
 .ld h3{margin:8px 0 4px;font-size:26px;line-height:1.15}
 .ld .org{margin-bottom:10px;font-weight:600}
 .ld article p:last-child{color:var(--ink2)}
 
 /* ---------- 7 Contact ---------- */
-.dark{--fg:var(--dk-fg);--fg2:var(--dk-fg2);--dl:var(--dk-line);border-color:var(--dk-line);background:var(--dk);color:var(--fg)}
-.dark :focus-visible{outline-color:var(--dk-acc)}
-.dark .sec-h{border-bottom-color:var(--fg)}
-.dark .sec-n{background:var(--acc)}
-.dark .lbl{color:var(--fg2)}
+.dark{--fg:var(--ink);--fg2:var(--ink2);--dl:var(--line)}
+.eve .sec-n,.dusk .sec-n{background:var(--acc)}
 .cn-big{max-width:14ch;font:800 clamp(40px,6vw,78px)/.95 var(--sans);letter-spacing:-.035em}
-.cn-big em{font-style:normal;color:var(--dk-acc)}
+.cn-big em{font-style:normal;color:var(--acc)}
 .cn-p{max-width:56ch;margin-top:20px;font-size:17.5px;color:var(--fg2)}
 .cn-p span{white-space:nowrap}
 .mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin:34px 0 40px}
 .mail{display:inline-flex;align-items:center;gap:12px;padding-bottom:4px;border-bottom:3px solid var(--acc);font:700 clamp(15px,calc((100vw - 74px)/15.8),40px)/1.15 var(--sans);text-decoration:none;overflow-wrap:anywhere}
-.mail .ico{width:.7em;height:.7em;color:var(--dk-acc);transition:transform .2s}
+.mail .ico{width:.7em;height:.7em;color:var(--acc);transition:transform .2s}
 .mail:hover .ico{transform:translate(3px,-3px)}
-.dark .btn{border-color:var(--dk-edge);background:transparent;color:var(--fg)}
-.dark .btn:hover{border-color:var(--fg);background:var(--fg);color:var(--dk)}
 .chan{font-size:15px}
 .chan .cap b{color:var(--fg)}
-.dark .tbl thead th{border-top-color:var(--fg);border-bottom-color:var(--dl);background:var(--dk-head);color:var(--fg2)}
-.dark .tbl th,.dark .tbl td{border-bottom-color:var(--dl)}
-.dark .tbl tbody tr:hover td,.dark .tbl tbody tr:hover th{background:var(--dk-hover)}
+.chan tbody tr:hover th{background:var(--soft)}
 .chan tbody th{font-weight:600;white-space:nowrap}
 .chan tbody th span{display:inline-flex;align-items:center;gap:10px}
 .chan .ico{width:16px;height:16px;color:var(--fg2)}
 .chan a{display:inline-flex;align-items:center;gap:8px;color:var(--fg);text-decoration:none;overflow-wrap:anywhere}
 .chan a .ico{width:14px;height:14px}
-.chan a:hover{color:#9db8ff;text-decoration:underline;text-underline-offset:3px}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-top:48px;padding-top:16px;border-top:1px solid var(--dl);font:400 12px var(--mono);color:var(--fg2)}
-.foot a{color:var(--fg);text-decoration:none}
-.foot a:hover{text-decoration:underline}
+.chan a:hover{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- Motion ----------
    The introduction fades in as the page loads. Further down, blocks rise into
@@ -315,42 +366,24 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .devinfo{animation-delay:.72s}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
 .rv.in{opacity:1;transform:none}
-.sec-h.rv{position:relative;border-bottom-color:transparent}
+.sec-h.rv{position:relative;opacity:1;transform:none;border-bottom-color:transparent}
+.sec-h.rv h2,.sec-h.rv .sec-k{opacity:0;transform:translateX(-18px);transition:opacity .6s calc(var(--d,0s) + .3s),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .3s)}
+.sec-h.rv .sec-k{transform:none}
+.sec-h.rv.in h2,.sec-h.rv.in .sec-k{opacity:1;transform:none}
 .sec-h.rv::after{content:"";position:absolute;inset:auto 0 -2px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:0 50%;transition:transform 1s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .25s)}
 .sec-h.rv.in::after{transform:none}
 
 /* ---------- Engineering motion ----------
-   The first page powering on, a pulse running through the Approach signal chain,
-   current powering up the education history, and a small circuit under the
-   contents. Reduced motion stops all of it. */
+   The first page powering on, and a pulse running through the Approach signal chain.
+   Reduced motion stops all of it. */
 
-/* power button in the name bar */
-.docbar :focus-visible{outline-color:var(--dk-acc)}
-.pwr{position:relative;display:grid;grid-template-columns:auto auto;align-items:center;gap:0 7px;margin:-6px 0;padding:4px 8px;border:1px solid #41588c;border-radius:99px;background:rgba(126,161,255,.1);color:var(--dk-acc);letter-spacing:inherit;text-transform:inherit;transition:transform .12s,color .15s,border-color .15s,background-color .15s;animation:pwr-press .3s ease-out .2s backwards}
-.pwr::after{content:"";position:absolute;inset:-9px -10px}
-.pwr svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
-.pwr span{grid-area:1/2}
-.pwr-on{animation:pwr-label .15s steps(1) .2s backwards}
-.pwr-off{--was:1;opacity:0;animation:pwr-label .15s steps(1) .2s backwards}
-.pwr[aria-checked="false"]{border-color:var(--dk-edge);background:none;color:var(--dk-fg2)}
-.pwr[aria-checked="false"] .pwr-on{opacity:0}
-.pwr[aria-checked="false"] .pwr-off{opacity:1}
-.pwr:active{transform:scale(.94)}
-.pwr:disabled{cursor:default}
-@media (hover:hover){.pwr:enabled:hover{border-color:var(--dk-acc)}}
-@keyframes pwr-press{0%,50%{border-color:var(--dk-edge);background:transparent;color:var(--dk-fg2)}50%{transform:scale(.92)}}
-@keyframes pwr-label{from{opacity:var(--was,0)}}
-
-/* first page: power on. The button switches itself on as the page opens. A line
-   then runs around the photo, and only when it has closed the loop does anything
-   else come on: the photo takes on its colour and the three dots light one by one.
-   After that a small light keeps going around, and the dots glow in turn as it
-   passes. Pressing the button switches everything off, and on again. --go is
-   when the line sets off. */
+/* first page: power on. A line runs around the photo as the page opens, and only when
+   it has closed the loop does anything else come on: the photo takes on its colour and
+   the three dots light one by one. After that a small light keeps going around, and the
+   dots glow in turn as it passes. --go is when the line sets off. */
 .hero{--go:.5s}
-.hero[data-power]{--go:.1s}
-.hero[data-power] .pwr,.hero[data-power] .pwr span{animation:none}
 .ring{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;fill:none;stroke:var(--acc);pointer-events:none}
+.ring .light{stroke:#f2a100}
 .ring .wire{stroke-width:2;stroke-dasharray:101px 200px;opacity:.3;animation:ring-close 1.4s cubic-bezier(.55,.05,.35,1) var(--go) backwards,ring-flash 1.2s ease-out calc(var(--go) + 1.4s) backwards}
 .ring .light{opacity:0;animation:light-on .6s ease calc(var(--go) + 2.6s) forwards}
 .ring .light rect{stroke-width:2.6;stroke-linecap:round;stroke-dasharray:calc(var(--l)*1px) calc(100px - var(--l)*1px);opacity:var(--o);animation:ring-run 6s linear calc(var(--go) + 2.6s) infinite backwards}
@@ -361,72 +394,38 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 @keyframes ring-run{from{stroke-dashoffset:calc(var(--l)*1px)}to{stroke-dashoffset:calc(var(--l)*1px - 100px)}}
 @keyframes light-on{to{opacity:1}}
 @keyframes photo-on{from{filter:grayscale(1) brightness(.9)}}
-@keyframes dot-on{0%{background:var(--line2);box-shadow:0 0 0 0 rgba(37,84,214,0)}45%{background:var(--acc);box-shadow:0 0 0 5px rgba(37,84,214,.2),0 0 12px 3px rgba(37,84,214,.45)}}
-@keyframes dot-glow{0%,69%,87%,100%{box-shadow:0 0 0 0 rgba(37,84,214,0)}75%{box-shadow:0 0 0 4px rgba(37,84,214,.18),0 0 11px 2px rgba(37,84,214,.42)}}
-@media screen{
-  .hero[data-power="off"] .photo img{filter:grayscale(1) brightness(.9);animation:none;transition:filter .35s}
-  .hero[data-power="off"] .ring{opacity:0;transition:opacity .25s}
-  .hero[data-power="off"] .ring *{animation:none}
-  .hero[data-power="off"] .tagline li::before{background:var(--line2);animation:none;transition:background-color .25s}
-}
+@keyframes dot-on{0%{background:var(--line2);box-shadow:0 0 0 0 rgba(var(--glow),0)}45%{background:var(--lit);box-shadow:0 0 0 5px rgba(var(--glow),.3),0 0 12px 3px rgba(var(--glow),.6)}}
+@keyframes dot-glow{0%,69%,87%,100%{box-shadow:0 0 0 0 rgba(var(--glow),0)}75%{box-shadow:0 0 0 4px rgba(var(--glow),.18),0 0 11px 2px rgba(var(--glow),.42)}}
 
 /* signal chain: a pulse runs along the wire through the three stages and
    lights each one as it passes (on small screens each card lights in turn) */
 .feat3{position:relative;margin-top:46px}
 .feat3::before{content:"";position:absolute;top:-18.75px;left:calc(100% / 6 - 6px);right:calc(100% / 6 - 6px);height:1.5px;background:var(--line2)}
-.feat3::after{content:"";position:absolute;top:-22.5px;left:calc(100% / 6 - 6px);width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(37,84,214,.16);animation:chain 6s ease-in-out infinite}
+.feat3{container-type:inline-size}
+.feat3::after{content:"";position:absolute;top:-22.5px;left:calc(100% / 6 - 6px);width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--lit);box-shadow:0 0 0 1.5px var(--ink),0 0 0 5px rgba(var(--glow),.35);animation:chain 6s ease-in-out infinite}
 .feat3 article{position:relative;animation:stage 6s ease-out infinite}
 .feat3 article::before{content:"";position:absolute;top:-23px;left:50%;width:10px;height:10px;margin-left:-5px;border:1.5px solid var(--ink);border-radius:2px;background:var(--paper);animation:node 6s ease-out infinite}
 .feat3 article::after{content:"";position:absolute;top:-13px;left:50%;width:1.5px;height:12px;margin-left:-.75px;background:var(--line2)}
 .feat3 article:nth-child(2),.feat3 article:nth-child(2)::before{animation-delay:2.28s}
 .feat3 article:nth-child(3),.feat3 article:nth-child(3)::before{animation-delay:4.56s}
-@keyframes chain{0%{left:calc(100% / 6 - 6px);opacity:0}5%{opacity:1}38%,46%{left:50%}76%{left:calc(500% / 6 + 6px);opacity:1}84%,100%{left:calc(500% / 6 + 6px);opacity:0}}
+@keyframes chain{0%{transform:none;opacity:0}5%{opacity:1}38%,46%{transform:translateX(calc(100cqw / 3 + 6px))}76%{transform:translateX(calc(200cqw / 3 + 12px));opacity:1}84%,100%{transform:translateX(calc(200cqw / 3 + 12px));opacity:0}}
 @keyframes node{0%,12%{background:var(--acc);border-color:var(--acc)}24%,100%{background:var(--paper);border-color:var(--ink)}}
 @keyframes stage{0%,12%{box-shadow:inset 0 2px 0 var(--acc)}24%,100%{box-shadow:inset 0 2px 0 transparent}}
 @keyframes stage-v{0%,12%{box-shadow:inset 3px 0 0 var(--acc)}24%,100%{box-shadow:inset 3px 0 0 transparent}}
-
-/* power-up: once the education history is in view, current runs up the
-   wire from the first school to the current one, which glows like an LED */
-.rv-body::before{z-index:1}
-.rv-body::after{content:"";position:absolute;left:-1.5px;top:0;bottom:0;width:1.5px;background:var(--acc);transform:scaleY(0);transform-origin:50% 100%}
-.revs.on>li:nth-child(4) .rv-body::after{animation:wire 1.8s ease-out .6s both}
-.revs.on>li:nth-child(3) .rv-body::after{animation:wire 1.8s ease-out .95s both}
-.revs.on>li:nth-child(2) .rv-body::after{animation:wire 1.8s ease-out 1.3s both}
-.revs.on>li:nth-child(1) .rv-body::after{animation:wire 1.8s ease-out 1.65s both}
-.revs.on>li:nth-child(5) .rv-body::before{animation:flash 1s ease-out .45s both}
-.revs.on>li:nth-child(4) .rv-body::before{animation:flash 1s ease-out .95s both}
-.revs.on>li:nth-child(3) .rv-body::before{animation:flash 1s ease-out 1.3s both}
-.revs.on>li:nth-child(2) .rv-body::before{animation:flash 1s ease-out 1.65s both}
-.cur .rv-body::before{animation:led 2.8s ease-in-out infinite}
-@keyframes wire{0%{transform:scaleY(0);opacity:1}22%{transform:scaleY(1);opacity:1}60%{opacity:1}100%{transform:scaleY(1);opacity:0}}
-@keyframes flash{0%,100%{background:var(--paper);border-color:var(--ink);box-shadow:none}30%{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 4px rgba(37,84,214,.18)}}
-@keyframes led{0%,100%{box-shadow:0 0 0 0 rgba(37,84,214,0)}50%{box-shadow:0 0 0 5px rgba(37,84,214,.22)}}
-
-/* circuit under the contents (wide, tall screens), signals moving along its traces */
-.circuit{display:block;width:200px;height:220px;margin-top:30px}
-.circuit .tr{fill:none;stroke:var(--side-line);stroke-width:1.5;stroke-linecap:round}
-.circuit .ic{fill:var(--dk);stroke:var(--dk-edge);stroke-width:1.5}
-.circuit .pin{fill:var(--dk-edge)}
-.circuit .via{fill:var(--bg);stroke:var(--dk-edge);stroke-width:1.5}
-.circuit .p1{fill:var(--acc)}
-.circuit text{font:600 9px var(--mono);letter-spacing:.14em;fill:var(--side-mute);text-anchor:middle}
-.circuit .pulse{fill:var(--dk-acc)}
-.circuit .halo{fill:var(--dk-acc);opacity:.2}
-@media screen and (max-width:1099px),screen and (max-height:700px){.circuit{display:none}}
 
 /* ---------- More motion ----------
    The contents highlight glides between sections, the logo's pins light up
    in pin order, skills show CAD-style grips under the pointer, project cards
    carry current along their dashed line and glide into place when filtered,
-   the featured measurements settle like a meter reading, and the leadership
-   accent bars draw in. Looping animations rest while they are off screen. */
+   and the featured measurements settle like a meter reading. Looping animations
+   rest while they are off screen. */
 
 /* contents: one highlight that glides to the section being read */
 .toc{position:relative}
 .toc a{position:relative;z-index:1}
 .wiper{display:none}
 @media screen and (min-width:1100px){
-  .wiper{display:block;position:absolute;inset:0 0 auto;height:var(--wh,0);transform:translateY(var(--wy,0));border-radius:5px;background:var(--paper);box-shadow:inset 2px 0 0 var(--acc),0 1px 2px rgba(13,17,23,.06);pointer-events:none}
+  .wiper{display:block;position:absolute;inset:0 0 auto;border-radius:5px;background:var(--b-now);box-shadow:inset 3px 0 0 var(--b-acc);pointer-events:none}
   .wiper.ready{transition:transform .45s cubic-bezier(.2,.7,.2,1),height .45s cubic-bezier(.2,.7,.2,1)}
   .toc a[aria-current="true"]{background:transparent;box-shadow:none;transition-delay:0s,.1s,0s}
 }
@@ -439,24 +438,19 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .brand svg g rect:nth-child(6){--i:3}
 .brand svg g rect:nth-child(5){--i:4}
 .brand svg g rect:nth-child(4){--i:5}
-.brand:hover svg g rect{fill:var(--dk-acc)}
-@keyframes pin{45%{fill:var(--dk-acc)}}
+.brand:hover svg g rect{fill:var(--b-acc)}
+@keyframes pin{45%{fill:var(--lit)}}
 
 /* skills: CAD-style grips at the corners of the item under the pointer */
 .sk-items li{position:relative}
 .sk-items li::after{content:"";position:absolute;inset:-3px;pointer-events:none;background:linear-gradient(var(--acc) 0 0) 0 0/6px 6px no-repeat,linear-gradient(var(--acc) 0 0) 100% 0/6px 6px no-repeat,linear-gradient(var(--acc) 0 0) 0 100%/6px 6px no-repeat,linear-gradient(var(--acc) 0 0) 100% 100%/6px 6px no-repeat;opacity:0;transform:scale(1.05);transition:opacity .2s,transform .3s cubic-bezier(.2,.7,.2,1)}
 .sk-items li:hover::after{opacity:1;transform:none}
 
-/* leadership: the accent bar draws down as the card comes into view */
-.ld article.rv{position:relative;border-left-color:var(--line2)}
-.ld article.rv::before{content:"";position:absolute;top:-1px;bottom:-1px;left:-4px;width:4px;border-radius:var(--r) 0 0 var(--r);background:var(--acc);transform:scaleY(0);transform-origin:50% 0;transition:transform 1s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .3s)}
-.ld article.rv.in::before{transform:none}
-
 /* ---------- Moving drawings ----------
    A small line drawing for each step in Approach and each group in Skills,
    showing what the text beside it says. They play while on screen; with reduced
    motion they are still pictures. Delete an <svg class="fig"> to remove one. */
-.fig{--sig:#b4c0d0;display:block;width:100%;height:auto}
+.fig{--sig:#a9bcc0;display:block;width:100%;height:auto}
 .fig text{font:500 11px var(--mono);fill:var(--mute)}
 .fig .m{text-anchor:middle}
 .fig .w,.fig .hot{fill:none;stroke:var(--line2);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
@@ -467,17 +461,22 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .fig .dt{fill:var(--acc)}
 .fig .hub{fill:var(--ink)}
 
-/* 2.1: a rotating phasor draws its sine wave. The bezier is half a cosine, the same curve the wave is made of */
+/* 2.1: a rotating phasor and its sine wave, v = Vm sin ωt. The height of the arrow's tip is the
+   value at that moment; the point carries it along the time axis, and what has not been drawn
+   yet is pale. The bezier is half a cosine, the same curve the wave is made of */
 .fig .ph{transform:rotate(-45deg);transform-origin:42px 50px;animation:f-turn 6s linear infinite}
-.fig .sine{transform:translateX(12.5px);animation:f-sine 6s linear infinite}
 .fig .shm{transform:translateY(-24px);animation:f-shm 6s cubic-bezier(.3642,0,.6358,1) -4.5s infinite}
-.fig .e0,.fig .e1{stop-color:var(--paper)}
-.fig .e0{stop-opacity:0}
-.fig .pj{fill:none;stroke:var(--acc);stroke-width:1;opacity:.45;transform:scaleX(.369);transform-origin:100px 50px;animation:f-pj 6s cubic-bezier(.3642,0,.6358,1) infinite}
+.fig .tm{transform:translateX(17px);animation:f-tm 6s linear infinite}
+.fig .veil{fill:var(--paper);opacity:0;animation:f-veil 6s linear infinite}
+.fig .pj,.fig .pk{fill:none;stroke:var(--acc);stroke-width:1;opacity:.45;transform-origin:100px 50px}
+.fig .pj{transform:scaleX(.369);animation:f-pj 6s cubic-bezier(.3642,0,.6358,1) infinite}
+.fig .pk{transform:scaleX(.125);animation:f-pk 6s linear infinite}
 @keyframes f-turn{0%{transform:none}100%{transform:rotate(-360deg)}}
-@keyframes f-sine{0%{transform:none}100%{transform:translateX(100px)}}
 @keyframes f-shm{0%,100%{transform:translateY(-34px)}50%{transform:translateY(34px)}}
+@keyframes f-tm{0%{transform:none}100%{transform:translateX(136px)}}
+@keyframes f-veil{0%{transform:none;opacity:0}8%{opacity:.8}100%{transform:translateX(136px);opacity:.8}}
 @keyframes f-pj{0%,100%{transform:scaleX(.2609)}50%{transform:none}}
+@keyframes f-pk{0%{transform:scaleX(0)}100%{transform:none}}
 
 /* 2.2: three simulation runs, each closer to the calculated curve, until they agree */
 .fig #f-c{fill:none}
@@ -498,8 +497,8 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .fig .j{fill:currentColor}
 .fig .lev{fill:none;stroke-width:2.2;stroke-linecap:round;transform-origin:64px 16px;animation:f-lev 6s linear -1.44s infinite}
 .fig .hum{fill:none;stroke:var(--ink2);stroke-width:1.5;stroke-linecap:round}
-.fig .halo{fill:rgba(37,84,214,.1)}
-.fig .glow{fill:rgba(37,84,214,.2);stroke:var(--acc);stroke-width:1.5}
+.fig .halo{fill:rgba(var(--glow),.28)}
+.fig .glow{fill:rgba(var(--glow),.75);stroke:var(--ink2);stroke-width:1.5}
 .fig .lit{animation:f-lit 6s linear -1.44s infinite}
 .fig .fan{fill:var(--ink2);transform-origin:208px 59px;animation:f-fan 6s linear -1.44s infinite}
 @keyframes f-lev{0%,1%{transform:rotate(-25deg)}4%,73%{transform:none}76%,100%{transform:rotate(-25deg)}}
@@ -507,18 +506,25 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 @keyframes f-lit{0%,4%{opacity:0}8%,73%{opacity:1}78%,100%{opacity:0}}
 @keyframes f-fan{0%,4%{transform:none;animation-timing-function:cubic-bezier(.333,0,.667,.333)}22%{transform:rotate(199.1deg);animation-timing-function:linear}73%{transform:rotate(1327.7deg);animation-timing-function:cubic-bezier(.333,.667,.667,1)}94%,100%{transform:rotate(1560deg)}}
 
-/* simulation: a one-line diagram, power flowing from two generators to the load */
-.fig .bus{fill:none;stroke:var(--ink);stroke-width:4}
-.fig .cb{stroke-width:1.2}
-.fig .fl{fill:none;stroke:var(--acc);stroke-width:4;stroke-linecap:round;stroke-dasharray:0 12;animation:f-fl 1s linear infinite}
-.fig .fl.b{animation-duration:1.5s}.fig .fl.c{animation-duration:2.8s}
-@keyframes f-fl{0%{stroke-dashoffset:12px}100%{stroke-dashoffset:0}}
+/* simulation: a bridge rectifier. The source pushes the charges one way, then the other;
+   the diodes take turns in pairs, and through the load the current always runs down.
+   The charges speed up and slow down like a sine (the bezier is half a cosine) */
+.fig .qa,.fig .qb{animation:f-turns 5s steps(1) infinite}
+.fig .qb{opacity:0;animation-delay:-2.5s}
+.fig .go{fill:none;stroke:var(--acc);stroke-width:1.8;stroke-opacity:.45;stroke-linejoin:round}
+.fig .q{fill:none;stroke:var(--acc);stroke-width:4.4;stroke-linecap:round;stroke-dasharray:0 24;stroke-dashoffset:-5px;animation:f-q 2.5s cubic-bezier(.3642,0,.6358,1) infinite}
+.fig .on{fill:var(--acc);stroke:var(--acc);stroke-width:1.5;stroke-linejoin:round}
+.fig .heat{fill:var(--lit);opacity:.6;animation:f-heat 2.5s cubic-bezier(.3642,0,.6358,1) infinite}
+@keyframes f-turns{0%{opacity:1}50%{opacity:0}}
+@keyframes f-q{0%{stroke-dashoffset:-5px}100%{stroke-dashoffset:-53px}}
+@keyframes f-heat{0%,100%{opacity:0}50%{opacity:.6}}
 
-/* programming: a blink program. The marked line is the one running, and the LED follows it */
+/* programming: a blink program. The marked line is the one running, and the LED follows it:
+   from the chip's pin through a resistor and the LED to ground */
 .fig .cur{fill:var(--tint2);animation:f-cur 2.8s steps(1) infinite}
 .fig .led{animation:f-led 2.8s steps(1) infinite}
 .fig .chip{fill:var(--ink)}
-.fig .dot1{fill:var(--dk-fg2)}
+.fig .dot1{fill:#aec6ca}
 @keyframes f-cur{0%{transform:none}12%{transform:translateY(16px)}50%{transform:translateY(32px)}62%{transform:translateY(48px)}}
 @keyframes f-led{0%{opacity:1}50%{opacity:0}}
 
@@ -545,36 +551,16 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
 /* where they sit: on top of each Approach card, and under the heading of each Skills group */
 .feat3 .fig{max-width:320px;margin:-4px 0 18px}
-.sk-head .fig{margin-top:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--soft)}
+.sk-head .fig{margin-top:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
 .sk-items{align-content:start}
 
 /* ---------- Circuit signs ----------
-   Ordinary schematic symbols: battery, switch, ammeter and LED on the education
-   wire; an AND gate and an op-amp in Leadership; a transformer in Contact, and
-   ground where the page ends. Each project card can have one of its own, which
-   stays still. Delete an <svg class="sign ..."> to remove one. */
+   Each project card can have an ordinary schematic symbol of its own, which stays still.
+   Delete an <svg class="sign ..."> to remove one. */
 .sign{display:block;overflow:visible;fill:none;stroke:var(--ink2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .sign .wr{stroke:var(--line2)}
 .sign text{font:600 12px var(--mono);fill:var(--ink2);stroke:none;text-anchor:middle}
 .sign .dr{stroke-dasharray:1.02 2}
-
-/* education: the switch closes, the current climbs from the battery and the LED stays lit */
-.on-wire{position:absolute;z-index:1;left:-22px;top:calc(50% + 11px);transform:translateY(-50%)}
-.revs>li:last-child .rv-body::after{bottom:auto;height:6px;background:var(--line2);transform:none}
-.on-wire .bk{fill:var(--paper)}
-.on-wire .gap{fill:var(--paper);stroke:none}
-.lever{transform-origin:21px 24.5px;transition:transform .25s ease-in .7s}
-.lamp{fill:var(--acc);stroke:none;transition:opacity .4s 1.9s}
-.ray{stroke:var(--acc);transition:stroke .4s 1.9s}
-
-/* what waits for its section to scroll in (screen only, a printout is always finished) */
-@media screen{
-  .revs:not(.on) .lever{transform:rotate(-20deg)}
-  .revs:not(.on) .lamp{opacity:0}
-  .revs:not(.on) .ray{stroke:var(--ink2)}
-  .rv .dr{stroke-dashoffset:1.04}
-  .rv.in .dr{stroke-dashoffset:0;transition:stroke-dashoffset .8s ease-out calc(var(--d,0s) + .35s)}
-}
 
 /* projects: one still sign at the right end of the category line */
 .pc-h{position:relative}
@@ -586,15 +572,189 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 /* leadership and contact */
 .ld article{position:relative}
 .corner{position:absolute;top:15px;right:22px;width:48px;height:auto}
-.cn-top,.foot{position:relative}
-.xf{position:absolute;right:0;top:calc(clamp(40px,6vw,78px)*.95);margin-top:-52px;stroke:var(--fg2)}
-.xf .core{stroke:var(--fg)}
-.xf .sec{stroke:var(--dk-acc)}
-.xf.rv{opacity:1;transform:none}
-.gnd{position:absolute;left:50%;top:-49px;margin-left:-15px;stroke:var(--fg2)}
+.cn-top{position:relative}
+.xf{position:absolute;right:0;top:-6px;width:min(350px,36%);height:auto}
+.xf.rv{transform:none}
 
 /* looping animations rest while they are off screen (the script sets .idle) */
 .idle,.idle *,.idle::before,.idle::after,.idle *::before,.idle *::after{animation-play-state:paused!important}
+
+/* ---------- Plates ----------
+   The view above each page has a rating plate that says what is to be seen there, with its symbol:
+   generator and step-up transformer, line, substation, feeder, pole transformer, and the meter of a
+   house. The generator turns, the meter counts, and the circuit breakers close when the plate comes
+   into view (green is open, red is closed). */
+.plate{--ink:#0f2a32;--ink2:#2a464e;position:absolute;z-index:2;left:0;bottom:calc(100% + 16px);display:grid;grid-template-columns:52px auto;column-gap:14px;align-items:center;align-content:center;max-width:100%;padding:8px 24px 8px 18px;border:1px solid rgba(255,255,255,.9);border-radius:8px;background:radial-gradient(circle at 9px 9px,var(--ink2) 1.7px,transparent 2.3px),radial-gradient(circle at calc(100% - 9px) 9px,var(--ink2) 1.7px,transparent 2.3px),radial-gradient(circle at 9px calc(100% - 9px),var(--ink2) 1.7px,transparent 2.3px),radial-gradient(circle at calc(100% - 9px) calc(100% - 9px),var(--ink2) 1.7px,transparent 2.3px),rgba(244,249,248,.9);color:var(--ink)}
+.plate svg{grid-row:1/3;width:52px;height:76px;overflow:visible}
+.plate b{align-self:end;font:700 16px/1.25 var(--sans);font-stretch:104%}
+.plate span{align-self:start;margin-top:3px;font:500 12.5px/1.4 var(--mono);color:var(--ink2)}
+.sld{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.sld .s{stroke:#0a0e10;stroke-width:2.6}
+.sld circle.s{fill:#fbfdfc;fill-opacity:.55}
+.sld .n{stroke-width:2}
+.sld .s2{stroke:#0a0e10;stroke-width:1.6}
+.sld .bus{stroke:#0a0e10;stroke-width:4}
+.sld .cb{fill:#d92d20;stroke:#0a0e10;stroke-width:1.8}
+.sld .tip{fill:#0a0e10}
+.sld text{font:700 14px var(--sans);fill:#0a0e10;text-anchor:middle}
+.sld text.u{font-size:11.5px}
+.sld .mk{stroke:#c2410c;stroke-width:3}
+.sld .rot{transform-origin:30px 22px;animation:turn 2.4s linear infinite}
+.sld .sw{transform-origin:30px 26px}
+.sld .disc{animation:disc 2.4s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes disc{0%{transform:none;opacity:0}10%,88%{opacity:1}100%{transform:translateX(19px);opacity:0}}
+/* the number of a page lights up when its heading comes into view */
+.sec-n{transition:box-shadow .6s}
+.sec-n.on,#projects .sec-n,#leadership .sec-n{box-shadow:0 0 0 4px rgba(var(--glow),.4),0 0 24px 2px rgba(var(--glow),.65);transition-delay:.35s}
+@media screen{
+  .js .plate .cb{transition:fill 0s .7s}
+  .js .plate .sw{transition:transform .16s ease-in .6s}
+  .js .plate:not(.on) .cb{fill:#1f9d55;transition-delay:0s}
+  .js .plate:not(.on) .sw{transform:rotate(-28deg);transition-delay:0s}
+}
+
+/* ---------- More moving drawings ----------
+   Skills: pulse-width modulation, and one small drawing in each cell of Table 4-1.
+   Contact: a transformer with its load. */
+.fig .chip{fill:var(--dk)}
+.fig .inv{fill:#fff}
+.fig .b{font-weight:700;fill:var(--ink)}
+.fig .e{text-anchor:end}
+.fig .scr{fill:var(--card);stroke:var(--line2);stroke-width:1}
+.fig .avg{fill:none;stroke:var(--sun);stroke-width:2.2;stroke-dasharray:6 4}
+.fig .val{font-weight:700;fill:var(--ink)}
+.fig .hubf{fill:var(--ink2)}
+.fig .ln1{fill:none;stroke:var(--ink2);stroke-width:1.5;stroke-linecap:round}
+.fig .pol{fill:var(--ink)}
+
+/* the duty steps from 25 to 50 to 75 %: the average rises with it, and the motor follows a moment later because of its inertia */
+.pwm{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;margin-top:10px;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.pwm .fig{flex:1 1 300px;min-width:0;max-width:420px}
+.pwm figcaption{flex:1 1 220px;font-size:14px;line-height:1.55;color:var(--ink2)}
+.pwm figcaption b{display:block;margin-bottom:4px;font:700 16px/1.3 var(--sans);font-stretch:104%;color:var(--ink)}
+.fig .run-p{animation:run-p 1s linear infinite}
+.fig .p1,.fig .p2{opacity:0}
+.fig .p1{animation:p1 9s steps(1) infinite}.fig .p2{animation:p2 9s steps(1) infinite}.fig .p3{animation:p3 9s steps(1) infinite}
+.fig .avg:not(.k){transform:translateY(-43.5px);animation:avg 9s cubic-bezier(.3,0,.2,1) infinite}
+.fig .spin{animation:spin 9s linear infinite}
+@keyframes run-p{to{transform:translateX(34px)}}
+@keyframes p1{0%{opacity:1}27.78%{opacity:0}94.44%,100%{opacity:1}}
+@keyframes p2{0%{opacity:0}27.78%{opacity:1}61.11%,100%{opacity:0}}
+@keyframes p3{0%{opacity:0}61.11%{opacity:1}94.44%,100%{opacity:0}}
+@keyframes avg{0%,27.78%{transform:translateY(-14.5px)}31%,61.11%{transform:translateY(-29px)}64.4%,94.44%{transform:translateY(-43.5px)}97.7%,100%{transform:translateY(-14.5px)}}
+@keyframes spin{0%{transform:none}27.78%{transform:rotate(300deg);animation-timing-function:cubic-bezier(.333,.222,.667,.556)}33.33%{transform:rotate(390deg)}61.11%{transform:rotate(990deg);animation-timing-function:cubic-bezier(.333,.267,.667,.6)}66.67%{transform:rotate(1140deg)}94.44%{transform:rotate(2040deg);animation-timing-function:cubic-bezier(.333,.5,.667,.833)}100%{transform:rotate(2160deg)}}
+
+/* Table 4-1 */
+.parts{margin-top:34px}
+.parts .dl>div{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:2px 14px;align-content:start}
+.parts dd{font-size:14.5px}
+.nw{white-space:nowrap}
+.parts dt,.parts dd{grid-column:1}
+.parts .mini{grid-area:1/2/3/3;align-self:center;width:92px}
+.fig .t{font-size:10px}
+.mini .bar{fill:var(--acc);transform-box:fill-box;transform-origin:50% 100%;animation:bar 6s calc(var(--i)*.12s) cubic-bezier(.2,.7,.2,1) infinite backwards}
+@keyframes bar{0%{transform:scaleY(0)}10%,86%{transform:none;opacity:1}93%{transform:none;opacity:0}93.1%,100%{transform:scaleY(0);opacity:0}}
+.mini .noise{fill:none;stroke:var(--sig);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:0 100 100 0;stroke-dashoffset:0;opacity:.55;animation:noise 6s linear infinite}
+.mini .clean{stroke-dasharray:100 200;animation:clean 6s linear infinite}
+@keyframes noise{0%,12%{stroke-dasharray:0 0 100 0;opacity:1}62%,100%{stroke-dasharray:0 100 100 0;opacity:1}}
+@keyframes clean{0%,12%{stroke-dashoffset:100px;opacity:1}62%,92%{stroke-dashoffset:0;opacity:1}99%,100%{stroke-dashoffset:0;opacity:0}}
+.mini .nd{fill:var(--ink2)}
+.mini .lv{fill:none;stroke:var(--ink2);stroke-width:2;stroke-linecap:round}
+.mini .lb{transform:rotate(-28deg)}
+.mini .la{animation:la 6s linear infinite}.mini .lb{animation:lb 6s linear infinite}
+@keyframes la{0%,2%{transform:rotate(-28deg)}4%,43%{transform:none}45%,100%{transform:rotate(-28deg)}}
+@keyframes lb{0%,52%{transform:rotate(-28deg)}54%,93%{transform:none}95%,100%{transform:rotate(-28deg)}}
+.mini .ba,.mini .bb{stroke-width:2.2}
+.mini .bb{opacity:0}
+.mini .ba{animation:ba 6s steps(1) infinite}.mini .bb{animation:bb 6s steps(1) infinite}
+@keyframes ba{0%{opacity:0}4%{opacity:1}43%,100%{opacity:0}}
+@keyframes bb{0%{opacity:0}54%{opacity:1}93%,100%{opacity:0}}
+.mini .orb{transform-origin:46px 28px;animation:orb 6s linear infinite}
+.mini .orb .dt{fill:var(--sun)}
+@keyframes orb{0%,4%{transform:none;animation-timing-function:cubic-bezier(.4,0,.9,.9)}43%{transform:rotate(1000deg);animation-timing-function:cubic-bezier(.2,.7,.6,1)}54%{transform:rotate(1080deg);animation-timing-function:cubic-bezier(.4,0,.9,.9)}93%{transform:rotate(80deg);animation-timing-function:cubic-bezier(.2,.7,.6,1)}100%{transform:none}}
+.mini .ld{fill:var(--paper);stroke:var(--ink2);stroke-width:1.3;animation:ld 4s calc(var(--i)*.4s) steps(1) infinite}
+.mini .ld:nth-of-type(1){fill:var(--lit)}
+@keyframes ld{0%{fill:var(--lit)}10%,100%{fill:var(--paper)}}
+.mini .mkr{fill:var(--sun);animation:mkr 4s steps(10) infinite}
+@keyframes mkr{to{transform:translateX(80px)}}
+.mini .bb0{fill:none;stroke:var(--ink2);stroke-width:3;stroke-linecap:round}
+.mini .bn{opacity:0}
+.mini .bj{animation:bj 3.2s steps(1) infinite}.mini .bn{animation:bn 3.2s steps(1) infinite}
+@keyframes bj{0%{opacity:0}40%,100%{opacity:1}}
+@keyframes bn{0%{opacity:1}40%,100%{opacity:0}}
+.mini .slot{fill:none;stroke:var(--ink2);stroke-width:7;stroke-dasharray:1 1}
+.mini .enc{transform-origin:23px 28px;animation:enc 1.2s linear infinite}
+.mini .trk{animation:trk 1.2s linear infinite}
+@keyframes enc{to{transform:rotate(45deg)}}
+@keyframes trk{to{transform:translateX(-16px)}}
+
+/* transformer on alternating current, 4 s for one period. The current is highest when the flux passes zero; with half
+   the turns the secondary carries twice the current, so its charges swing twice as far. The lamp brightens twice per period */
+.fig .core{fill:var(--card);stroke:var(--fg2);stroke-width:1.6;stroke-linejoin:round}
+.fig .coil{fill:none;stroke:var(--fg);stroke-width:3.4;stroke-linecap:round}
+.fig .c2{stroke:var(--acc)}
+.fig .flux{fill:none;stroke:var(--acc);stroke-width:1.6;stroke-dasharray:1.1 1.1;animation:flux 4s linear infinite}
+.fig .phi{font:600 17px var(--sans)}
+.fig .fa,.fig .fb{fill:var(--acc)}
+.fig .fb{opacity:0}
+.fig .fa{animation:fa 4s linear infinite}.fig .fb{animation:fb 4s linear infinite}
+.fig .qp,.fig .qn,.fig .qp2,.fig .qn2{animation:4s linear infinite}
+.fig .qp{animation-name:qp}.fig .qn{animation-name:qn}.fig .qp2{animation-name:qp2}.fig .qn2{animation-name:qn2}
+.fig .lp{animation:lp 2s linear infinite}
+@keyframes qp{0%,100%{transform:translateX(-8px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}50%{transform:translateX(8px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}}
+@keyframes qn{0%,100%{transform:translateX(8px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}50%{transform:translateX(-8px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}}
+@keyframes qp2{0%,100%{transform:translateX(-16px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}50%{transform:translateX(16px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}}
+@keyframes qn2{0%,100%{transform:translateX(16px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}50%{transform:translateX(-16px);animation-timing-function:cubic-bezier(.3642,0,.6358,1)}}
+@keyframes flux{0%,50%,100%{opacity:1;animation-timing-function:cubic-bezier(.3618,0,.6738,.4877)}25%,75%{opacity:.18;animation-timing-function:cubic-bezier(.3262,.5123,.6382,1)}}
+@keyframes fa{0%,25%{opacity:0;animation-timing-function:cubic-bezier(.3262,.5123,.6382,1)}50%{opacity:1;animation-timing-function:cubic-bezier(.3618,0,.6738,.4877)}75%,100%{opacity:0}}
+@keyframes fb{0%{opacity:1;animation-timing-function:cubic-bezier(.3618,0,.6738,.4877)}25%{opacity:0}75%{opacity:0;animation-timing-function:cubic-bezier(.3262,.5123,.6382,1)}100%{opacity:1}}
+@keyframes lp{0%,100%{opacity:0;animation-timing-function:cubic-bezier(.3642,0,.6358,1)}50%{opacity:1;animation-timing-function:cubic-bezier(.3642,0,.6358,1)}}
+
+/* education: one line grows from the first school up to today and lights each point as it gets there;
+   the current one keeps glowing softly. --k counts the steps from the bottom */
+.revs>li:nth-last-child(2){--k:1}.revs>li:nth-last-child(3){--k:2}.revs>li:nth-last-child(4){--k:3}.revs>li:nth-last-child(5){--k:4}.revs>li:nth-last-child(6){--k:5}.revs>li:nth-last-child(7){--k:6}.revs>li:nth-last-child(8){--k:7}
+.revs.on .rv-body::after{animation:grow .6s linear calc(var(--k,0)*.6s - .2s) both}
+.revs.on .rv-body::before{animation:arrive .5s ease-out calc(var(--k,0)*.6s + .4s) backwards}
+.revs.on .cur .rv-body::before{animation:arrive .5s ease-out calc(var(--k,0)*.6s + .4s) backwards,today 2.8s ease-in-out calc(var(--k,0)*.6s + .9s) infinite}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes arrive{0%{background:var(--paper);border-color:var(--ink2);box-shadow:none}40%{box-shadow:0 0 0 6px rgba(var(--glow),.45)}}
+@keyframes today{0%,100%{box-shadow:0 0 0 0 rgba(var(--glow),0)}50%{box-shadow:0 0 0 6px rgba(var(--glow),.5)}}
+@media screen{
+  .js .revs:not(.on) .rv-body::after{transform:scaleY(0)}
+  .js .revs:not(.on) .rv-body::before{border-color:var(--ink2);background:var(--paper)}
+}
+
+/* first page: a light runs through the name when the loop round the photo has closed; the lines beside the qualities draw in one after another */
+@media screen{
+  @supports ((-webkit-background-clip:text) or (background-clip:text)){
+    #name{background:linear-gradient(100deg,var(--ink) 46%,#e08a00 49%,#ffb21e 50%,#e08a00 51%,var(--ink) 54%) 0 0/320% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .8s cubic-bezier(.2,.7,.2,1) .1s both,sweep 1.7s cubic-bezier(.45,.05,.4,1) calc(var(--go) + 1.3s) backwards}
+  }
+}
+@keyframes sweep{from{background-position:100% 0}}
+.quals dl>div{position:relative;border-left-color:transparent}
+.quals dl>div::before{content:"";position:absolute;top:0;bottom:0;left:-2px;width:2px;background:var(--acc)}
+.quals dl.rv{opacity:1;transform:none}
+.quals dl.rv>div::before{transform:scaleY(0)}
+.quals dl.rv>div{transition:opacity .5s;opacity:.35}
+.quals dl.rv.in>div{opacity:1;transition-delay:calc(var(--n)*.16s)}
+.quals dl.rv.in>div::before{transform:none;transition:transform .6s cubic-bezier(.2,.7,.2,1) calc(var(--n)*.16s);transform-origin:50% 0}
+/* design rules: ticked off one after another */
+.rules li{align-items:center}
+.rules li::after{content:"";flex:none;width:7px;height:13px;margin:-4px 4px 0 auto;border:solid var(--acc);border-width:0 2.4px 2.4px 0;transform:rotate(42deg)}
+.rules li.rv::after{transform:rotate(42deg) scale(0)}
+.rules li.rv.in::after{transform:rotate(42deg);transition:transform .35s cubic-bezier(.3,1.6,.5,1) calc(var(--d,0s)*2 + .45s)}
+
+/* large project cards have their notes in two columns; a last card without a neighbour (.wide, set by the script) fills the row */
+@media screen and (min-width:900px){
+  .feat .more ul,.wide .more ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+  .pc.wide{display:grid;grid-column:1/-1;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:36px}
+  .pc.wide[hidden]{display:none}
+  .wide>*{grid-column:1/-1}
+  .wide>h3,.wide>.d{grid-column:1}
+  .wide>.kv{grid-area:2/2/4/3;align-self:start;margin-top:4px}
+  .pc.wide .pc-f{flex-direction:row;align-items:center}
+}
 
 /* ---------- Responsive (screens only, paper has its own layout below) ---------- */
 @media screen and (min-width:900px) and (max-width:1240px),screen and (max-width:359px){
@@ -602,11 +762,10 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 }
 @media screen and (max-width:1099px){
   .layout{grid-template-columns:minmax(0,1fr);max-width:960px}
+  .hero-g{grid-template-columns:minmax(0,1fr) clamp(250px,34vw,300px)}
   .menu-btn{display:inline-flex}
-  #toc{position:fixed;top:60px;left:0;right:0;z-index:45;display:none;max-height:calc(100vh - 60px);overflow:auto;padding:16px 20px 20px;border-bottom:1px solid var(--line2);background:var(--paper);box-shadow:0 18px 30px -20px rgba(13,17,23,.35)}
+  #toc{position:fixed;top:60px;left:0;right:0;z-index:45;display:none;max-height:calc(100vh - 60px);overflow:auto;padding:16px 20px 20px;border:0;border-bottom:1px solid var(--b-line);border-radius:0;background:var(--bar-solid);box-shadow:0 18px 30px -20px rgba(13,17,23,.35)}
   #toc.open{display:block}
-  #toc{--t-fg:var(--ink2);--t-mute:var(--mute);--t-line:var(--line2);--t-hover:var(--hover);--t-hover-fg:var(--ink)}
-  #toc :focus-visible{outline-color:var(--acc)}
   .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
 }
 @media screen and (max-width:899px){
@@ -629,43 +788,56 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .rules li:nth-child(n+3){border-top:1px solid var(--line)}
 }
 @media screen and (max-width:759px){
-  :root{--pad:20px}
+  .plate{grid-template-columns:44px auto;column-gap:11px;bottom:calc(100% + 12px);padding:7px 20px 7px 14px}
+  .plate svg{width:44px;height:64px}
+  .plate b{font-size:15px}
+  .plate span{font-size:12px}
+  .pwm{padding:12px 12px 14px}
+  .pwm .fig text{font-size:13.5px}
+  .dusk{--glass:rgba(30,38,56,.94)}
+  .eve{--glass:rgba(9,28,36,.92)}
+  :root{--pad:20px;--cover:max(150px,27vh);--view:max(250px,42vh)}
   html{scroll-padding-top:72px}
   .layout{padding:72px 10px 24px}
   .tb{padding:3px 14px 0;gap:10px}
-  .print span{display:none}
-  .print{width:36px;padding:0}
   .sheet{padding-top:30px;border-radius:8px}
   .docbar{margin-bottom:28px;border-radius:8px 8px 0 0}
-  .hero-g{grid-template-columns:minmax(0,1fr);gap:26px}
-  .photo{order:-1;max-width:220px}
-  .xf{width:100px;height:auto;margin-top:-35px;stroke-width:2.4}
+  .xf{position:static;width:min(100%,350px);margin-top:4px}
   .dl{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .dl>div:last-child{grid-column:1/-1}
   .ld{grid-template-columns:minmax(0,1fr)}
   .sec-h{grid-template-columns:auto minmax(0,1fr)}
   .sec-k{grid-column:1/-1;margin-top:10px;text-align:left}
   .pc{padding:18px 16px}
   .pc.feat h3{font-size:25px}
-  .revs>li{grid-template-columns:62px minmax(0,1fr)}
-  .rv-tag{padding-right:14px}
-  .rv-body{padding-left:22px}
+  .revs>li{grid-template-columns:66px minmax(0,1fr)}
+  .rv-body{padding-left:24px}
   .rv-body h3{font-size:20px}
   .cur .rv-body h3{font-size:24px}
 }
 @media screen and (min-width:560px) and (max-width:899px){
   .feat3 article{display:grid;grid-template-columns:250px minmax(0,1fr);column-gap:26px;align-content:start}
-  .feat3 .fig{grid-row:1/4;align-self:center;margin:0}
+  .feat3 .fig{grid-row:1/5;align-self:center;margin:0}
   .sk-head{grid-template:auto auto 1fr/auto minmax(0,1fr) 220px;align-items:start}
   .sk-head .sk-n,.sk-head p:not(.lbl){grid-column:1/3}
   .sk-head .fig{grid-area:1/3/4;height:auto;margin:0}
 }
-@media screen and (max-width:559px){
+@media screen and (max-width:659px){
+  .hero-g{grid-template-columns:minmax(0,1fr);gap:0;container-type:inline-size}
+  .hero-g>div{display:contents;container-type:normal}
+  .photo{margin-top:20px}
+  .tagline,.lead{order:1}
+}
+@media screen and (min-width:480px) and (max-width:659px){
+  .hero-g{grid-template-columns:300px minmax(0,1fr);column-gap:28px}
+  h1,.lead{grid-column:1/-1}
+  .tagline{flex-direction:column;flex-wrap:nowrap;justify-content:center;gap:14px;order:0;grid-area:2/2}
+  .photo{grid-area:2/1}
+}
+@media screen and (max-width:479px){
   .tagline{flex-direction:column;gap:4px}
 }
 @media screen and (max-width:479px){
-  .xf{top:auto;bottom:-5px;width:66px;margin:0;stroke-width:3.4}
-  .quals dl{grid-template-columns:minmax(0,1fr)}
+  .quals dl,.dl{grid-template-columns:minmax(0,1fr)}
   .rules{grid-template-columns:minmax(0,1fr)}
   .rules li+li{border-left:0;border-top:1px solid var(--line)}
   .toc{grid-template-columns:minmax(0,1fr)}
@@ -677,12 +849,11 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 }
 @media screen and (max-width:359px){
   .chan{font-size:14px}
-  .foot{font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){
   html.smooth{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .feat3::after,.circuit .pulse-g{display:none}
+  .feat3::after{display:none}
 }
 
 /* ---------- Paper: print or save as PDF ---------- */
@@ -692,9 +863,11 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   :root{--pad:0px}
   html.smooth{scroll-behavior:auto}
   body{background:#fff;font-size:10.5pt}
-  .topbar,#toc,.skip,.flt,.copy,.pwr,.pagefoot{display:none!important}
+  html{background:none}
+  .sky,.still,#world,.plate,.topbar,#toc,.skip,.flt,.copy,.pwm,.fcap{display:none!important}
   .layout{display:block;max-width:none;padding:0 1px 0 0}
-  .sheet{margin:0 0 6mm;padding:0;border:0;border-radius:0;box-shadow:none}
+  .sheet,.sheet+.sheet,#home,#contact{margin:0 0 6mm;padding:0;border:0;border-radius:0;box-shadow:none;background:none}
+  .sheet{--card:#fff;--paper:#fff;--soft:#f1f5f5;--ink:#0f2a32;--ink2:#2a464e;--mute:#456068;--on:#fff;--line:#d3dcde;--line2:#b3c1c4;--acc:#0b6575;--tint2:#dcebed;color:var(--ink)}
   .docbar{margin:0 0 6mm;padding:8px 10px;border-radius:0}
   .pc[hidden]{display:flex!important}
   .pc,.ld article,.revs>li,.feat3 article,.sk-items li,.sk-head,figure,.tbl tr,.kv,#education,#leadership,#contact{break-inside:avoid}
@@ -702,7 +875,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   #about,#skills,#projects{break-before:page}
   .sec-h{margin-bottom:20px;padding-bottom:12px}
   .sec-lead{margin-bottom:20px;font-size:15px}
-  .hero-g{gap:36px}
+  .hero-g{grid-template-columns:minmax(0,1fr) 270px;gap:36px}
   .feat3{gap:12px;margin-top:16px}
   .feat3 article{padding:16px}
   .feat3 h3{font-size:18px}
@@ -740,20 +913,64 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .pc:hover{box-shadow:none}
   .ring{display:none}
   .photo figcaption{margin-top:8px}
-  .dark{--fg:var(--ink);--fg2:var(--ink2);--dl:var(--line);background:#fff;color:var(--fg)}
-  .dark .tbl thead th{background:#f3f4f6}
   .cn-big{max-width:none;font-size:24pt}
   .mail{font-size:15pt}
-  .foot{margin-top:3mm;padding-top:2mm}
-  .foot a,.foot span+span{display:none}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv{opacity:1!important;transform:none!important}
   .sec-h.rv::after{transform:none!important}
   .feat3::before,.feat3::after,.feat3 article::before,.feat3 article::after{display:none}
-  .ld article.rv::before{transform:none!important}
-  .sk-items li::after,.fig,.gnd{display:none}
-  .xf .sec{stroke:var(--acc)}
+  .sk-items li::after,.fig,.rules li::after,.more summary::before{display:none}
+  .sheet .sec-n{box-shadow:none!important}
+  .parts{margin-top:20px}
+  .parts .dl>div{display:block}
+  .quals dl.rv>div,.sec-h.rv h2,.sec-h.rv .sec-k{opacity:1!important;transform:none!important}
+  .quals dl.rv>div::before{transform:none!important}
+  .more{margin-top:10px}
+  .more summary{min-height:0;padding:6px 0 4px;font-size:13px}
+  .more::details-content{display:block;content-visibility:visible;height:auto}
+  .more ul{gap:2px;padding-bottom:0}
+  .more li{padding-left:16px;font-size:12px;line-height:1.45}
+  .more li::before{left:3px;width:4px;height:4px}
+  .pc>.kv{margin-top:10px}
+  .pc>.kv b{font-size:15px}
+  .pc>.kv div{padding:4px 12px}
+  .pc{padding:11px 15px 12px}
+  .pc-h{margin-bottom:8px;padding-bottom:6px}
+  .pc h3,.pc.feat h3{font-size:17.5px;margin-bottom:5px}
+  .pc .d{font-size:12.4px;line-height:1.42}
+  .more{margin-top:8px}
+  .more summary{padding:5px 0 3px;font-size:12.5px}
+  .more li{font-size:11.4px;line-height:1.4}
+  .feat .more ul{grid-template-columns:1fr 1fr;column-gap:24px}
+  .pc-f,.pc:not(.feat) .pc-f{flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:8px;padding-top:9px}
+  .pc .chips{gap:4px}
+  .pc .chips li{padding:1px 6px;font-size:10px}
+  .doc{flex:none;gap:6px;padding:3px 8px;font-size:11.4px}
+  .doc .ico{width:14px;height:14px}
+  .doc small{display:none}
+  .sk{gap:12px}
+  .sk-grp{gap:8px;padding-top:12px}
+  .sk-items{gap:7px}
+  .sk-items li{padding:6px 10px 7px}
+  .sk-items li::before{margin-bottom:1px;font-size:9px}
+  .sk-items b{font-size:14px}
+  .sk-items .fn{margin-top:1px;font-size:11.4px;line-height:1.35}
+  .parts{margin-top:14px;break-inside:avoid}
+  .parts .cap{margin-bottom:6px}
+  .parts .dl>div{padding:6px 12px}
+  .parts dd{font-size:12.4px}
+  #skills .sec-lead,#projects .sec-lead{max-width:none;margin-bottom:14px}
+  #leadership .sec-h,#contact .sec-h{margin-bottom:12px;padding-bottom:8px}
+  .ld article{padding:10px 16px}
+  .ld h3{margin-top:4px}
+  .cn-big{font-size:19pt}
+  .cn-p{margin-top:6px}
+  .cn-p,.mailrow{font-size:14px}
+  .mailrow{margin:8px 0 12px}
+  .chan{font-size:13px}
+  .chan tbody th,.chan tbody td,.chan thead th{padding:4px 12px!important}
 }
+
 </style>
 </head>
 <body>
@@ -771,21 +988,25 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   <symbol id="i-whatsapp" viewBox="0 32 448 448"><path fill="currentColor" d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
   <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g></symbol>
-  <symbol id="i-printer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></g></symbol>
   <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></g></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></g></symbol>
 </svg>
 
+<!-- The landscape behind the pages: sky, then the 3D world. Without JavaScript or 3D graphics the drawn hills (.still) stay. -->
+<div class="sky" aria-hidden="true"><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><b class="sun"></b><b class="moon"></b></div>
+<svg class="still" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><defs><linearGradient id="k0" x2="0" y2="1"><stop class="a0"/><stop offset="1" class="b0"/></linearGradient><linearGradient id="k1" x2="0" y2="1"><stop class="a1"/><stop offset="1" class="b1"/></linearGradient><linearGradient id="k2" x2="0" y2="1"><stop class="a2"/><stop offset="1" class="b2"/></linearGradient><linearGradient id="k3" x2="0" y2="1"><stop class="a3"/><stop offset="1" class="b3"/></linearGradient><linearGradient id="k4" x2="0" y2="1"><stop class="a4"/><stop offset="1" class="b4"/></linearGradient><linearGradient id="k5" x2="0" y2="1"><stop class="a5"/><stop offset="1" class="b5"/></linearGradient><linearGradient id="k6" x2="0" y2="1"><stop class="a6"/><stop offset="1" class="b6"/></linearGradient></defs><path fill="url(#k0)" d="M-400 367L-348 370L-298 388L-248 397L-198 403L-149 436L-101 462L-53 471L-5 482L42 494L89 498L135 510L180 518L225 528L270 537L314 551L358 570L401 597L444 616L487 620L529 620L570 620L612 620L652 620L693 620L733 620L773 615L812 602L851 588L889 572L928 552L965 542L1003 554L1040 562L1077 566L1113 556L1149 552L1185 534L1221 524L1256 499L1291 499L1325 514L1359 505L1393 507L1427 496L1460 499L1493 501L1526 501L1559 498L1591 497V620H-400z"/><path fill="url(#k1)" d="M-377 375L-321 403L-265 422L-210 448L-156 454L-103 461L-50 483L3 494L54 493L106 487L156 493L206 515L256 542L305 566L353 596L401 616L448 624L495 624L541 624L587 623L632 623L677 623L721 623L765 623L809 623L852 621L894 614L936 603L978 591L1019 580L1060 566L1100 568L1140 563L1180 559L1219 550L1258 542L1296 538L1334 536L1372 535L1409 526L1446 522L1483 506L1519 469L1555 464L1590 449L1626 416L1660 390L1695 392L1729 410V623H-377z"/><path fill="url(#k2)" d="M-365 507L-305 512L-245 517L-185 518L-127 521L-69 525L-12 539L44 552L99 566L154 581L208 596L262 606L315 614L367 620L419 629L470 629L520 629L570 629L619 629L668 629L716 629L764 628L811 624L857 616L903 615L949 606L994 590L1038 570L1082 544L1125 510L1168 480L1211 467L1253 442L1295 430L1336 417L1377 413L1417 415L1457 414L1497 408L1536 392L1574 386L1613 368L1650 365L1688 371L1725 351L1762 360L1798 369L1834 378V629H-365z"/><path class="dam" d="M266 556H947V643H266z"/><path class="fall" d="M612 574H737V644H612z"/><path fill="url(#k6)" d="M-400 632L604 644L602 648L596 654L585 661L568 670L544 682L512 699L471 722L413 756L331 809L206 894L21 1022L-146 1141V900H-400z"/><path fill="url(#k6)" d="M1840 632L738 644L755 648L772 653L789 660L809 668L834 680L870 695L921 716L999 747L1120 791L1306 859L1569 952L1789 1029V900H1840z"/><path fill="url(#k3)" d="M-394 483L-319 490L-245 501L-173 521L-101 534L-31 547L38 561L107 572L174 579L240 583L305 589L369 631V633H-394z"/><path fill="url(#k3)" d="M849 630L906 591L962 585L1017 585L1071 583L1125 576L1178 563L1230 547L1281 532L1332 509L1382 486L1432 449L1481 427L1529 420L1577 411L1624 397L1670 382L1716 377L1761 383L1806 348V633H849z"/><path fill="url(#k4)" d="M-297 645L-193 645L-92 644L6 644L103 644L198 643L290 643V642H-297z"/><path fill="url(#k4)" d="M965 641L1041 635L1114 615L1187 582L1258 536L1328 476L1396 428L1464 385L1530 341L1595 287L1659 252L1722 241L1784 219V642H965z"/><path fill="url(#k5)" d="M-325 667L-178 667L-36 666L102 665V662H-325z"/><path fill="url(#k5)" d="M1220 658L1331 658L1438 657L1542 656L1644 655L1742 644L1839 622V662H1220z"/><path class="wires" d="M388.8 608.5L374 596.4L356.4 574.6M356.4 574.6L326.6 583.5L286.3 584.1L228.6 571.2L139.3 533.7M139.3 533.7L-17.2 540.5L-363 516.7L-1765.6 322M381.2 608.5L368.9 601L354.3 584.9M354.3 584.9L324.2 595.3L283.4 598.1L225 588.2L134.7 555.3M134.7 555.3L-23.6 570.2L-373.7 564.4L-1796.7 442.2M373.6 608.5L365.8 605.7L356.4 595.2M356.4 595.2L326.6 607.2L286.3 612L228.6 605.1L139.3 576.9M139.3 576.9L-17.2 600L-363 612.1L-1765.6 563.3M406.6 608.5L393.9 596.4L378.8 574.7M378.8 574.7L352.4 583.6L316.7 584.2L265.8 571.4L187.1 534.1M187.1 534.1L49.6 541L-252.2 517.8L-1449.4 330.5M414.1 608.5L398.9 601.1L380.9 585M380.9 585L354.8 595.4L319.6 598.1L269.3 588.3L191.6 555.6M191.6 555.6L55.9 570.6L-241.8 565L-1420.2 448.1M421.6 608.6L402.1 605.8L378.8 595.3M378.8 595.3L352.4 607.2L316.7 612L265.8 605.2L187.1 577.1M187.1 577.1L49.6 600.1L-252.2 612.1L-1449.4 564.7M397.7 604.7L388.8 591.4L378.8 573.9L367.6 551.2M367.6 551.2L328.2 551.8L267.7 535.7L163.3 484.9M163.3 484.9L-60.7 448.4L-883.4 229.6"/><path class="steel" d="M359.3 645L365 595M365 595L365.7 564.2M365.7 564.2L367.6 551.2M378.8 644.9L371.1 595.1M371.1 595.1L370.2 564.2M370.2 564.2L367.6 551.2M376 645.4L370.2 595M370.2 595L369.5 564M369.5 564L367.6 551.2M356.2 645.5L364.1 595M364.1 595L365 564M365 564L367.6 551.2M365.6 570.4L356.4 570.2M364.8 570.2L356.4 570.2M370.4 570.4L378.8 570.3M369.7 570.2L378.8 570.3M365.3 580.7L354.3 580.5M364.5 580.5L354.3 580.5M370.7 580.7L380.9 580.6M369.9 580.5L380.9 580.6M365.1 590.9L356.4 590.9M364.2 590.8L356.4 590.9M371 590.9L378.8 590.9M370.1 590.8L378.8 590.9M149 680.5L158.8 576.6M158.8 576.6L159.9 512.2M159.9 512.2L163.3 484.9M190.4 680.2L171.8 576.7M171.8 576.7L169.6 512.3M169.6 512.3L163.3 484.9M177.9 682.5L167.8 576.3M167.8 576.3L166.6 511.5M166.6 511.5L163.3 484.9M135.1 682.8L154.6 576.2M154.6 576.2L156.9 511.4M156.9 511.4L163.3 484.9M159.7 525.1L139.3 524.5M156.4 524.4L139.3 524.5M170 525.2L187.1 525M166.8 524.5L187.1 525M159.3 546.6L134.7 546.1M155.7 546L134.7 546.1M170.8 546.6L191.6 546.5M167.2 546L191.6 546.5M158.9 568L139.3 567.7M154.9 567.6L139.3 567.7M171.5 568.1L187.1 568M167.6 567.7L187.1 568"/></svg>
+<canvas id="world" aria-hidden="true"></canvas>
+
 <header class="topbar">
+  <i class="read" aria-hidden="true"></i>
   <div class="tb">
     <a class="brand" href="#home" aria-label="Fahim Talukder, back to top">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="4" width="14" height="24" rx="2" fill="currentColor"/><circle class="notch" cx="16" cy="4" r="2.6"/><g fill="currentColor"><rect x="5" y="8.5" width="4" height="2.4" rx=".6"/><rect x="5" y="14.8" width="4" height="2.4" rx=".6"/><rect x="5" y="21.1" width="4" height="2.4" rx=".6"/><rect x="23" y="8.5" width="4" height="2.4" rx=".6"/><rect x="23" y="14.8" width="4" height="2.4" rx=".6"/><rect x="23" y="21.1" width="4" height="2.4" rx=".6"/></g><circle cx="12.6" cy="9.7" r="1.4" fill="#2554d6"/></svg>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="4" width="14" height="24" rx="2" fill="currentColor"/><circle class="notch" cx="16" cy="4" r="2.6"/><g fill="currentColor"><rect x="5" y="8.5" width="4" height="2.4" rx=".6"/><rect x="5" y="14.8" width="4" height="2.4" rx=".6"/><rect x="5" y="21.1" width="4" height="2.4" rx=".6"/><rect x="23" y="8.5" width="4" height="2.4" rx=".6"/><rect x="23" y="14.8" width="4" height="2.4" rx=".6"/><rect x="23" y="21.1" width="4" height="2.4" rx=".6"/></g><circle class="pin1" cx="12.6" cy="9.7" r="1.4"/></svg>
       <span>Fahim Talukder</span>
     </a>
     <div class="tb-r">
-      <button class="btn sm ghost print" type="button" data-print title="Print the whole portfolio or save it as a PDF"><svg class="ico" aria-hidden="true"><use href="#i-printer"/></svg><span>Print or save as PDF</span></button>
       <button id="menu-btn" class="btn sm ghost menu-btn" type="button" aria-expanded="false" aria-controls="toc"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span>Contents</span></button>
     </div>
   </div>
@@ -806,32 +1027,13 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
       <a href="#leadership"><span>6</span>Leadership</a>
       <a href="#contact"><span>7</span>Contact</a>
     </nav>
-    <svg class="circuit" viewBox="0 0 200 220" aria-hidden="true" focusable="false">
-      <path class="tr" d="M14 14V52q0 8 8 8H74q8 0 8 8V90"/>
-      <path class="tr" d="M100 8V90"/>
-      <path class="tr" d="M186 30V58q0 8-8 8H126q-8 0-8 8V90"/>
-      <path class="tr" d="M70 112H38q-8 0-8 8V176"/>
-      <path class="tr" d="M100 134V206"/>
-      <path class="tr" d="M130 112H162q8 0 8 8V196"/>
-      <path class="tr" d="M82 134V152q0 8-8 8H50"/>
-      <rect class="ic" x="70" y="90" width="60" height="44" rx="4"/>
-      <rect class="pin" x="80" y="86" width="4" height="4"/><rect class="pin" x="98" y="86" width="4" height="4"/><rect class="pin" x="116" y="86" width="4" height="4"/><rect class="pin" x="80" y="134" width="4" height="4"/><rect class="pin" x="98" y="134" width="4" height="4"/><rect class="pin" x="66" y="110" width="4" height="4"/><rect class="pin" x="130" y="110" width="4" height="4"/>
-      <circle class="p1" cx="78" cy="98" r="2"/><text x="100" y="115">NHTF</text>
-      <circle class="via" cx="14" cy="14" r="3.5"/><circle class="via" cx="100" cy="8" r="3.5"/><circle class="via" cx="186" cy="30" r="3.5"/><circle class="via" cx="30" cy="176" r="3.5"/><circle class="via" cx="100" cy="206" r="3.5"/><circle class="via" cx="170" cy="196" r="3.5"/><circle class="via" cx="50" cy="160" r="3.5"/>
-      <g class="pulse-g">
-        <g opacity="0"><circle class="halo" r="5"/><circle class="pulse" r="2"/><animateMotion dur="4.8s" begin="-0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.55;1" path="M14 14V52q0 8 8 8H74q8 0 8 8V90"/><animate attributeName="opacity" dur="4.8s" begin="-0s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.06;.5;.56;1"/></g>
-        <g opacity="0"><circle class="halo" r="5"/><circle class="pulse" r="2"/><animateMotion dur="5.6s" begin="-2s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.55;1" path="M186 30V58q0 8-8 8H126q-8 0-8 8V90"/><animate attributeName="opacity" dur="5.6s" begin="-2s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.06;.5;.56;1"/></g>
-        <g opacity="0"><circle class="halo" r="5"/><circle class="pulse" r="2"/><animateMotion dur="4.2s" begin="-1s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.55;1" path="M100 134V206"/><animate attributeName="opacity" dur="4.2s" begin="-1s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.06;.5;.56;1"/></g>
-        <g opacity="0"><circle class="halo" r="5"/><circle class="pulse" r="2"/><animateMotion dur="6s" begin="-3.4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.55;1" path="M130 112H162q8 0 8 8V196"/><animate attributeName="opacity" dur="6s" begin="-3.4s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.06;.5;.56;1"/></g>
-      </g>
-    </svg>
   </aside>
 
   <main id="main">
 
     <!-- ===================== 1 · OVERVIEW ===================== -->
     <section id="home" class="sheet hero" aria-labelledby="name">
-      <div class="docbar"><span><b>B.Sc. EEE</b> · IIUC</span><button type="button" class="pwr" role="switch" aria-checked="true" aria-label="Photo light" disabled><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.7V7.6M4.5 3.5a6 6 0 1 0 7 0"/></svg><span class="pwr-on">On</span><span class="pwr-off">Off</span></button></div>
+      <div class="docbar"><span><b>B.Sc. EEE</b> · IIUC</span></div>
       <div class="hero-g">
         <div>
           <h1 id="name"><span class="pre">Md. Nazmul Hossan</span> Talukder Fahim</h1>
@@ -843,20 +1045,20 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <p class="lead">An ambitious Electrical &amp; Electronic Engineering student driven by a passion for solving complex technical challenges, building innovative systems, and transforming theoretical knowledge into impactful real-world applications. Enjoys seeing an idea grow from a rough sketch into something that works, and learns even more when the first attempt does not. Believes good engineering takes patience and care as much as skill. The long-term aim is to become an engineer whose work people can trust and whose designs make daily life safer and easier for everyone.</p>
         </div>
         <figure class="photo">
-          <div class="frame"><img src="Picsart_26-04-09_15-19-53-458.jpg" alt="Portrait of Md. Nazmul Hossan Talukder Fahim" width="1086" height="1448" fetchpriority="high"><svg class="ring" aria-hidden="true" focusable="false"><rect class="wire" width="100%" height="100%" rx="12" pathLength="100"/><g class="light"><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:22;--o:0.06"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:19;--o:0.074"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:16.5;--o:0.092"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:14;--o:0.114"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:11.5;--o:0.143"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:9.5;--o:0.183"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:7.5;--o:0.245"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:5.5;--o:0.351"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:4;--o:0.542"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:2.8;--o:1.0"/></g></svg></div>
+          <div class="frame"><img src="Picsart_26-04-09_15-19-53-458.jpg" alt="Portrait of Md. Nazmul Hossan Talukder Fahim" width="1086" height="1448" fetchpriority="high" decoding="async"><svg class="ring" aria-hidden="true" focusable="false"><rect class="wire" width="100%" height="100%" rx="12" pathLength="100"/><g class="light"><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:22;--o:0.06"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:19;--o:0.074"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:16.5;--o:0.092"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:14;--o:0.114"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:11.5;--o:0.143"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:9.5;--o:0.183"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:7.5;--o:0.245"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:5.5;--o:0.351"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:4;--o:0.542"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:2.8;--o:1.0"/></g></svg></div>
           <figcaption class="lbl"><b>Figure 1-1</b> · The engineer</figcaption>
         </figure>
       </div>
 
       <div class="quals">
-        <h3><span>1.1</span>Personal qualities</h3>
+        <h2><span>1.1</span>Personal qualities</h2>
         <dl>
-          <div><dt>Analytical</dt><dd>Thinks problems through logically and backs decisions with evidence.</dd></div>
-          <div><dt>Curious</dt><dd>Always wants to know how things work and why.</dd></div>
-          <div><dt>Adaptable</dt><dd>Learns new tools fast and adjusts to change.</dd></div>
-          <div><dt>Organised</dt><dd>Plans ahead, meets deadlines and follows through.</dd></div>
-          <div><dt>Team player</dt><dd>Works well with others and respects different views.</dd></div>
-          <div><dt>Clear communicator</dt><dd>Explains technical ideas in simple words.</dd></div>
+          <div style="--n:0"><dt>Analytical</dt><dd>Thinks problems through logically and backs decisions with evidence.</dd></div>
+          <div style="--n:1"><dt>Curious</dt><dd>Always wants to know how things work and why.</dd></div>
+          <div style="--n:2"><dt>Adaptable</dt><dd>Learns new tools fast and adjusts to change.</dd></div>
+          <div style="--n:3"><dt>Organised</dt><dd>Plans ahead, meets deadlines and follows through.</dd></div>
+          <div style="--n:4"><dt>Team player</dt><dd>Works well with others and respects different views.</dd></div>
+          <div style="--n:5"><dt>Clear communicator</dt><dd>Explains technical ideas in simple words.</dd></div>
         </dl>
       </div>
 
@@ -868,29 +1070,32 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <div><dt>Location</dt><dd>Chattogram, Bangladesh</dd></div>
         </dl>
       </div>
-      <div class="pagefoot"><span>NHTF · Overview</span><span>Page 1 of 7</span></div>
     </section>
 
     <!-- ===================== 2 · APPROACH ===================== -->
     <section id="about" class="sheet" aria-labelledby="h-about">
+      <p class="plate"><svg class="sld" viewBox="0 0 60 88" aria-hidden="true" focusable="false"><circle class="s" cx="30" cy="22" r="12.5"/><text x="30" y="26.6">G</text><g class="rot"><path class="s2" d="M16.2 12.3A16.9 16.9 0 0 1 37.1 6.7M43.8 31.7A16.9 16.9 0 0 1 22.9 37.3"/><path class="tip" d="M42 9.8l-3.5-5.7-3 5.2zM18 34.2l3.5 5.7 3-5.2z"/></g><path class="s" d="M30 34.5V43M30 73V85"/><circle class="s" cx="30" cy="52" r="9"/><circle class="s" cx="30" cy="64" r="9"/></svg><b>Hydro power station</b><span>11/132 kV</span></p>
       <header class="sec-h"><span class="sec-n">2</span><h2 id="h-about">Approach</h2><p class="lbl sec-k">Engineering mindset</p></header>
       <p class="sec-lead">I treat every project like a signal chain: the math goes in, simulation checks it, and something useful comes out. Each stage has to agree with the one before it.</p>
 
       <div class="feat3">
         <article>
-          <svg class="fig" viewBox="0 0 250 120" aria-hidden="true" focusable="false"><clipPath id="f-w"><path d="M100 0H248V100H100Z"/></clipPath><linearGradient id="f-e"><stop offset="0" class="e0"/><stop offset=".85" class="e1"/></linearGradient><path class="g" d="M4 50H80M42 12V88M100 50H250"/><circle class="g" cx="42" cy="50" r="34"/><path class="ax" d="M100 10V90"/><g clip-path="url(#f-w)"><path class="hot sine" d="M-25 16c18.2 0 31.8 68 50 68s31.8-68 50-68 31.8 68 50 68 31.8-68 50-68 31.8 68 50 68 31.8-68 50-68"/></g><path fill="url(#f-e)" d="M206 8H251V92H206Z"/><g class="shm"><path class="pj" d="M8 50H100"/><circle class="dt" cx="100" cy="50" r="3.2"/></g><g class="ph"><path class="hot" d="M42 50H68"/><path class="dt" d="M76 50l-10-4.3v8.6z"/></g><circle class="hub" cx="42" cy="50" r="2.6"/><text class="m" x="175" y="113">v = V<tspan dy="2.5" font-size="8">m</tspan><tspan dy="-2.5"> sin ωt</tspan></text></svg>
+          <svg class="fig" viewBox="0 0 250 120" aria-hidden="true" focusable="false"><path class="g" d="M4 50H80M42 12V88"/><circle class="g" cx="42" cy="50" r="34"/><path class="hot" d="M100 50c11.09-17.42 21.7-34 34-34c12.3 0 22.91 16.58 34 34c11.09 17.42 21.7 34 34 34c12.3 0 22.91-16.58 34-34"/><rect class="veil" x="100" y="12" width="150" height="76"/><path class="ax" d="M100 10V90M100 50H246"/><text class="m" x="241" y="44">ωt</text><g class="shm"><path class="pj" d="M8 50H100"/><path class="pk" d="M100 50H236"/><circle class="dt tm" cx="100" cy="50" r="3.2"/></g><g class="ph"><path class="hot" d="M42 50H68"/><path class="dt" d="M76 50l-10-4.3v8.6z"/></g><circle class="hub" cx="42" cy="50" r="2.6"/><text class="m" x="168" y="113">v = V<tspan dy="2.5" font-size="8">m</tspan><tspan dy="-2.5"> sin ωt</tspan></text></svg>
+          <p class="fcap"><b>Figure 2-1</b> · A rotating phasor and its sine wave</p>
           <p class="lbl"><span>2.1</span> · Theory &rarr; Model</p>
           <h3>Start from first principles</h3>
           <p>Every design starts with the math. I work out what the result <em>should</em> be before I simulate anything, so I can tell when something is wrong.</p>
         </article>
         <article>
           <svg class="fig" viewBox="0 0 250 120" aria-hidden="true" focusable="false"><path class="ax" d="M10 8V92H246"/><path id="f-c" pathLength="100" d="M10 92C11.3 91.2 15.1 89.9 17.7 87.2 20.2 84.6 22.8 80.2 25.3 76.1 27.9 72.1 30.4 67.2 33 63 35.6 58.8 38.1 54.5 40.7 50.9 43.2 47.3 45.8 44 48.3 41.4 50.9 38.8 53.4 36.7 56 35.2 58.6 33.7 61.1 32.7 63.7 32.1 66.2 31.5 68.8 31.5 71.3 31.6 73.9 31.7 76.4 32.1 79 32.7 81.6 33.2 84.1 33.9 86.7 34.6 89.2 35.3 91.8 36.1 94.3 36.7 96.9 37.4 99.4 38.1 102 38.6 104.6 39.2 107.1 39.7 109.7 40.1 112.2 40.4 114.8 40.7 117.3 40.9 119.9 41.2 122.4 41.3 125 41.3 127.6 41.4 130.1 41.4 132.7 41.4 135.2 41.3 137.8 41.2 140.3 41.1 142.9 41 145.4 40.9 148 40.8 150.6 40.7 153.1 40.6 155.7 40.5 158.2 40.4 160.8 40.2 163.3 40.2 165.9 40.1 168.4 40 171 40 173.6 39.9 176.1 39.9 178.7 39.8 181.2 39.8 183.8 39.8 186.3 39.8 188.9 39.8 191.4 39.8 194 39.8 196.6 39.8 199.1 39.8 201.7 39.8 204.2 39.8 206.8 39.9 209.3 39.9 211.9 39.9 214.4 39.9 217 39.9 219.6 40 222.1 40 224.7 40 227.2 40 229.8 40 232.3 40 234.9 40 238.7 40 240 40"/><path class="hot run r1" pathLength="100" d="M10 92C11.3 91.4 15.1 90.6 17.7 88.4 20.2 86.2 22.8 82.6 25.3 78.6 27.9 74.7 30.4 69.6 33 64.7 35.6 59.8 38.1 54.1 40.7 49 43.2 43.9 45.8 38.5 48.3 33.9 50.9 29.3 53.4 24.9 56 21.4 58.6 17.9 61.1 14.9 63.7 12.9 66.2 10.8 68.8 9.5 71.3 9 73.9 8.5 76.4 8.8 79 9.8 81.6 10.7 84.1 12.5 86.7 14.6 89.2 16.7 91.8 19.5 94.3 22.3 96.9 25.2 99.4 28.5 102 31.6 104.6 34.7 107.1 38 109.7 40.9 112.2 43.8 114.8 46.7 117.3 49 119.9 51.4 122.4 53.4 125 55 127.6 56.5 130.1 57.6 132.7 58.2 135.2 58.8 137.8 58.9 140.3 58.6 142.9 58.3 145.4 57.5 148 56.4 150.6 55.3 153.1 53.8 155.7 52.2 158.2 50.6 160.8 48.7 163.3 46.9 165.9 45 168.4 43 171 41.2 173.6 39.4 176.1 37.5 178.7 36 181.2 34.5 183.8 33.1 186.3 32 188.9 30.9 191.4 30 194 29.5 196.6 28.9 199.1 28.7 201.7 28.7 204.2 28.7 206.8 29.1 209.3 29.6 211.9 30.1 214.4 30.9 217 31.8 219.6 32.6 222.1 33.7 224.7 34.8 227.2 35.9 229.8 37.1 232.3 38.2 234.9 39.3 238.7 40.9 240 41.5"/><path class="hot run r2" pathLength="100" d="M10 92C11.3 91.3 15.1 90.2 17.7 87.6 20.2 85 22.8 80.7 25.3 76.4 27.9 72.1 30.4 66.7 33 61.8 35.6 56.9 38.1 51.6 40.7 47 43.2 42.5 45.8 38.1 48.3 34.5 50.9 31 53.4 27.9 56 25.7 58.6 23.5 61.1 22.1 63.7 21.3 66.2 20.5 68.8 20.5 71.3 20.9 73.9 21.3 76.4 22.5 79 23.8 81.6 25 84.1 26.9 86.7 28.6 89.2 30.3 91.8 32.4 94.3 34.2 96.9 36 99.4 37.9 102 39.4 104.6 41 107.1 42.5 109.7 43.6 112.2 44.7 114.8 45.6 117.3 46.2 119.9 46.8 122.4 47.1 125 47.2 127.6 47.3 130.1 47.1 132.7 46.8 135.2 46.5 137.8 45.9 140.3 45.4 142.9 44.8 145.4 44.1 148 43.4 150.6 42.7 153.1 42 155.7 41.3 158.2 40.7 160.8 40 163.3 39.5 165.9 39 168.4 38.5 171 38.2 173.6 37.9 176.1 37.6 178.7 37.5 181.2 37.3 183.8 37.3 186.3 37.3 188.9 37.4 191.4 37.5 194 37.7 196.6 37.8 199.1 38.1 201.7 38.3 204.2 38.5 206.8 38.8 209.3 39.1 211.9 39.3 214.4 39.6 217 39.8 219.6 40 222.1 40.2 224.7 40.4 227.2 40.6 229.8 40.7 232.3 40.8 234.9 40.9 238.7 41 240 41"/><use href="#f-c" class="hot run r3"/><path class="calc" d="M10 92C11.3 91.2 15.1 89.9 17.7 87.2 20.2 84.6 22.8 80.2 25.3 76.1 27.9 72.1 30.4 67.2 33 63 35.6 58.8 38.1 54.5 40.7 50.9 43.2 47.3 45.8 44 48.3 41.4 50.9 38.8 53.4 36.7 56 35.2 58.6 33.7 61.1 32.7 63.7 32.1 66.2 31.5 68.8 31.5 71.3 31.6 73.9 31.7 76.4 32.1 79 32.7 81.6 33.2 84.1 33.9 86.7 34.6 89.2 35.3 91.8 36.1 94.3 36.7 96.9 37.4 99.4 38.1 102 38.6 104.6 39.2 107.1 39.7 109.7 40.1 112.2 40.4 114.8 40.7 117.3 40.9 119.9 41.2 122.4 41.3 125 41.3 127.6 41.4 130.1 41.4 132.7 41.4 135.2 41.3 137.8 41.2 140.3 41.1 142.9 41 145.4 40.9 148 40.8 150.6 40.7 153.1 40.6 155.7 40.5 158.2 40.4 160.8 40.2 163.3 40.2 165.9 40.1 168.4 40 171 40 173.6 39.9 176.1 39.9 178.7 39.8 181.2 39.8 183.8 39.8 186.3 39.8 188.9 39.8 191.4 39.8 194 39.8 196.6 39.8 199.1 39.8 201.7 39.8 204.2 39.8 206.8 39.9 209.3 39.9 211.9 39.9 214.4 39.9 217 39.9 219.6 40 222.1 40 224.7 40 227.2 40 229.8 40 232.3 40 234.9 40 238.7 40 240 40"/><g class="ok"><circle class="dt" cx="236" cy="40" r="8"/><path class="tick" d="M232.3 40.2l2.6 2.7 4.9-5.3"/></g><path class="calc" d="M22 109h18"/><text x="46" y="113">calculated</text><path class="hot" d="M136 109h18"/><text x="160" y="113">simulated</text></svg>
+          <p class="fcap"><b>Figure 2-2</b> · Three runs, until simulation and calculation agree</p>
           <p class="lbl"><span>2.2</span> · Model &rarr; Verify</p>
           <h3>Check it in simulation</h3>
           <p>Calculations on paper are not enough. I build simulations that behave like the real hardware, then debug step by step until theory and simulation agree.</p>
         </article>
         <article>
           <svg class="fig" viewBox="0 0 250 120" aria-hidden="true" focusable="false"><g class="cct"><path class="w" d="M24 44V16H62M98 16H208V37M140 16V43M140 75V102M208 81V102H24V74"/><circle class="j" cx="140" cy="16" r="2.7"/><circle class="j" cx="140" cy="102" r="2.7"/><path class="lev" d="M64 16H95"/></g><circle class="ol" cx="24" cy="59" r="15"/><path class="hum" d="M15 59c3-8 6-8 9 0s6 8 9 0"/><circle class="ol" cx="64" cy="16" r="2.8"/><circle class="ol" cx="96" cy="16" r="2.8"/><g class="lit"><circle class="halo" cx="140" cy="59" r="25"/><path class="hot" d="M161 59L166 59M156.1 72.5L159.9 75.7M123.9 72.5L120.1 75.7M119 59L114 59M123.9 45.5L120.1 42.3M156.1 45.5L159.9 42.3"/></g><circle class="ol" cx="140" cy="59" r="16"/><circle class="lit glow" cx="140" cy="59" r="16"/><path class="hum" d="M128.7 47.7L151.3 70.3M151.3 47.7L128.7 70.3"/><circle class="ol" cx="208" cy="59" r="22"/><path class="fan" d="M206 56C198 52 197 43 205 40.5 212 39 216 47 211 57ZM211.6 58.8C219.1 53.8 227.4 57.5 225.5 65.7 223.3 72.5 214.4 71.9 208.2 62.6ZM206.4 62.2C206.9 71.2 199.6 76.5 193.5 70.8 188.7 65.5 193.6 58.1 204.8 57.4Z"/><circle class="hub" cx="208" cy="59" r="3"/></svg>
+          <p class="fcap"><b>Figure 2-3</b> · Lamp and fan in parallel, each at full voltage</p>
           <p class="lbl"><span>2.3</span> · Verify &rarr; Impact</p>
           <h3>Solve real problems</h3>
           <p>The goal is technology that works in the real world: more efficient power grids, better biomedical diagnostics, smarter hardware automation. Simple, reliable designs come first.</p>
@@ -904,11 +1109,11 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
         <li><span>03</span>Computational precision</li>
         <li><span>04</span>Elegance &amp; reliability</li>
       </ol>
-      <div class="pagefoot"><span>NHTF · Approach</span><span>Page 2 of 7</span></div>
     </section>
 
     <!-- ===================== 3 · EDUCATION ===================== -->
     <section id="education" class="sheet" aria-labelledby="h-edu">
+      <p class="plate"><svg class="sld" viewBox="0 0 60 88" aria-hidden="true" focusable="false"><path class="s" d="M30 3V9M30 21V67M30 79V85"/><rect class="cb" x="24" y="9" width="12" height="12"/><path class="s2" d="M22 41l16-7M22 47.5l16-7M22 54l16-7"/><rect class="cb" x="24" y="67" width="12" height="12"/></svg><b>Transmission line</b><span>132 kV</span></p>
       <header class="sec-h"><span class="sec-n">3</span><h2 id="h-edu">Education</h2><p class="lbl sec-k">Revision history</p></header>
       <ol class="revs">
         <li class="cur">
@@ -917,27 +1122,26 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
             <p class="lbl">Undergraduate</p>
             <h3>International Islamic University Chittagong</h3>
             <p>B.Sc. in Electrical and Electronic Engineering (EEE)</p>
-            <svg class="sign on-wire" viewBox="-.5 0 42 21" width="42" height="21" aria-hidden="true" focusable="false"><path class="gap" d="M12 19H30L21 3Z"/><path class="lamp" d="M12 19H30L21 3Z"/><path class="ray" d="M12 19H30L21 3ZM12 2.5H30M10 11.5L4.5 6M8 5.7H4.2V9.5M7 18L1.5 12.5M5 12.2H1.2V16"/></svg>
+            <p>Faculty of Science &amp; Engineering</p>
           </div>
         </li>
         <li>
           <div class="rv-tag"><b>Rev D</b></div>
-          <div class="rv-body"><p class="lbl">Higher secondary</p><h3>Rangunia Government College</h3><p>Science Group</p><svg class="sign on-wire" viewBox="-.5 0 42 26" width="42" height="26" aria-hidden="true" focusable="false"><circle class="bk" cx="21" cy="13" r="12"/><text x="21" y="17.4">A</text></svg></div>
+          <div class="rv-body"><p class="lbl">Higher secondary</p><h3>Rangunia Government College</h3><p>Science Group</p></div>
         </li>
         <li>
           <div class="rv-tag"><b>Rev C</b></div>
-          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Rangunia Public School and College</h3><svg class="sign on-wire" viewBox="-.5 0 42 28" width="42" height="28" aria-hidden="true" focusable="false"><path class="gap" d="M17 3H25V25H17Z"/><path class="lever" d="M20 22.2L17.2.5"/><circle class="bk" cx="21" cy="3.5" r="2.5"/><circle class="bk" cx="21" cy="24.5" r="2.5"/></svg></div>
+          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Rangunia Public School and College</h3></div>
         </li>
         <li>
           <div class="rv-tag"><b>Rev B</b></div>
-          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Chittagong Engineering University School and College</h3><svg class="sign on-wire" viewBox="-.5 0 42 20" width="42" height="20" aria-hidden="true" focusable="false"><path class="gap" d="M17 1.5H25V18H17Z"/><path d="M10 1.5H32M15.5 7H26.5M10 12.5H32M15.5 18H26.5M1 1.5H7M4-1.5V4.5"/></svg></div>
+          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Chittagong Engineering University School and College</h3></div>
         </li>
         <li>
           <div class="rv-tag"><b>Rev A</b></div>
           <div class="rv-body"><p class="lbl">Primary education</p><h3>J. C. Das Govt. Primary School</h3></div>
         </li>
       </ol>
-      <div class="pagefoot"><span>NHTF · Education</span><span>Page 3 of 7</span></div>
     </section>
 
     <!-- ===================== 4 · SKILLS =====================
@@ -945,6 +1149,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
          Item numbers (SIM-01, SW-01, HW-01 ...) and the "n tools" counts update by themselves.
          To add a new group, copy a whole <div class="sk-grp"> block and give it a new --code. -->
     <section id="skills" class="sheet" aria-labelledby="h-skills">
+      <p class="plate"><svg class="sld" viewBox="0 0 60 88" aria-hidden="true" focusable="false"><path class="s" d="M30 3V13M30 24V27M30 47V54M30 74V85"/><path class="bus" d="M10 6H50M10 50.5H50M10 79.5H50"/><rect class="cb" x="24.5" y="13" width="11" height="11"/><circle class="s" cx="30" cy="33" r="6"/><circle class="s" cx="30" cy="41" r="6"/><circle class="s" cx="30" cy="60" r="6"/><circle class="s" cx="30" cy="68" r="6"/></svg><b>Substation</b><span>132/33/11 kV</span></p>
       <header class="sec-h"><span class="sec-n">4</span><h2 id="h-skills">Skills</h2><p class="lbl sec-k">Toolchain</p></header>
       <p class="sec-lead">The tools I use from the first calculation to the finished circuit, grouped by what they do.</p>
       <div class="sk">
@@ -955,444 +1160,4 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
             <h3>Simulation &amp; EDA</h3>
             <p class="lbl sk-n"></p>
             <p>From transistor-level SPICE runs to power-flow solvers.</p>
-            <svg class="fig" viewBox="-8 -6 216 125" aria-hidden="true" focusable="false"><path class="w" d="M24 36V66H82V84M176 36V66H118V84M56 36V50H144V36M40 24V36M160 24V36M100 84V100"/><path class="fl a" d="M24 36V66H82V84"/><path class="fl b" d="M176 36V66H118V84"/><path class="fl c" d="M56 36V50H144V36"/><path class="fl a" d="M100 86V100"/><path class="bus" d="M14 36H66M134 36H186M70 84H130"/><path class="ol cb" d="M21 42h6v6h-6zM53 41h6v6h-6zM141 41h6v6h-6zM173 42h6v6h-6zM79 72h6v6h-6zM115 72h6v6h-6z"/><circle class="ol" cx="40" cy="14" r="10"/><path class="hum" d="M34 14c2-5.5 4-5.5 6 0s4 5.5 6 0"/><circle class="ol" cx="160" cy="14" r="10"/><path class="hum" d="M154 14c2-5.5 4-5.5 6 0s4 5.5 6 0"/><path class="hub" d="M100 109l-5-9h10z"/></svg>
-          </div>
-          <ul class="sk-items">
-            <li><b>NI Multisim</b><span class="fn">Transient, DC operating-point, AC-sweep and parametric analysis</span></li>
-            <li><b>LTspice</b><span class="fn">Transistor-level transient and power simulation</span></li>
-            <li><b>Proteus</b><span class="fn">Schematic capture and microcontroller circuit simulation</span></li>
-            <li><b>PowerWorld</b><span class="fn">Load-flow and bus-voltage studies</span></li>
-            <li><b>Simulink</b><span class="fn">Block-diagram models of control systems</span></li>
-            <li><b>Cadence Virtuoso</b><span class="fn">Custom IC schematic and layout design</span></li>
-            <li><b>Microwind</b><span class="fn">CMOS layout and layout-level simulation</span></li>
-            <li><b>Materials Studio</b><span class="fn">Atomistic modelling of materials</span></li>
-          </ul>
-        </div>
-
-        <div class="sk-grp" style="--code:'SW-'">
-          <div class="sk-head">
-            <span class="sk-code">SW</span>
-            <h3>Programming</h3>
-            <p class="lbl sk-n"></p>
-            <p>Languages for analysis, firmware and documentation.</p>
-            <svg class="fig" viewBox="0 0 200 112" aria-hidden="true" focusable="false"><rect class="cur" x="6" y="21.5" width="116" height="16" rx="3"/><text x="12" y="17">while (1) {</text><text x="24.6" y="33">LED = 1;</text><text x="24.6" y="49">Delay_ms(500);</text><text x="24.6" y="65">LED = 0;</text><text x="24.6" y="81">Delay_ms(500);</text><text x="12" y="97">}</text><g class="led"><circle class="halo" cx="160" cy="34" r="25"/></g><path class="w" d="M154 50V82M166 50V82"/><path class="ol" d="M148 45V32a12 12 0 0 1 24 0V45Z"/><path class="led glow" d="M148 45V32a12 12 0 0 1 24 0V45Z"/><rect class="ol" x="145" y="45" width="30" height="5" rx="1.5"/><path class="w" d="M142 78V82M178 78V82M142 100V104M154 100V104M166 100V104M178 100V104"/><rect class="chip" x="134" y="82" width="52" height="18" rx="2.5"/><circle class="dot1" cx="139.5" cy="94.5" r="1.5"/></svg>
-          </div>
-          <ul class="sk-items">
-            <li><b>Python</b><span class="fn">Signal processing, simulation and data analysis</span></li>
-            <li><b>HTML</b><span class="fn">Structured web pages and online documentation</span></li>
-            <li><b>MATLAB</b><span class="fn">Numerical modelling and control-system analysis</span></li>
-            <li><b>MikroC</b><span class="fn">Embedded C for microcontroller firmware</span></li>
-            <li><b>LaTeX</b><span class="fn">Technical reports and documentation</span></li>
-          </ul>
-        </div>
-
-        <div class="sk-grp" style="--code:'HW-'">
-          <div class="sk-head">
-            <span class="sk-code">HW</span>
-            <h3>Design &amp; hardware</h3>
-            <p class="lbl sk-n"></p>
-            <p>From drawings and circuit boards to working hardware.</p>
-            <svg class="fig" viewBox="0 0 200 112" aria-hidden="true" focusable="false"><rect class="ol" x="5" y="5" width="190" height="102" rx="6"/><path class="silk" d="M19 30H33V82H19ZM91 23H98a4 4 0 0 0 8 0H113V85H91ZM149 19H185V33H149ZM149 77H185V91H149Z"/><g class="rat"><path class="t1" pathLength="100" d="M26 38L84 30"/><path class="t2" pathLength="100" d="M26 50L84 46"/><path class="t3" pathLength="100" d="M26 62H84"/><path class="t4" pathLength="100" d="M26 74L84 78"/><path class="t5" pathLength="100" d="M120 30L156 26"/><path class="t6" pathLength="100" d="M178 26V84"/><path class="t7" pathLength="100" d="M156 84L120 78"/></g><g class="trk"><path class="t1" pathLength="100" d="M26 38H50L58 30H84"/><path class="t2" pathLength="100" d="M26 50H62L66 46H84"/><path class="t3" pathLength="100" d="M26 62H84"/><path class="t4" pathLength="100" d="M26 74H54L58 78H84"/><path class="t5" pathLength="100" d="M120 30H136L140 26H156"/><path class="t6" pathLength="100" d="M178 26V84"/><path class="t7" pathLength="100" d="M156 84H138L132 78H120"/></g><circle class="pad" cx="26" cy="38" r="3.6"/><circle class="pad" cx="26" cy="50" r="3.6"/><circle class="pad" cx="26" cy="62" r="3.6"/><circle class="pad" cx="26" cy="74" r="3.6"/><circle class="pad" cx="84" cy="30" r="3.6"/><circle class="pad" cx="84" cy="46" r="3.6"/><circle class="pad" cx="84" cy="62" r="3.6"/><circle class="pad" cx="84" cy="78" r="3.6"/><circle class="pad" cx="120" cy="30" r="3.6"/><circle class="pad" cx="120" cy="46" r="3.6"/><circle class="pad" cx="120" cy="62" r="3.6"/><circle class="pad" cx="120" cy="78" r="3.6"/><circle class="pad" cx="156" cy="26" r="3.6"/><circle class="pad" cx="178" cy="26" r="3.6"/><circle class="pad" cx="156" cy="84" r="3.6"/><circle class="pad" cx="178" cy="84" r="3.6"/><path class="hole" d="M11 14a3 3 0 1 0 6 0a3 3 0 1 0-6 0M183 98a3 3 0 1 0 6 0a3 3 0 1 0-6 0M11 98a3 3 0 1 0 6 0a3 3 0 1 0-6 0M183 14a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg>
-          </div>
-          <ul class="sk-items">
-            <li><b>AutoCAD</b><span class="fn">Floor plans and electrical wiring layouts</span></li>
-            <li><b>KiCad</b><span class="fn">Schematic capture and PCB layout</span></li>
-            <li><b>Microcontrollers</b><span class="fn">Arduino programming for sensing and motor control</span></li>
-          </ul>
-        </div>
-
-      </div>
-      <div class="pagefoot"><span>NHTF · Skills</span><span>Page 4 of 7</span></div>
-    </section>
-
-    <!-- ===================== 5 · PROJECTS =====================
-         To add a project, copy one <article class="pc" ...> ... </article> block,
-         give it a new id and set data-g to its filter group:
-         sig (Signals & comms), pow (Power & control), ckt (Circuits & hardware)
-         or oth (Research & other). The counts on the filter buttons update by themselves. -->
-    <section id="projects" class="sheet" aria-labelledby="h-projects">
-      <header class="sec-h"><span class="sec-n">5</span><h2 id="h-projects">Projects</h2><p class="lbl sec-k">Application notes</p></header>
-      <p class="sec-lead">Featured engineering projects, Python simulations, hardware prototypes, and research presentations.</p>
-
-      <div class="flt" role="group" aria-label="Filter projects">
-        <button type="button" data-f="all" aria-pressed="true">All<span>11</span></button>
-        <button type="button" data-f="sig" aria-pressed="false">Signals &amp; comms<span>3</span></button>
-        <button type="button" data-f="pow" aria-pressed="false">Power &amp; control<span>2</span></button>
-        <button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>4</span></button>
-        <button type="button" data-f="oth" aria-pressed="false">Research &amp; other<span>2</span></button>
-      </div>
-      <p id="flt-live" class="sr-only" aria-live="polite"></p>
-
-      <div class="pg">
-
-        <article id="cmos-comparator" class="pc feat" data-g="ckt">
-          <div class="pc-h"><span class="pc-cat">VLSI IC design</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M23 16H38M55 8V1M55 24V31"/><path d="M38 8.5V23.5M43 5V27M43 8H55M43 24H55"/><path class="tip" d="M52 24L46.5 26.6L46.5 21.4Z"/></svg></div>
-          <div class="feat-g">
-            <div>
-              <h3>1-Bit Binary Comparator IC (180 nm CMOS)</h3>
-              <p class="d">Designed a 16-transistor static CMOS 1-bit magnitude comparator using two inverters and three sized NOR2 gates for glitch-free one-hot outputs. Verified via LTspice transient analysis, achieving a 184.5 ps worst-case propagation delay and 3.65 µW average power.</p>
-            </div>
-            <div class="kv">
-              <div><p class="lbl">Delay (worst)</p><b>184.5<small>ps</small></b></div>
-              <div><p class="lbl">Avg power</p><b>3.65<small>µW</small></b></div>
-              <div><p class="lbl">Transistors</p><b>16</b></div>
-              <div><p class="lbl">Process</p><b>180<small>nm</small></b></div>
-            </div>
-          </div>
-          <div class="pc-f">
-            <ul class="chips"><li>LTspice</li><li>180 nm CMOS</li><li>Static logic design</li></ul>
-            <a class="doc" href="Vlsi%20CEP%20Report%20Group-04%20(1).pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>13 pages · 531 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="pid-motor" class="pc feat" data-g="pow">
-          <div class="pc-h"><span class="pc-cat">Control systems</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M12 16H19.5M48.5 16H56"/><path d="M23 16a11 11 0 1 0 22 0a11 11 0 1 0-22 0M23.2 12.5H19.5V19.5H23.2M44.8 12.5H48.5V19.5H44.8"/><text x="34" y="20.4">M</text></svg></div>
-          <div class="feat-g">
-            <div>
-              <h3>DC Gear Motor Position Control Using PID</h3>
-              <p class="d">Engineered a 100 Hz discrete PID position controller with anti-windup, integral separation, and 4×4 keypad set-point entry for a 12 V encoder gear motor. Validated in MATLAB/Simulink and Python, achieving a 75.3° phase margin, 2.2% overshoot, and 0.00° steady-state error under a 0.6 N·m load.</p>
-            </div>
-            <div class="kv">
-              <div><p class="lbl">Phase margin</p><b>75.3°</b></div>
-              <div><p class="lbl">Overshoot</p><b>2.2<small>%</small></b></div>
-              <div><p class="lbl">SS error</p><b>0.00°</b></div>
-              <div><p class="lbl">Loop rate</p><b>100<small>Hz</small></b></div>
-            </div>
-          </div>
-          <div class="pc-f">
-            <ul class="chips"><li>MATLAB/Simulink</li><li>Python</li><li>PID control</li></ul>
-            <a class="doc" href="DOC-20261209-WA0027%20(2).pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>16 pages · 1.2 MB</small></span></a>
-          </div>
-        </article>
-
-        <article id="ecg" class="pc" data-g="sig">
-          <div class="pc-h"><span class="pc-cat">Biomedical DSP</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path d="M6 20H15c1.6 0 2-4 4-4s2.5 4 4.2 4H27l1.8 3L32.5 3.5 36.5 27.5 38.7 20H42c2.2 0 2.8-6.5 5.7-6.5S51.2 20 53 20H56"/></svg></div>
-          <h3>ECG Noise Removal &amp; Pulse Rate Estimation</h3>
-          <p class="d">Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>Python</li><li>PyWavelets</li><li>SciPy</li></ul>
-            <a class="doc" href="open%20ended%20lab%20DSP.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>11 pages · 681 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="speech" class="pc" data-g="sig">
-          <div class="pc-h"><span class="pc-cat">DSP sessional</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M18 13.5H28M18 18.5H28"/><path d="M28 11H34V21H28ZM34 11L43 4V28L34 21M47 11.5a6.5 6.5 0 0 1 0 9M51 7.5a12 12 0 0 1 0 17"/></svg></div>
-          <h3>Speech Enhancement via Spectral Subtraction</h3>
-          <p class="d">Multi-stage DSP pipeline combining custom FIR bandpass filtering, STFT spectral subtraction, and IIR smoothing to suppress stationary background noise from recorded voice.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>Python</li><li>STFT</li><li>FIR/IIR</li></ul>
-            <a class="doc" href="ReportNoiseCancellation.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>20 pages · 1.0 MB</small></span></a>
-          </div>
-        </article>
-
-        <article id="bpsk" class="pc" data-g="sig">
-          <div class="pc-h"><span class="pc-cat">Communication systems</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M12 20H56M34 4V31"/><circle class="tip" cx="22" cy="20" r="3"/><circle class="tip" cx="46" cy="20" r="3"/><text x="22" y="12">0</text><text x="46" y="12">1</text></svg></div>
-          <h3>End-to-End BPSK System Simulation</h3>
-          <p class="d">Modeled a complete BPSK digital communication link over an AWGN channel in Python, validating simulated Bit Error Rates against theoretical complementary error functions.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>Python</li><li>AWGN channel</li><li>BER analysis</li></ul>
-            <a class="doc" href="Project%203602%20F.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 346 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="load-flow" class="pc" data-g="pow">
-          <div class="pc-h"><span class="pc-cat">Power system</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M22 16H34M34 9H51M34 23H51"/><path d="M3 16a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0-19 0"/><path class="bar" d="M34 4V28"/><text x="12.5" y="20.2">G</text><path class="tip" d="M56 9L50.5 11.6L50.5 6.4Z"/><path class="tip" d="M56 23L50.5 25.6L50.5 20.4Z"/></svg></div>
-          <h3>IEEE 5-Bus Load Flow Analysis</h3>
-          <p class="d">Evaluated steady-state behavior, bus voltage profiles, transmission line losses, and reactive power stability on an IEEE 5-bus network using PowerWorld Simulator.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>PowerWorld</li><li>Newton-Raphson</li><li>MATLAB</li></ul>
-            <a class="doc" href="ProjectReport.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 331 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="rlc" class="pc" data-g="ckt">
-          <div class="pc-h"><span class="pc-cat">Circuit simulation</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M14 3V28H56M35.5 11V28"/><path d="M16.5 25.5C27 24.5 30.5 21 32.6 12.5C33.7 8 34.4 6 35.5 6S37.3 8 38.4 12.5C40.5 21 44 24.5 54.5 25.5"/></svg></div>
-          <h3>Hybrid Analog Circuit &amp; Resonance Analysis</h3>
-          <p class="d">Analyzed transient behavior, DC operating points, AC frequency sweeps, and parametric damping factors of RLC diode networks using NI Multisim.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>NI Multisim</li><li>LTspice</li><li>RLC filters</li></ul>
-            <a class="doc" href="EEE-3508_CEP_ET233053.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 265 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="fire-extinguisher" class="pc" data-g="ckt">
-          <div class="pc-h"><span class="pc-cat">Hardware prototype</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M20 16H38M48 6.5V0M48 25.5V32"/><path d="M30.5 16a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0M38 9V23M38 13L48 6.5M38 19L48 25.5"/><path class="tip" d="M47 24.9L41 24L43.8 19.7Z"/></svg></div>
-          <h3>Automatic Fire Extinguisher System</h3>
-          <p class="d">Designed and prototyped an automated safety system using an IR receiver sensor, a BC547 transistor switching circuit, and a water pump for instant hazard response.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>Proteus</li><li>IR sensor</li><li>Hardware</li></ul>
-            <a class="doc" href="Project%20Report%2C%20ET233053%2C%20ET233057.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 pages · 741 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="led-chaser" class="pc" data-g="ckt">
-          <div class="pc-h"><span class="pc-cat">Digital logic</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M21 10H27M21 16H27M21 22H27M50 10H56M50 16H56M50 22H56"/><path d="M27 4.5H50V27.5H27Z"/><text class="sm" x="38.5" y="19.7">555</text></svg></div>
-          <h3>LED Chaser Circuit (555 Timer + 4017 IC)</h3>
-          <p class="d">Built and simulated an astable multivibrator clock circuit (555 Timer) coupled with a CD4017 decade counter IC to achieve sequential LED chasing patterns.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>NE555 timer</li><li>CD4017 IC</li><li>Breadboard</li></ul>
-            <a class="doc" href="PROJECT-dld%20report.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>10 pages · 346 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="hydrogen-storage" class="pc" data-g="oth">
-          <div class="pc-h"><span class="pc-cat">Research study</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path d="M24.9 14.2L18.9 17.7L18.9 24.7L25 28.2L31 24.7L31 17.7L24.9 14.2L24.9 7.2L31 3.7L37.1 7.2L37.1 14.2L31 17.7M31 24.7L37.1 28.2L43.1 24.7L43.1 17.7L37.1 14.2M37.1 7.2L43.1 3.7L49.2 7.2L49.2 14.2L43.1 17.7M43.1 24.7L49.2 28.2L55.3 24.7L55.3 17.7L49.2 14.2"/></svg></div>
-          <h3>DFT Approaches for Hydrogen Storage in Graphene</h3>
-          <p class="d">Evaluated Density Functional Theory (DFT) transition metal decoration and vacancy doping on graphene (DVG-4-Ti) for optimal ambient hydrogen storage.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>DFT analysis</li><li>Materials Studio</li><li>Research review</li></ul>
-            <a class="doc" href="ET233053%20Presentation%20Slide.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 slides · 409 KB</small></span></a>
-          </div>
-        </article>
-
-        <article id="building-design" class="pc" data-g="oth">
-          <div class="pc-h"><span class="pc-cat">Civil engineering</span></div>
-          <h3>6-Story Building AutoCAD Design &amp; Cost Budget</h3>
-          <p class="d">Calculated Mouza map area, designed a 4-bed floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a 6-story building.</p>
-          <div class="pc-f">
-            <ul class="chips"><li>AutoCAD</li><li>Floor planning</li><li>Cost estimation</li></ul>
-            <a class="doc" href="CE%20PROJECT%20BY%20GROUP%207.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>15 pages · 6.9 MB</small></span></a>
-          </div>
-        </article>
-
-      </div>
-      <div class="pagefoot"><span>NHTF · Projects</span><span>Page 5 of 7</span></div>
-    </section>
-
-    <!-- ===================== 6 · LEADERSHIP ===================== -->
-    <section id="leadership" class="sheet" aria-labelledby="h-lead">
-      <header class="sec-h"><span class="sec-n">6</span><h2 id="h-lead">Leadership</h2><p class="lbl sec-k">Leadership &amp; extracurriculars</p></header>
-      <div class="ld">
-        <article>
-          <svg class="sign corner" viewBox="0 0 52 30" width="52" height="30" aria-hidden="true" focusable="false"><path class="dr wr" pathLength="1" d="M2 9H14M2 21H14M37 15H50"/><path class="dr" pathLength="1" d="M14 3H25a12 12 0 0 1 0 24H14Z"/></svg>
-          <p class="lbl">Current role</p>
-          <h3>Assistant General Secretary</h3>
-          <p class="org">Rangunia Students Forum, IIUC</p>
-          <p>Managing organizational operations, student communications, and major institutional events.</p>
-        </article>
-        <article>
-          <svg class="sign corner" viewBox="0 0 52 30" width="52" height="30" aria-hidden="true" focusable="false"><path class="dr wr" pathLength="1" d="M2 9H14M2 21H14M39 15H50"/><path class="dr" pathLength="1" d="M14 1.5V28.5L39 15Z"/><path class="dr" pathLength="1" d="M18 9.5H22.5M18 20.5H22.5M20.25 18.25V22.75"/></svg>
-          <p class="lbl">Former position</p>
-          <h3>Creative Team Executive</h3>
-          <p class="org">IIUC EEE Club</p>
-          <p>Spearheaded layout design, promotional media creation, event posters, and digital graphics for departmental activities.</p>
-        </article>
-      </div>
-      <div class="pagefoot"><span>NHTF · Leadership</span><span>Page 6 of 7</span></div>
-    </section>
-
-    <!-- ===================== 7 · CONTACT ===================== -->
-    <section id="contact" class="sheet dark" aria-labelledby="h-contact">
-      <header class="sec-h"><span class="sec-n">7</span><h2 id="h-contact">Contact</h2><p class="lbl sec-k">Information</p></header>
-      <div class="cn-top">
-        <p class="cn-big">Let's connect &amp; <em>collaborate</em></p>
-        <p class="cn-p">Have a question, an opportunity to share, or just want to say hello? <span>My inbox is always open.</span></p>
-        <div class="mailrow">
-          <a class="mail" href="mailto:fahimtalukder200@gmail.com">fahimtalukder200@gmail.com<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-          <button id="copy" class="btn sm copy" type="button" data-copy="fahimtalukder200@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy address</span></button>
-        </div>
-        <svg class="sign xf" viewBox="0 0 148 104" width="148" height="104" aria-hidden="true" focusable="false"><path class="dr" pathLength="1" d="M2.5 14a3.5 3.5 0 1 1 7 0a3.5 3.5 0 1 1-7 0M2.5 90a3.5 3.5 0 1 1 7 0a3.5 3.5 0 1 1-7 0M9.5 14H52a9.5 9.5 0 0 1 0 19a9.5 9.5 0 0 1 0 19a9.5 9.5 0 0 1 0 19a9.5 9.5 0 0 1 0 19H9.5"/><path class="dr core" pathLength="1" d="M70 12V92M78 12V92"/><path class="dr sec" pathLength="1" d="M138.5 14a3.5 3.5 0 1 1 7 0a3.5 3.5 0 1 1-7 0M138.5 90a3.5 3.5 0 1 1 7 0a3.5 3.5 0 1 1-7 0M138.5 14H96a9.5 9.5 0 0 0 0 19a9.5 9.5 0 0 0 0 19a9.5 9.5 0 0 0 0 19a9.5 9.5 0 0 0 0 19H138.5"/></svg>
-      </div>
-      <table class="tbl chan">
-        <caption class="lbl cap"><b>Table 7-1</b> · Other ways to reach me</caption>
-        <thead><tr><th scope="col">Channel</th><th scope="col">Address</th></tr></thead>
-        <tbody>
-          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</span></th><td><a href="https://www.linkedin.com/in/fahimtalukder06" target="_blank" rel="noopener">linkedin.com/in/fahimtalukder06<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
-          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</span></th><td><a href="https://github.com/talukderfahim" target="_blank" rel="noopener">github.com/talukderfahim<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
-          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></th><td><a href="https://wa.me/fahimtalukder06" target="_blank" rel="noopener">@fahimtalukder06<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
-          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-facebook"/></svg>Facebook</span></th><td><a href="https://www.facebook.com/share/19kDg2MuKD/" target="_blank" rel="noopener">Facebook profile<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
-          <tr><th scope="row"><span><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</span></th><td><a href="https://www.instagram.com/fahimtalukder06" target="_blank" rel="noopener">@fahimtalukder06<svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></td></tr>
-        </tbody>
-      </table>
-      <footer class="foot">
-        <svg class="sign gnd" viewBox="0 0 30 26" width="30" height="26" aria-hidden="true" focusable="false"><path d="M15 0V12M3 12H27M7.5 18H22.5M12 24H18"/></svg>
-        <span>&copy; 2026 Md. Nazmul Hossan Talukder Fahim</span>
-        <span>NHTF · Contact · Page 7 of 7</span>
-        <a href="#home">Back to top &uarr;</a>
-      </footer>
-    </section>
-
-  </main>
-</div>
-
-
-<script>
-(() => {
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-  const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* Smooth in-page scrolling, switched on once the page (and its fonts) have loaded */
-  addEventListener('load', () => document.documentElement.classList.add('smooth'));
-
-  /* Contents menu on small screens */
-  const toc = $('#toc'), menuBtn = $('#menu-btn');
-  const setMenu = open => {
-    toc.classList.toggle('open', open);
-    menuBtn.setAttribute('aria-expanded', String(open));
-    $('use', menuBtn).setAttribute('href', open ? '#i-x' : '#i-menu');
-  };
-  menuBtn.addEventListener('click', () => setMenu(!toc.classList.contains('open')));
-  $$('a', toc).forEach(a => a.addEventListener('click', () => setMenu(false)));
-  document.addEventListener('click', e => {
-    if (toc.classList.contains('open') && !toc.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false);
-  });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && toc.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
-  });
-
-  /* Print / save as PDF: while printing, the document is titled after the whole
-     portfolio (browsers use it for the PDF's file name and header) */
-  $$('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
-  let titleOnScreen = null;
-  addEventListener('beforeprint', () => {
-    titleOnScreen = document.title;
-    document.title = 'Md. Nazmul Hossan Talukder Fahim - Portfolio';
-  });
-  addEventListener('afterprint', () => {
-    if (titleOnScreen !== null) document.title = titleOnScreen;
-    titleOnScreen = null;
-  });
-
-  /* Project filter. The count on each button is worked out from the cards,
-     so adding a project needs no other change. */
-  const fbtns = $$('.flt button'), cards = $$('.pc'), live = $('#flt-live');
-  fbtns.forEach(b => {
-    const out = $('span', b);
-    if (out) out.textContent = b.dataset.f === 'all' ? cards.length : cards.filter(c => c.dataset.g === b.dataset.f).length;
-  });
-  fbtns.forEach(b => b.addEventListener('click', () => {
-    const f = b.dataset.f;
-    let shown = 0;
-    fbtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-    cards.forEach(c => {
-      const show = f === 'all' || c.dataset.g === f;
-      c.hidden = !show;
-      if (show) shown++;
-    });
-    live.textContent = `Showing ${shown} of ${cards.length} projects`;
-  }));
-
-  /* Contents: mark the section being read. A section counts once its top
-     passes the upper third of the window; at the very bottom, the last one.
-     The same step fills the reading-progress line along the top bar. */
-  const tocLinks = $$('.toc a');
-  const secs = tocLinks.map(a => document.getElementById(a.hash.slice(1)));
-  const root = document.documentElement;
-  // on wide screens a single highlight glides from one entry to the next
-  const wiper = $('.wiper');
-  let queued = false, wiperAt = -1;
-  const spy = () => {
-    queued = false;
-    const max = root.scrollHeight - innerHeight;
-    root.style.setProperty('--read', max > 0 ? Math.min(1, Math.max(0, scrollY / max)).toFixed(4) : '1');
-    const line = innerHeight * 0.35;
-    let cur = 0;
-    secs.forEach((sec, i) => { if (sec && sec.getBoundingClientRect().top <= line) cur = i; });
-    if (scrollY >= max - 4) cur = secs.length - 1;
-    tocLinks.forEach((a, i) => { if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-    if (wiper && cur !== wiperAt) {
-      wiperAt = cur;
-      const r = tocLinks[cur].getBoundingClientRect(), top = wiper.parentNode.getBoundingClientRect().top;
-      wiper.style.setProperty('--wy', (r.top - top).toFixed(2) + 'px');
-      wiper.style.setProperty('--wh', r.height.toFixed(2) + 'px');
-    }
-  };
-  const respy = () => { wiperAt = -1; spy(); };
-  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(spy); } }, { passive: true });
-  addEventListener('resize', respy);
-  spy();
-  if (document.fonts) document.fonts.ready.then(respy);
-  if (wiper) requestAnimationFrame(() => requestAnimationFrame(() => wiper.classList.add('ready')));
-
-  /* Motion: blocks below the first screen rise into view as they scroll in,
-     a few at a time. The Projects section stays still. Skipped when the
-     device asks for reduced motion. */
-  if ('IntersectionObserver' in window && motion) {
-    const io = new IntersectionObserver(entries => {
-      entries.filter(en => en.isIntersecting).forEach((en, i) => {
-        const el = en.target, d = Math.min(i, 8) * 70;
-        io.unobserve(el);
-        el.style.setProperty('--d', d + 'ms');
-        el.classList.add('in');
-        // afterwards drop the classes, so hover effects keep their own timing
-        setTimeout(() => { el.classList.remove('rv', 'in'); el.style.removeProperty('--d'); }, d + 1400);
-      });
-    }, { rootMargin: '0px 0px -8% 0px' });
-    $$('.sec-h, .sec-lead, .feat3 article, .rules-cap, .rules li, .revs>li, .sk-head, .sk-items li, .ld article, .cn-big, .cn-p, .mailrow, .xf, .chan')
-      .filter(el => !el.closest('#projects') && el.getBoundingClientRect().top > innerHeight)
-      .forEach(el => { el.classList.add('rv'); io.observe(el); });
-  }
-
-  /* Education: current powers up the history wire once it comes into view */
-  if ('IntersectionObserver' in window) {
-    const power = new IntersectionObserver(entries => entries.forEach(en => {
-      if (!en.isIntersecting) return;
-      en.target.classList.add('on');
-      power.unobserve(en.target);
-    }), { threshold: 0.35 });
-    $$('.revs').forEach(el => power.observe(el));
-  }
-
-  /* Skills: count the tools in each group, so adding an <li> is all it takes */
-  $$('.sk-grp').forEach(g => {
-    const n = $$('.sk-items li', g).length, out = $('.sk-n', g);
-    if (out) out.textContent = `${n} ${n === 1 ? 'tool' : 'tools'}`;
-  });
-
-  /* First page: the introduction's last line is stretched to the full width only if
-     it nearly fills it by itself. Otherwise (after a change to the text, or with
-     larger letters set on the phone) it stays short, so its words are not pulled apart. */
-  const lead = $('.lead');
-  if (lead) {
-    const even = () => {
-      const r = document.createRange();
-      r.selectNodeContents(lead);
-      lead.style.textAlignLast = 'left';
-      const last = [...r.getClientRects()].pop();
-      if (last && last.width > lead.clientWidth * 0.85) lead.style.textAlignLast = '';
-    };
-    even();
-    document.fonts.ready.then(even);
-    addEventListener('resize', even);
-  }
-
-  /* First page: the power button switches the photo, the light around it and the
-     three dots off, and on again */
-  const pwr = $('.pwr');
-  if (pwr) {
-    pwr.disabled = false;
-    pwr.addEventListener('click', () => {
-      const on = pwr.getAttribute('aria-checked') === 'false';
-      pwr.setAttribute('aria-checked', String(on));
-      $('#home').dataset.power = on ? 'on' : 'off';
-    });
-  }
-
-  /* Looping animations rest while they are off screen */
-  if ('IntersectionObserver' in window) {
-    const rest = new IntersectionObserver(entries => entries.forEach(en => en.target.classList.toggle('idle', !en.isIntersecting)), { rootMargin: '100px 0px' });
-    $$('.hero-g, .feat3, .revs, .sk .fig').forEach(el => rest.observe(el));
-  }
-
-  /* Copy the e-mail address */
-  const copy = $('#copy');
-  if (copy) copy.addEventListener('click', async () => {
-    const text = copy.dataset.copy, label = $('span', copy), icon = $('use', copy);
-    let ok = false;
-    try { await navigator.clipboard.writeText(text); ok = true; }
-    catch {
-      const t = document.createElement('textarea');
-      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
-      document.body.append(t); t.select();
-      try { ok = document.execCommand('copy'); } catch { ok = false; }
-      t.remove();
-    }
-    label.textContent = ok ? 'Copied' : 'Copy failed';
-    icon.setAttribute('href', ok ? '#i-check' : '#i-copy');
-    setTimeout(() => { label.textContent = 'Copy address'; icon.setAttribute('href', '#i-copy'); }, 2000);
-  });
-})();
-</script>
-</body>
-</html>
+            <svg class="fig" viewBox="-8 -6 216 125" aria-hidden="true" focusable="false"><path class="w" d="M51 60H26M73 60H98M26 14V106M98 14V106M26 14H154V106H26"/><path class="go qa" d="M51 60H26V14H154V106H98V60H73"/><path class="go qb" d="M73 60H98V14H154V106H26V60H51"/><path class="hub" d="M23.8 60a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0-4.4 0M95.8 60a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0-4.4 0M95.8 14a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0-4.4 0M95.8 106a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0-4.4 0"/><path class="ol" d="M19 43h14l-7-11zM91 43h14l-7-11zM91 89h14l-7-11zM19 89h14l-7-11zM19 32h14M91 32h14M91 78h14M19 78h14"/><path class="ol" d="M146 41h16v38h-16z"/><path class="heat" d="M146 41h16v38h-16z"/><g class="qa"><path class="q" d="M51 60H26V14H154V106H98V60H73"/><path class="on" d="M19 43h14l-7-11zM91 89h14l-7-11zM19 32h14M91 78h14"/><text class="m" x="44" y="54">+</text><text class="m" x="80" y="54">−</text></g><g class="qb"><path class="q" d="M73 60H98V14H154V106H26V
