@@ -13,19 +13,19 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 
 ## Project code
 
-| Project | Language | Folder |
-|---|---|---|
-| Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits | LTspice | [`cmos-comparator`](cmos-comparator) |
-| DC Gear Motor Position Control Using a PID Controller | MATLAB | [`dc-motor-pid`](dc-motor-pid) |
-| Noise Removal and Pulse Rate Estimation from an ECG Signal | Python | [`ecg-pulse-rate`](ecg-pulse-rate) |
-| Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters | Python | [`speech-enhancement`](speech-enhancement) |
-| End-to-End Digital Communication System Using Python | Python | [`bpsk-ber-simulation`](bpsk-ber-simulation) |
-| Load Flow Analysis Using Any Suitable Load Flow Method | MATLAB | [`ieee-5-bus-load-flow`](ieee-5-bus-load-flow) |
-| Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques | LTspice | [`rlc-resonance`](rlc-resonance) |
-| Automatic Fire Extinguisher System | KiCad | [`fire-extinguisher`](fire-extinguisher) |
-| LED Chaser Circuit Using 555 Timer IC + 4017 IC | KiCad | [`led-chaser`](led-chaser) |
-| Tone Burst Generator | KiCad | [`tone-burst-generator`](tone-burst-generator) |
-| Budget for Completing the Six-Story Building | AutoCAD | [`building-design`](building-design) |
+| Project | Made with |
+|---|---|
+| [Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits](Design%20of%20an%20Integrated%20Circuit%20%28IC%29%20for%20Comparison%20of%20Two%20Binary%20Digits) | LTspice |
+| [DC Gear Motor Position Control Using a PID Controller](DC%20Gear%20Motor%20Position%20Control%20Using%20a%20PID%20Controller) | MATLAB |
+| [Noise Removal and Pulse Rate Estimation from an ECG Signal](Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal) | Python |
+| [Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters](Speech%20Enhancement%20Using%20Spectral%20Subtraction%20with%20FIR%20and%20IIR%20Filters) | Python |
+| [End-to-End Digital Communication System Using Python](End-to-End%20Digital%20Communication%20System%20Using%20Python) | Python |
+| [Load Flow Analysis Using Any Suitable Load Flow Method](Load%20Flow%20Analysis%20Using%20Any%20Suitable%20Load%20Flow%20Method) | MATLAB |
+| [Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques](Hybrid%20Analog%20Circuit%20Analysis%20Using%20Circuit-Simulation%20Techniques) | LTspice |
+| [Automatic Fire Extinguisher System](Automatic%20Fire%20Extinguisher%20System) | KiCad |
+| [LED Chaser Circuit Using 555 Timer IC + 4017 IC](LED%20Chaser%20Circuit%20Using%20555%20Timer%20IC%20%2B%204017%20IC) | KiCad |
+| [Tone Burst Generator](Tone%20Burst%20Generator) | KiCad |
+| [Budget for Completing the Six-Story Building](Budget%20for%20Completing%20the%20Six-Story%20Building) | AutoCAD |
 
 ## Files
 
@@ -34,7 +34,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 | `index.html` | The whole website: content, styles and scripts in one file |
 | `Fahim's website photo.jpg` | Portrait |
 | `*.pdf` | Project reports, named like the projects and linked from the project cards |
-| `cmos-comparator/`, `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/`, `ieee-5-bus-load-flow/`, `rlc-resonance/`, `fire-extinguisher/`, `led-chaser/`, `tone-burst-generator/`, `building-design/` | Code, figures and descriptions of these projects |
+| One folder per project | Code, circuit or drawing, with figures and a description |
 
 ## How to change it
 
