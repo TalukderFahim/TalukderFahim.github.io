@@ -6,7 +6,7 @@ A piece of land is measured and divided, a floor with four bedrooms and its wiri
 |---|---|
 | ![Floor plan with four bedrooms, dining area, kitchen, three toilets, balcony and stairs](floor_plan.png) | ![The same floor with lights, fans, switches and wires](wiring_plan.png) |
 
-**About these files:** the plans were made in AutoCAD. The files here were drawn later from the report, in real size. The plot measures exactly 44 × 50 ft, and the five parts of the land are exactly equal.
+**About these files:** the plans were made in AutoCAD. The files here were drawn later from the report, in real size, with the plot at exactly 44 × 50 ft.
 
 ## Files
 
