@@ -6,7 +6,7 @@ An infrared receiver sees the flame, a BC547 transistor switches on a small wate
 |---|---|
 | ![The paper burns, the green LED is on and water runs from the tube](photo_fire.jpg) | ![The burnt paper after the fire, the LED is off](photo_after.jpg) |
 
-**About these files:** the prototype was built and tested, and its circuit was drawn in Proteus. The files here were drawn later from the report. Only the direction of the LED differs from the circuit diagram in the report: here it is drawn so that it lights up.
+**About these files:** the prototype was built and tested, and its circuit was drawn in Proteus. The files here were drawn later from the report.
 
 ## Files
 
