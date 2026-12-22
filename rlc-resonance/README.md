@@ -42,5 +42,5 @@ The load resistor R2 is parallel to the capacitor. This gives the natural freque
 
 ## More
 
-- Full report: [PDF, 6 pages](https://talukderfahim.github.io/EEE-3508_CEP_ET233053.pdf)
+- Full report: [PDF, 6 pages](https://talukderfahim.github.io/Hybrid%20Analog%20Circuit%20Analysis%20Using%20Circuit-Simulation%20Techniques.pdf)
 - All my projects: https://talukderfahim.github.io/

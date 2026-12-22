@@ -73,5 +73,5 @@ Wall lengths, doors, windows and areas come from the plan. There is no structura
 
 ## More
 
-- Full report: [PDF, 8 pages](https://talukderfahim.github.io/CE%20PROJECT%20BY%20GROUP%207.pdf)
+- Full report: [PDF, 8 pages](https://talukderfahim.github.io/Budget%20for%20Completing%20the%20Six-Story%20Building.pdf)
 - All my projects: https://talukderfahim.github.io/

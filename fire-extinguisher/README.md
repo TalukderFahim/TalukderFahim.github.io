@@ -43,5 +43,5 @@ The report has no measured currents, so the simulation uses typical values: a BC
 
 ## More
 
-- Full report: [PDF, 6 pages](https://talukderfahim.github.io/Project%20Report%2C%20ET233053%2C%20ET233057.pdf)
+- Full report: [PDF, 6 pages](https://talukderfahim.github.io/Automatic%20Fire%20Extinguisher%20System.pdf)
 - All my projects: https://talukderfahim.github.io/

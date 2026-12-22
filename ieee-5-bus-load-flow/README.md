@@ -58,6 +58,6 @@ As in the PowerWorld run, the generator at bus 2 delivers a fixed 110 Mvar. The 
 
 ## More
 
-- Full report: [PDF, 6 pages](https://talukderfahim.github.io/ProjectReport.pdf)
+- Full report: [PDF, 6 pages](https://talukderfahim.github.io/Load%20Flow%20Analysis%20Using%20Any%20Suitable%20Load%20Flow%20Method.pdf)
 - Group project by four students. Their names are in the report.
 - All my projects: https://talukderfahim.github.io/

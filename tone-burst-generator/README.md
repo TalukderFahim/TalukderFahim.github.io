@@ -49,5 +49,5 @@ The first line is this circuit. In the simulation the button is pressed for 0.3 
 
 ## More
 
-- Full report: [PDF, 4 pages](https://talukderfahim.github.io/Tone%20burst%20generator%20ET53.pdf)
+- Full report: [PDF, 4 pages](https://talukderfahim.github.io/Tone%20Burst%20Generator.pdf)
 - All my projects: https://talukderfahim.github.io/

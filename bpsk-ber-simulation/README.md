@@ -41,5 +41,5 @@ These are the values from the report. The bits and the noise are random, so ever
 
 ## More
 
-- Full report: [PDF, 6 pages](https://talukderfahim.github.io/Project%203602%20F.pdf)
+- Full report: [PDF, 6 pages](https://talukderfahim.github.io/End-to-End%20Digital%20Communication%20System%20Using%20Python.pdf)
 - All my projects: https://talukderfahim.github.io/

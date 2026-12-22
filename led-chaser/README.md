@@ -45,5 +45,5 @@ With the shared resistor, the LEDs that are off get up to 6 V in the reverse dir
 
 ## More
 
-- Full report: [PDF, 10 pages](https://talukderfahim.github.io/PROJECT-dld%20report.pdf)
+- Full report: [PDF, 10 pages](https://talukderfahim.github.io/LED%20Chaser%20Circuit%20Using%20555%20Timer%20IC%20%2B%204017%20IC.pdf)
 - All my projects: https://talukderfahim.github.io/
