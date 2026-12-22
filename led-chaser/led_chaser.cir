@@ -1,0 +1,97 @@
+* LED chaser with NE555 and CD4017
+* Rebuilt from the project report. Run with: ngspice -b led_chaser.cir
+
+.param rpot=10k       ; potentiometer: 0 to 10k. A smaller value makes the chaser faster.
+
+VBAT vcc 0 9
+R1   vcc dis 10k
+RV1  dis cap {rpot+1}  ; 1 ohm more, so that it is never zero
+C1   cap 0 10u IC=0
+XU1  0 cap clock vcc ctrl cap dis vcc NE555
+XU2  clock 0 0 q0 q1 q2 q3 q4 q5 q6 q7 q8 q9 vcc 0 CD4017
+D1   q0 k LEDRED
+D2   q1 k LEDRED
+D3   q2 k LEDRED
+D4   q3 k LEDRED
+D5   q4 k LEDRED
+D6   q5 k LEDRED
+D7   q6 k LEDRED
+D8   q7 k LEDRED
+D9   q8 k LEDRED
+D10  q9 k LEDRED
+R2   k 0 1k
+.model LEDRED D(IS=93.2p N=3.73 RS=2)
+
+* Timer: voltage divider, two comparators, flip-flop, output and discharge switch
+*               1   2    3   4     5    6     7   8
+.subckt NE555 gnd trig out reset ctrl thres dis vcc
+RA vcc  ctrl 5k
+RB ctrl low  5k
+RC low  gnd  5k
+BQ q 0 V = v(reset,gnd) < 0.7 ? 0 : (v(trig,gnd) < v(low,gnd) ? 1 : (v(thres,gnd) > v(ctrl,gnd) ? 0 : (v(qd) > 0.5 ? 1 : 0)))
+RQ q qd 1k
+CQ qd 0 1n
+BO o gnd V = v(qd) > 0.5 ? v(vcc,gnd) - 1.4 : 0.1
+RO o out 10
+BN off 0 V = 1 - v(qd)
+SD dis gnd off 0 SWDIS
+.model SWDIS SW(VT=0.5 VH=0.1 RON=10 ROFF=100Meg)
+.ends
+
+* Counter: five flip-flops in a ring (Johnson counter) and ten gates, like in the real IC.
+* It moves one output further at every rising clock edge while "inhibit" is low; "reset" sets it to output 0.
+.subckt CD4017 clk inhibit reset o0 o1 o2 o3 o4 o5 o6 o7 o8 o9 vdd vss
+AIN [clk inhibit reset] [dclk dinh dres] AD
+.model AD adc_bridge(in_low=2.7 in_high=6.3)
+AN  dinh dnin INV
+AC  [dclk dnin] dstep GAND
+AZ  dzero PDN
+.model PDN d_pulldown
+AF1 n5 dstep dzero dres a1 n1 FF
+AF2 a1 dstep dzero dres a2 n2 FF
+AF3 a2 dstep dzero dres a3 n3 FF
+AF4 a3 dstep dzero dres a4 n4 FF
+AF5 a4 dstep dzero dres a5 n5 FF
+.model FF d_dff(clk_delay=100n ic=0)
+.model INV d_inverter
+.model GAND d_and(rise_delay=50n fall_delay=50n)
+AG0 [n1 n5] d0 GAND
+AG1 [a1 n2] d1 GAND
+AG2 [a2 n3] d2 GAND
+AG3 [a3 n4] d3 GAND
+AG4 [a4 n5] d4 GAND
+AG5 [a1 a5] d5 GAND
+AG6 [n1 a2] d6 GAND
+AG7 [n2 a3] d7 GAND
+AG8 [n3 a4] d8 GAND
+AG9 [n4 a5] d9 GAND
+AOUT [d0 d1 d2 d3 d4 d5 d6 d7 d8 d9] [e0 e1 e2 e3 e4 e5 e6 e7 e8 e9] DA
+.model DA dac_bridge(out_low=0 out_high=9 t_rise=1u t_fall=1u)
+* the outputs of the real IC have about 200 ohm at 9 V
+RO0 e0 o0 200
+RO1 e1 o1 200
+RO2 e2 o2 200
+RO3 e3 o3 200
+RO4 e4 o4 200
+RO5 e5 o5 200
+RO6 e6 o6 200
+RO7 e7 o7 200
+RO8 e8 o8 200
+RO9 e9 o9 200
+.ends
+
+.control
+set noaskquit
+tran 0.2m 5 uic
+echo "Time per LED: from one rising clock edge to the next"
+meas tran period TRIG v(clock) VAL=4 RISE=5 TARG v(clock) VAL=4 RISE=6
+let frequency = 1 / period
+print frequency
+echo "One run through all ten LEDs"
+meas tran one_run TRIG v(q0) VAL=2.5 RISE=1 TARG v(q0) VAL=2.5 RISE=2
+let led_current = v(k) / 1k
+echo "LED current"
+meas tran i_led MAX led_current from=2 to=4
+quit
+.endc
+.end
