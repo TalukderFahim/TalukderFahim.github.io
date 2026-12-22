@@ -1,14 +1,32 @@
- # Personal Portfolio Website
+# Personal portfolio website
 
-Welcome to the source code repository for my personal portfolio! 
+Source code of my portfolio: **https://talukderfahim.github.io/**
 
-## 🌐 Live Website
-Check out my live portfolio here: [https://talukderfahim.github.io/](https://talukderfahim.github.io/)
+I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering (EEE) undergraduate at International Islamic University Chittagong (IIUC).
 
-## 👨‍💻 About Me
-I am MD. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering (EEE) undergraduate at International Islamic University Chittagong (Class of 2027). This website showcases my academic journey, leadership roles, and technical projects in EEE.
+## What the page shows
 
-## 📫 Let's Connect
-* **LinkedIn:** https://www.linkedin.com/in/fahimtalukder06
-* **Facebook:** https://www.facebook.com/share/19kDg2MuKD/
-* **Instagram:** https://www.instagram.com/fahimtalukder06
+- Overview, approach, education, skills, projects, leadership and contact on one page
+- Every project with its key data and the full report as a PDF
+- A 3D landscape behind the page: from a hydro power station along a 132 kV line to a substation and the city. It is drawn in the browser with WebGL 2, without any library
+- Small moving drawings: phasor and sine wave, bridge rectifier, pulse-width modulation, transformer
+
+## Files
+
+| File | What it is |
+|---|---|
+| `index.html` | The whole website: content, styles and scripts in one file |
+| `Picsart_26-04-09_15-19-53-458.jpg` | Portrait |
+| `*.pdf` | Project reports, linked from the project cards |
+
+## How to change it
+
+- **Add a skill:** copy one `<li>` in the Skills section and change the text. Numbers and counts update themselves.
+- **Add a project:** copy one `<article class="pc">` in the Projects section and set its group in `data-g`. The filter buttons count by themselves.
+- **Publish:** upload the changed `index.html`. GitHub Pages shows it after a minute or two. Upload the file instead of copying its text, because long texts can be cut off.
+
+## Contact
+
+- **LinkedIn:** https://www.linkedin.com/in/fahimtalukder06
+- **Facebook:** https://www.facebook.com/share/19kDg2MuKD/
+- **Instagram:** https://www.instagram.com/fahimtalukder06
