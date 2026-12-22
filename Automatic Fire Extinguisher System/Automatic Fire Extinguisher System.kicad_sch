@@ -5,7 +5,7 @@
   (paper "A4")
 
   (title_block
-    (title "Automatic fire extinguisher with IR sensor and BC547")
+    (title "Automatic Fire Extinguisher System")
     (comment 1 "Rebuilt from the project report")
   )
 

@@ -5,7 +5,7 @@
   (paper "A4")
 
   (title_block
-    (title "LED chaser with NE555 and CD4017")
+    (title "LED Chaser Circuit Using 555 Timer IC + 4017 IC")
     (comment 1 "Rebuilt from the project report")
   )
 

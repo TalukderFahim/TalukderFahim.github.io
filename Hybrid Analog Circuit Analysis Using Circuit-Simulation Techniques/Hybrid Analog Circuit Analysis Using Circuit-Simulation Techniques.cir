@@ -1,4 +1,4 @@
-* Hybrid analog circuit: DC and AC source, R1, L1, capacitor with load resistor and diode
+* Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques: DC and AC source, R1, L1, capacitor with load resistor and diode
 * Rebuilt from the project report. Run all analyses with: ngspice -b "Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques.cir"
 
 V2 dc  0   DC 5

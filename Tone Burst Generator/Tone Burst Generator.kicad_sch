@@ -5,7 +5,7 @@
   (paper "A4")
 
   (title_block
-    (title "Tone burst generator with NE555 and 2N2222")
+    (title "Tone Burst Generator")
     (comment 1 "Rebuilt from the project report")
   )
 

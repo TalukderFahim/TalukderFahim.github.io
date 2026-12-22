@@ -19,7 +19,7 @@ Ten LEDs light up one after another. An NE555 timer gives the clock, a CD4017 de
 
 - **Clock:** C1 charges through R1 and RV1 and discharges through RV1, always between one third and two thirds of the supply voltage.
 - **Counter:** at every rising edge of the clock, the CD4017 switches to its next output. Pin 13 (clock inhibit) and pin 15 (reset) are at ground, so it never stops and starts again with D1 after D10.
-- **LEDs:** only one output is high at a time, so one resistor is enough for all ten LEDs. With 1 kΩ, about 5 to 6 mA flow, depending on the LED colour.
+- **LEDs:** only one output is high at a time, so one resistor is enough for all ten LEDs. With 1 kΩ, about 5 to 6 mA flow, depending on the LED color.
 
 All parts together cost 275 TK, including the breadboard and the battery.
 
@@ -46,4 +46,5 @@ With the shared resistor, the LEDs that are off get up to 6 V in the reverse dir
 ## More
 
 - Full report: [PDF, 10 pages](https://talukderfahim.github.io/LED%20Chaser%20Circuit%20Using%20555%20Timer%20IC%20%2B%204017%20IC.pdf)
+- Group project by three students. Their names are in the report.
 - All my projects: https://talukderfahim.github.io/

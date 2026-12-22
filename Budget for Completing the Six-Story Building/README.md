@@ -36,7 +36,7 @@ DXF files open in AutoCAD and in free programs such as [LibreCAD](https://librec
 | Construction of six floors, 1,626,060 TK each | 9,756,360 |
 | Foundation | 1,214,500 |
 | Excavation | 477,900 |
-| Labour | 440,260 |
+| Labor | 440,260 |
 | Design and engineering | 300,550 |
 | **Whole building** | **12,189,570** |
 
@@ -74,4 +74,5 @@ Wall lengths, doors, windows and areas come from the plan. There is no structura
 ## More
 
 - Full report: [PDF, 8 pages](https://talukderfahim.github.io/Budget%20for%20Completing%20the%20Six-Story%20Building.pdf)
+- Group project by five students. Their names are in the report.
 - All my projects: https://talukderfahim.github.io/
