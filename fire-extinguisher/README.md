@@ -23,7 +23,7 @@ An infrared receiver sees the flame, a BC547 transistor switches on a small wate
 - **Fire:** the infrared light of the flame lets a current flow through D1. From about 70 µA, the voltage at R1 is high enough for the base of Q1 (about 0.65 V). The transistor switches on, the pump sprays water and the LED lights up.
 - **Fire out:** the current through D1 stops, and everything switches off again.
 
-R2 limits the base current and R3 the LED current. The pump, the battery, the LED, the infrared receiver, the resistors and the wire together cost 122 TK.
+R2 limits the base current and R3 the LED current. All parts together cost 125 TK.
 
 ## Simulation
 

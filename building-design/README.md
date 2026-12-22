@@ -32,14 +32,14 @@ DXF files open in AutoCAD and in free programs such as [LibreCAD](https://librec
 
 | Item | TK |
 |---|---:|
-| Construction of six floors, 900 sq ft each, at 2,098.32 TK per sq ft | 11,330,928 |
+| Construction of six floors, 1,626,060 TK each | 9,756,360 |
 | Foundation | 1,214,500 |
 | Excavation | 477,900 |
 | Labour | 440,260 |
 | Design and engineering | 300,550 |
-| **Whole building** | **13,764,138** |
+| **Whole building** | **12,189,570** |
 
-This is 2,294,023 TK per floor. The prices are from 2024.
+This is 2,031,595 TK per floor. The construction alone costs about 1,807 TK per sq ft. The prices are from 2024.
 
 ## If you use it
 
