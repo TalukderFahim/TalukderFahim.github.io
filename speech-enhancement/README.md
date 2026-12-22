@@ -1,4 +1,4 @@
-# Speech enhancement by spectral subtraction
+# Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters
 
 Reduces steady background noise in a recorded voice, in Python. All filters are written from their equations, without ready-made filter functions.
 

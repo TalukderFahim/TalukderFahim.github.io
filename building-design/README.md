@@ -1,4 +1,4 @@
-# Six-story building: floor plan, wiring and cost budget
+# Budget for Completing the Six-Story Building
 
 A piece of land is measured and divided, a floor with four bedrooms and its wiring is drawn in AutoCAD, and the cost of all six floors is calculated.
 

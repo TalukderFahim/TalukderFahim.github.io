@@ -1,4 +1,4 @@
-# Tone burst generator with 555 timer
+# Tone Burst Generator
 
 Press the button, and a short tone comes out of the speaker. An NE555 timer makes the tone, a 2N2222 transistor drives the speaker, and a capacitor keeps the tone going for a moment after the button is released.
 

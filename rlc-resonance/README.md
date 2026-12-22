@@ -1,4 +1,4 @@
-# Hybrid analog circuit and resonance analysis
+# Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques
 
 Simulates a circuit with a DC source, an AC source, an inductor, a capacitor with a load resistor, and a diode: operating point, transient response and frequency response.
 

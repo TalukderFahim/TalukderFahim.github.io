@@ -1,4 +1,4 @@
-# ECG noise removal and pulse rate estimation
+# Noise Removal and Pulse Rate Estimation from an ECG Signal
 
 Removes the noise from a real ECG recording in two ways, then measures the heart rate in two ways, in Python.
 

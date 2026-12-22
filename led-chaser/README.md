@@ -1,4 +1,4 @@
-# LED chaser with 555 timer and CD4017
+# LED Chaser Circuit Using 555 Timer IC + 4017 IC
 
 Ten LEDs light up one after another. An NE555 timer gives the clock, a CD4017 decade counter moves the light one LED further at every clock pulse, and a potentiometer sets the speed.
 

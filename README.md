@@ -15,17 +15,17 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 
 | Project | Language | Folder |
 |---|---|---|
-| 1-Bit Binary Comparator IC (180 nm CMOS) | LTspice | [`cmos-comparator`](cmos-comparator) |
-| DC Gear Motor Position Control Using PID | MATLAB | [`dc-motor-pid`](dc-motor-pid) |
-| ECG Noise Removal & Pulse Rate Estimation | Python | [`ecg-pulse-rate`](ecg-pulse-rate) |
-| Speech Enhancement via Spectral Subtraction | Python | [`speech-enhancement`](speech-enhancement) |
-| End-to-End BPSK System Simulation | Python | [`bpsk-ber-simulation`](bpsk-ber-simulation) |
-| IEEE 5-Bus Load Flow Analysis | MATLAB | [`ieee-5-bus-load-flow`](ieee-5-bus-load-flow) |
-| Hybrid Analog Circuit & Resonance Analysis | LTspice | [`rlc-resonance`](rlc-resonance) |
+| Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits | LTspice | [`cmos-comparator`](cmos-comparator) |
+| DC Gear Motor Position Control Using a PID Controller | MATLAB | [`dc-motor-pid`](dc-motor-pid) |
+| Noise Removal and Pulse Rate Estimation from an ECG Signal | Python | [`ecg-pulse-rate`](ecg-pulse-rate) |
+| Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters | Python | [`speech-enhancement`](speech-enhancement) |
+| End-to-End Digital Communication System Using Python | Python | [`bpsk-ber-simulation`](bpsk-ber-simulation) |
+| Load Flow Analysis Using Any Suitable Load Flow Method | MATLAB | [`ieee-5-bus-load-flow`](ieee-5-bus-load-flow) |
+| Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques | LTspice | [`rlc-resonance`](rlc-resonance) |
 | Automatic Fire Extinguisher System | KiCad | [`fire-extinguisher`](fire-extinguisher) |
-| LED Chaser Circuit (555 Timer + 4017 IC) | KiCad | [`led-chaser`](led-chaser) |
-| Tone Burst Generator (555 Timer) | KiCad | [`tone-burst-generator`](tone-burst-generator) |
-| 6-Story Building AutoCAD Design & Cost Budget | AutoCAD | [`building-design`](building-design) |
+| LED Chaser Circuit Using 555 Timer IC + 4017 IC | KiCad | [`led-chaser`](led-chaser) |
+| Tone Burst Generator | KiCad | [`tone-burst-generator`](tone-burst-generator) |
+| Budget for Completing the Six-Story Building | AutoCAD | [`building-design`](building-design) |
 
 ## Files
 

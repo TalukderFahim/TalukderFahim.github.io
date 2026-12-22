@@ -1253,7 +1253,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <div class="pc-h"><span class="pc-cat">VLSI IC design</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M23 16H38M55 8V1M55 24V31"/><path d="M38 8.5V23.5M43 5V27M43 8H55M43 24H55"/><path class="tip" d="M52 24L46.5 26.6L46.5 21.4Z"/></svg></div>
           <div class="feat-g">
             <div>
-              <h3>1-Bit Binary Comparator IC (180 nm CMOS)</h3>
+              <h3>Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits</h3>
               <p class="d">Designed a 16-transistor static CMOS 1-bit magnitude comparator using two inverters and three sized NOR2 gates for one-hot outputs, glitch-free on single-input changes. Verified via LTspice transient analysis, achieving a 184.5 ps worst-case propagation delay and 3.65 µW average power.</p>
             </div>
             <div class="kv">
@@ -1274,7 +1274,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <div class="pc-h"><span class="pc-cat">Control systems</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M12 16H19.5M48.5 16H56"/><path d="M23 16a11 11 0 1 0 22 0a11 11 0 1 0-22 0M23.2 12.5H19.5V19.5H23.2M44.8 12.5H48.5V19.5H44.8"/><text x="34" y="20.4">M</text></svg></div>
           <div class="feat-g">
             <div>
-              <h3>DC Gear Motor Position Control Using PID</h3>
+              <h3>DC Gear Motor Position Control Using a PID Controller</h3>
               <p class="d">Engineered a 100 Hz discrete PID position controller with anti-windup, integral separation, and 4×4 keypad set-point entry for a 12 V encoder gear motor. Validated in MATLAB/Simulink and Python, achieving a 75.3° phase margin, 2.2% overshoot, and 0.00° steady-state error under a 0.6 N·m load.</p>
             </div>
             <div class="kv">
@@ -1293,7 +1293,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
         <article id="ecg" class="pc" data-g="sig">
           <div class="pc-h"><span class="pc-cat">Biomedical DSP</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path d="M6 20H15c1.6 0 2-4 4-4s2.5 4 4.2 4H27l1.8 3L32.5 3.5 36.5 27.5 38.7 20H42c2.2 0 2.8-6.5 5.7-6.5S51.2 20 53 20H56"/></svg></div>
-          <h3>ECG Noise Removal &amp; Pulse Rate Estimation</h3>
+          <h3>Noise Removal and Pulse Rate Estimation from an ECG Signal</h3>
           <p class="d">Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.</p>
           <div class="kv"><div><p class="lbl">Heart rate</p><b>75.95<small>BPM</small></b></div><div><p class="lbl">From spectrum</p><b>75.00<small>BPM</small></b></div><div><p class="lbl">Mean RR interval</p><b>0.790<small>s</small></b></div><div><p class="lbl">Samples</p><b>65,536</b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>Recording with 128 samples per second, loaded from a MATLAB file.</li><li>4th-order bandpass from 0.5 to 45 Hz, applied without phase shift.</li><li>Wavelet denoising with sym4, four levels and soft thresholds.</li><li>Both ways give the same heart rate: the wavelet signal is smoother, the Butterworth filter simpler.</li></ul></details>
@@ -1304,8 +1304,8 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
         </article>
 
         <article id="speech" class="pc" data-g="sig">
-          <div class="pc-h"><span class="pc-cat">DSP sessional</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M18 13.5H28M18 18.5H28"/><path d="M28 11H34V21H28ZM34 11L43 4V28L34 21M47 11.5a6.5 6.5 0 0 1 0 9M51 7.5a12 12 0 0 1 0 17"/></svg></div>
-          <h3>Speech Enhancement via Spectral Subtraction</h3>
+          <div class="pc-h"><span class="pc-cat">Audio DSP</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M18 13.5H28M18 18.5H28"/><path d="M28 11H34V21H28ZM34 11L43 4V28L34 21M47 11.5a6.5 6.5 0 0 1 0 9M51 7.5a12 12 0 0 1 0 17"/></svg></div>
+          <h3>Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters</h3>
           <p class="d">Multi-stage DSP pipeline combining custom FIR bandpass filtering, STFT spectral subtraction, and IIR smoothing to suppress stationary background noise from recorded voice.</p>
           <div class="kv"><div><p class="lbl">FIR filter</p><b>401<small>taps</small></b></div><div><p class="lbl">Speech band</p><b>100–4000<small>Hz</small></b></div><div><p class="lbl">Frame length</p><b>1024<small>samples</small></b></div><div><p class="lbl">Recordings</p><b>3</b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>All filters written from the equations, without ready-made filter functions.</li><li>Noise estimated from the first 12 frames; over-subtraction 2.0, spectral floor 0.08.</li><li>A first-order low-pass at 3500 Hz smooths what is left.</li><li>Tested at home, beside a highway and in a busy street; the clearest result is beside the highway, where the noise is steady.</li></ul></details>
@@ -1317,7 +1317,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
         <article id="bpsk" class="pc" data-g="sig">
           <div class="pc-h"><span class="pc-cat">Communication systems</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M12 20H56M34 4V31"/><circle class="tip" cx="22" cy="20" r="3"/><circle class="tip" cx="46" cy="20" r="3"/><text x="22" y="12">0</text><text x="46" y="12">1</text></svg></div>
-          <h3>End-to-End BPSK System Simulation</h3>
+          <h3><span class="nw">End-to-End</span> Digital Communication System Using Python</h3>
           <p class="d">Modeled a complete BPSK digital communication link over an AWGN channel in Python, validating simulated Bit Error Rates against the theoretical curve (complementary error function).</p>
           <div class="kv"><div><p class="lbl">Bits per run</p><b>100,000</b></div><div><p class="lbl">Eb/N0 range</p><b>0–12<small>dB</small></b></div><div><p class="lbl">BER at 4 dB</p><b>0.01242</b></div><div><p class="lbl">In theory</p><b>0.01250</b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>The chain: random bits, modulator, noisy channel, threshold detector, error counter.</li><li>At 0 dB: 0.07804 simulated, 0.07865 calculated. At 8 dB: 0.00020 and 0.00019.</li><li>Fast array code with NumPy; from 10 dB on, 100,000 bits are too few to catch the rare errors.</li></ul></details>
@@ -1329,7 +1329,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
         <article id="load-flow" class="pc" data-g="pow">
           <div class="pc-h"><span class="pc-cat">Power system</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M22 16H34M34 9H51M34 23H51"/><path d="M3 16a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0-19 0"/><path class="bar" d="M34 4V28"/><text x="12.5" y="20.2">G</text><path class="tip" d="M56 9L50.5 11.6L50.5 6.4Z"/><path class="tip" d="M56 23L50.5 25.6L50.5 20.4Z"/></svg></div>
-          <h3>IEEE 5-Bus Load Flow Analysis</h3>
+          <h3>Load Flow Analysis Using Any Suitable Load Flow Method</h3>
           <p class="d">Evaluated steady-state behavior, bus voltage profiles, transmission line losses, and reactive power flow on an IEEE 5-bus network using PowerWorld Simulator.</p>
           <div class="kv"><div><p class="lbl">Lines</p><b>7</b></div><div><p class="lbl">Load</p><b>130<small>MW</small></b></div><div><p class="lbl">Nominal voltage</p><b>138<small>kV</small></b></div><div><p class="lbl">Lowest voltage</p><b>0.950<small>pu</small></b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>One slack bus, one generator bus and three load buses.</li><li>The slack bus is held at 1.06 pu; bus 5, at the far end, has the lowest voltage.</li><li>The high reactive load of 190 MVAr is what pulls the voltages down.</li><li>Recommendation: capacitor banks at the critical buses.</li></ul></details>
@@ -1341,7 +1341,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
         <article id="rlc" class="pc" data-g="ckt">
           <div class="pc-h"><span class="pc-cat">Circuit simulation</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M14 3V28H56M35.5 11V28"/><path d="M16.5 25.5C27 24.5 30.5 21 32.6 12.5C33.7 8 34.4 6 35.5 6S37.3 8 38.4 12.5C40.5 21 44 24.5 54.5 25.5"/></svg></div>
-          <h3>Hybrid Analog Circuit &amp; Resonance Analysis</h3>
+          <h3>Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques</h3>
           <p class="d">Analyzed transient behavior, DC operating points, AC frequency sweeps, and parametric damping factors of RLC diode networks using NI Multisim.</p>
           <div class="kv"><div><p class="lbl">AC source</p><b>1<small>kHz</small></b></div><div><p class="lbl">Capacitor, DC</p><b>2.5<small>V</small></b></div><div><p class="lbl">Inductor current</p><b>2.5<small>mA</small></b></div><div><p class="lbl">R sweep</p><b>0.1–2<small>kΩ</small></b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>The 1N4148 diode is reverse-biased at the operating point and carries no current.</li><li>With the AC source on, the capacitor voltage swings as a sine wave around its DC value.</li><li>Sweep over 100 Ω, 500 Ω, 1 kΩ and 2 kΩ: more resistance gives more damping and a narrower band.</li></ul></details>
@@ -1365,7 +1365,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
         <article id="led-chaser" class="pc" data-g="ckt">
           <div class="pc-h"><span class="pc-cat">Digital logic</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M21 8.5H27M21 13.5H27M21 18.5H27M21 23.5H27M50 8.5H56M50 13.5H56M50 18.5H56M50 23.5H56"/><path d="M27 4.5H50V27.5H27Z"/><text class="sm" x="38.5" y="19.7">555</text></svg></div>
-          <h3>LED Chaser Circuit (555 Timer + 4017 IC)</h3>
+          <h3>LED Chaser Circuit Using 555 Timer IC + 4017 IC</h3>
           <p class="d">Built and simulated an astable multivibrator clock circuit (555 Timer) coupled with a CD4017 decade counter IC to achieve sequential LED chasing patterns.</p>
           <div class="kv"><div><p class="lbl">LEDs</p><b>10</b></div><div><p class="lbl">Battery</p><b>9<small>V</small></b></div><div><p class="lbl">Parts cost</p><b>275<small>TK</small></b></div><div><p class="lbl">My role</p><b>Project lead</b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>Each clock pulse moves the counter one output further.</li><li>Only one of the ten outputs is high at a time, so the light walks along the row.</li><li>A potentiometer sets the speed; resistors protect the LEDs.</li><li>Simulated in Proteus, then built on a breadboard.</li></ul></details>
@@ -1377,7 +1377,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
         <article id="tone-burst" class="pc" data-g="ckt">
           <div class="pc-h"><span class="pc-cat">Audio electronics</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M2 24H12M44 24H54"/><path d="M12 24V8H16V24H20V8H24V24H28V8H32V24H36V8H40V24H44"/></svg></div>
-          <h3>Tone Burst Generator (555 Timer)</h3>
+          <h3>Tone Burst Generator</h3>
           <p class="d">Built a push-button tone generator on veroboard: an NE555 timer in astable mode produces the tone, and a 2N2222 transistor drives the speaker.</p>
           <div class="kv"><div><p class="lbl">Battery</p><b>9<small>V</small></b></div><div><p class="lbl">Speaker</p><b>8<small>Ω</small></b></div><div><p class="lbl">Resistors</p><b>0.1–100<small>kΩ</small></b></div><div><p class="lbl">Parts cost</p><b>187<small>TK</small></b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>Pressing the button lifts the reset pin of the timer, and the tone starts.</li><li>A 100 µF capacitor keeps the tone going for a moment after the button is released.</li><li>The transistor supplies the current for the speaker.</li></ul></details>
@@ -1389,7 +1389,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
         <article id="building-design" class="pc" data-g="oth">
           <div class="pc-h"><span class="pc-cat">Civil engineering</span></div>
-          <h3>6-Story Building AutoCAD Design &amp; Cost Budget</h3>
+          <h3>Budget for Completing the <span class="nw">Six-Story</span> Building</h3>
           <p class="d">Calculated Mouza map area, designed a <span class="nw">4-bed</span> floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a <span class="nw">6-story</span> building.</p>
           <div class="kv"><div><p class="lbl">Plan size</p><b>50 × 44<small>ft</small></b></div><div><p class="lbl">Land</p><b>25,860<small>sq ft</small></b></div><div><p class="lbl">Road</p><b>24<small>ft</small></b></div><div><p class="lbl">Cost rate</p><b>1,807<small>TK/sq ft</small></b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>Four bedrooms, dining area, kitchen, three toilets and a balcony on one floor.</li><li>The largest room is the dining area with 23 × 12 ft.</li><li>The budget lists materials, work, foundation, excavation, labour and design.</li></ul></details>

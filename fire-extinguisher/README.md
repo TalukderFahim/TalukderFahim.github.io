@@ -1,4 +1,4 @@
-# Automatic fire extinguisher
+# Automatic Fire Extinguisher System
 
 An infrared receiver sees the flame, a BC547 transistor switches on a small water pump, and a green LED lights up. Once the fire is out, the system goes back to standby by itself. It needs no microcontroller and no program.
 

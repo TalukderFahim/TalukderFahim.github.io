@@ -1,4 +1,4 @@
-# BPSK bit error rate simulation
+# End-to-End Digital Communication System Using Python
 
 A complete digital link in Python: random bits, BPSK modulation, a channel with white Gaussian noise (AWGN), a threshold detector and an error counter. The measured bit error rate (BER) is compared with the theoretical curve.
 

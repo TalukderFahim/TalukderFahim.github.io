@@ -1,4 +1,4 @@
-# IEEE 5-bus load flow analysis
+# Load Flow Analysis Using Any Suitable Load Flow Method
 
 Calculates the voltages, power flows and losses in a 138 kV network with two generators, four loads and seven lines.
 

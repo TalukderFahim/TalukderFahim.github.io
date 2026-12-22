@@ -1,4 +1,4 @@
-# DC gear motor position control with PID
+# DC Gear Motor Position Control Using a PID Controller
 
 A Simulink model that turns the shaft of a 12 V gear motor to an angle typed on a 4×4 keypad and holds it there under load. This is a simulation; no hardware was built.
 

@@ -1,4 +1,4 @@
-# 1-bit binary comparator IC
+# Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits
 
 Compares two bits, A and B, and switches on exactly one of three outputs: A>B, A=B or A<B. Designed at transistor level in 180 nm CMOS with 16 transistors and simulated in LTspice.
 
