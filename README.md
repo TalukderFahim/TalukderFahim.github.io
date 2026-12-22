@@ -32,7 +32,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 | File | What it is |
 |---|---|
 | `index.html` | The whole website: content, styles and scripts in one file |
-| `Picsart_26-04-09_15-19-53-458.jpg` | Portrait |
+| `Fahim's website photo.jpg` | Portrait |
 | `*.pdf` | Project reports, named like the projects and linked from the project cards |
 | `cmos-comparator/`, `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/`, `ieee-5-bus-load-flow/`, `rlc-resonance/`, `fire-extinguisher/`, `led-chaser/`, `tone-burst-generator/`, `building-design/` | Code, figures and descriptions of these projects |
 
