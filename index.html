@@ -746,6 +746,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 .rules li.rv.in::after{transform:rotate(42deg);transition:transform .35s cubic-bezier(.3,1.6,.5,1) calc(var(--d,0s)*2 + .45s)}
 
 .docs{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-width:640px){.docs{width:100%;gap:6px}.docs .doc{flex:1 1 auto}}
 /* large project cards have their notes in two columns; a last card without a neighbour (.wide, set by the script) fills the row */
 @media screen and (min-width:900px){
   .feat .more ul,.wide .more ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
@@ -1263,7 +1264,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <details class="more" open><summary>How it was done</summary><ul><li>Three CMOS structures compared: the chosen one is the smallest, the other two need 20 transistors.</li><li>Works from 1.8 V with a load of 10 fF on each output; the total gate area is 2.59 µm².</li><li>The series PMOS transistors are twice as wide, so every gate pulls up as strongly as it pulls down.</li><li>All four input combinations checked in an 80 ns run: the fastest path takes 67.1 ps, one cycle about 146 fJ.</li></ul></details>
           <div class="pc-f">
             <ul class="chips"><li>LTspice</li><li>180 nm CMOS</li><li>Static logic design</li></ul>
-            <a class="doc" href="Vlsi%20CEP%20Report%20Group-04%20(1).pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>13 pages · 531 KB</small></span></a>
+            <div class="docs"><a class="doc" href="Vlsi%20CEP%20Report%20Group-04%20(1).pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>13 pages · 531 KB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/cmos-comparator" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View circuit<small>LTspice</small></span></a></div>
           </div>
         </article>
 

@@ -15,6 +15,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 
 | Project | Language | Folder |
 |---|---|---|
+| 1-Bit Binary Comparator IC (180 nm CMOS) | LTspice | [`cmos-comparator`](cmos-comparator) |
 | DC Gear Motor Position Control Using PID | MATLAB | [`dc-motor-pid`](dc-motor-pid) |
 | ECG Noise Removal & Pulse Rate Estimation | Python | [`ecg-pulse-rate`](ecg-pulse-rate) |
 | Speech Enhancement via Spectral Subtraction | Python | [`speech-enhancement`](speech-enhancement) |
@@ -27,7 +28,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 | `index.html` | The whole website: content, styles and scripts in one file |
 | `Picsart_26-04-09_15-19-53-458.jpg` | Portrait |
 | `*.pdf` | Project reports, linked from the project cards |
-| `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/` | Code, figures and descriptions of these projects |
+| `cmos-comparator/`, `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/` | Code, figures and descriptions of these projects |
 
 ## How to change it
 
