@@ -4,7 +4,7 @@ Ten LEDs light up one after another. An NE555 timer gives the clock, a CD4017 de
 
 ![The circuit on the breadboard with a 9 V battery, the two ICs, the potentiometer and the row of LEDs](photo.jpg)
 
-**About these files:** the project was simulated in Proteus and built on a breadboard. The files here were drawn later from the report. The timing parts are those of the Proteus simulation; the LED resistor and the grounded reset pin are from the circuit diagram.
+**About these files:** the project was simulated in Proteus and built on a breadboard. The files here were drawn later from the report. Unlike the Proteus picture in the report, they include the LED resistor and the grounded reset pin.
 
 ## Files
 
