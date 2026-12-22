@@ -12,7 +12,7 @@ Reduces steady background noise in a recorded voice, in Python. All filters are 
 | 2. Spectral subtraction | Takes the noise spectrum from the first 12 frames and subtracts it from every frame. The phase stays unchanged. | Frames of 1024 samples with half overlap, `alpha = 2`, `beta = 0.08` |
 | 3. IIR low-pass | Smooths what is left | First order, designed for 3500 Hz |
 
-`alpha` is how many times the noise is subtracted. `beta` is the share of the signal that always stays, so that no single tones are left behind.
+`alpha` is how many times the noise is subtracted. `beta` is the share of the signal that always stays. It reduces the leftover tones known as musical noise.
 
 ## Run it
 
