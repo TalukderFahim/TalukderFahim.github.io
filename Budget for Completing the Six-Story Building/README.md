@@ -74,5 +74,5 @@ Wall lengths, doors, windows and areas come from the plan. There is no structura
 ## More
 
 - Full report: [PDF, 8 pages](https://talukderfahim.github.io/Budget%20for%20Completing%20the%20Six-Story%20Building.pdf)
-- Group project by five students. Their names are in the report.
+- Group project by five students. Their names are in the report. The plans belong to the whole group, so please ask before you use them.
 - All my projects: https://talukderfahim.github.io/

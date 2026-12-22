@@ -47,5 +47,5 @@ Exactly one output is on for every input combination, and there are no glitches 
 ## More
 
 - Full report: [PDF, 13 pages](https://talukderfahim.github.io/Design%20of%20an%20Integrated%20Circuit%20%28IC%29%20for%20Comparison%20of%20Two%20Binary%20Digits.pdf)
-- Group project by two students. Their names are in the report.
+- Group project by two students. Their names are in the report. The circuit file belongs to the whole group, so please ask before you use it.
 - All my projects: https://talukderfahim.github.io/

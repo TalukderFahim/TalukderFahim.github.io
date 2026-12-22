@@ -50,4 +50,5 @@ The first line is this circuit. In the simulation the button is pressed for 0.3 
 ## More
 
 - Full report: [PDF, 4 pages](https://talukderfahim.github.io/Tone%20Burst%20Generator.pdf)
+- The circuit files may be used under the [MIT License](../LICENSE).
 - All my projects: https://talukderfahim.github.io/

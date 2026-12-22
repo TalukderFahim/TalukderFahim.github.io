@@ -45,4 +45,5 @@ The report has no measured currents, so the simulation uses typical values: a BC
 
 - Full report: [PDF, 6 pages](https://talukderfahim.github.io/Automatic%20Fire%20Extinguisher%20System.pdf)
 - Group project by two students. Their names are in the report.
+- The circuit files may be used under the [MIT License](../LICENSE).
 - All my projects: https://talukderfahim.github.io/

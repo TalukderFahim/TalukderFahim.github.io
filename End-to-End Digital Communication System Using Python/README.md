@@ -42,4 +42,5 @@ These are the values from the report. The bits and the noise are random, so ever
 ## More
 
 - Full report: [PDF, 6 pages](https://talukderfahim.github.io/End-to-End%20Digital%20Communication%20System%20Using%20Python.pdf)
+- The code may be used under the [MIT License](../LICENSE).
 - All my projects: https://talukderfahim.github.io/

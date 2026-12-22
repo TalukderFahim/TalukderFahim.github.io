@@ -51,4 +51,5 @@ The file holds 162 recordings: 96 with arrhythmia, 30 with congestive heart fail
 ## More
 
 - Full report: [PDF, 11 pages](https://talukderfahim.github.io/Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal.pdf)
+- The code may be used under the [MIT License](../LICENSE).
 - All my projects: https://talukderfahim.github.io/
