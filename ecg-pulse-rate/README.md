@@ -50,5 +50,5 @@ The file holds 162 recordings: 96 with arrhythmia, 30 with congestive heart fail
 
 ## More
 
-- Full report: [PDF, 11 pages](https://talukderfahim.github.io/open%20ended%20lab%20DSP.pdf)
+- Full report: [PDF, 12 pages](https://talukderfahim.github.io/open%20ended%20lab%20DSP.pdf), correction on the last page
 - All my projects: https://talukderfahim.github.io/
