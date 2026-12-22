@@ -1,0 +1,43 @@
+* Automatic fire extinguisher: infrared sensor, BC547 transistor and water pump
+* Rebuilt from the project report. Run with: ngspice -b fire_extinguisher.cir
+* The report has no measured currents. Transistor, LED, sensor and pump have typical values.
+
+VBAT  plus 0 3.7
+
+* D1, infrared photodiode in reverse direction. The light drives a current from plus to node s.
+D1    s plus DIR
+ILIGHT plus s 0
+R1    s 0 10k
+R2    s b 1k
+Q1    c b 0 BC547B
+
+* Water pump: about 150 mA at 3.7 V
+RPUMP plus m 25
+LPUMP m c 1m
+
+* Green LED, parallel to the pump
+R3    plus a 220
+D2    a c LEDGREEN
+
+.model DIR      D(IS=0.5n N=1.2)
+.model LEDGREEN D(IS=1.07E-19 N=2 RS=8)
+.model BC547B   NPN(IS=2.4E-14 NF=1.008 BF=294 ISE=3.5E-15 NE=1.54 IKF=0.136 VAF=63 RB=1 RC=0.85 RE=0.47 CJE=13.6P CJC=3.7P TF=0.44N)
+
+.control
+set noaskquit
+echo "Standby: no infrared light"
+op
+let standby_uA = -i(vbat) * 1e6
+print standby_uA v(c)
+dc ILIGHT 0 2m 1u
+let pump_mA = (v(plus) - v(m)) / 25 * 1e3
+let led_mA = (v(plus) - v(a)) / 220 * 1e3
+echo "Sensor current (in ampere) at which the pump starts and at which it gets 50 mA and 100 mA"
+meas dc pump_starts WHEN pump_mA=1
+meas dc pump_50mA WHEN pump_mA=50
+meas dc pump_100mA WHEN pump_mA=100
+echo "Sensor current (in ampere) at which the LED lights up"
+meas dc led_starts WHEN led_mA=1
+quit
+.endc
+.end
