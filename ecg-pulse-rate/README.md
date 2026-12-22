@@ -43,7 +43,7 @@ It prints the four heart rates and shows the figure.
 
 ## Data
 
-The script uses the first recording in the file. It comes from the [MIT-BIH Arrhythmia Database](https://www.physionet.org/content/mitdb/) on PhysioNet and was prepared by MathWorks. The data are not part of this repository, because they have their own licence.
+The file holds 162 recordings: 96 with arrhythmia, 30 with congestive heart failure and 36 with normal rhythm. The script uses the first one. It comes from the [MIT-BIH Arrhythmia Database](https://www.physionet.org/content/mitdb/) on PhysioNet and was prepared by MathWorks. The data are not part of this repository, because they have their own licence.
 
 - Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database. IEEE Eng in Med and Biol 20(3):45-50, 2001.
 - Goldberger AL et al. PhysioBank, PhysioToolkit, and PhysioNet. Circulation 101(23):e215-e220, 2000.
