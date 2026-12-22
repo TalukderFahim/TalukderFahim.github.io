@@ -1,0 +1,64 @@
+* Tone burst generator with NE555 and 2N2222
+* Rebuilt from the project report. Run with: ngspice -b tone_burst.cir
+
+.param rtone=47k      ; R2 sets the tone: a smaller value makes it higher
+.param rhold=10k      ; R4 sets how long the tone goes on after the button is released
+
+VBAT vcc 0 9
+
+* Push button, pressed from 0.1 s to 0.4 s. C2 keeps the reset pin high for a while.
+VB   press 0 PULSE(0 1 0.1 1m 1m 0.3 100)
+S1   vcc rst press 0 BUTTON
+R3   rst hold 4.7k
+R4   hold 0 {rhold}
+C2   hold 0 100u IC=0
+
+* Tone: R1, R2 and C1
+R1   vcc dis 1k
+R2   dis cap {rtone}
+C1   cap 0 10n IC=0
+C3   ctrl 0 10n
+XU1  0 cap out rst ctrl cap dis vcc NE555
+
+* Transistor and speaker
+R5   out b 100k
+R6   vcc c 100
+Q1   c b e Q2N2222
+RLS1 e 0 8
+
+.options method=gear
+.model BUTTON SW(VT=0.5 VH=0.1 RON=0.1 ROFF=1G)
+.model Q2N2222 NPN(IS=14.34F BF=255.9 VAF=74.03 IKF=0.2847 ISE=14.34F NE=1.307 BR=6.092 RB=10 RC=1 CJE=22.01P CJC=7.306P TF=411.1P TR=46.91N)
+
+* Timer: voltage divider, two comparators, flip-flop, output and discharge switch. The reset pin works below 0.7 V.
+*               1   2    3   4     5    6     7   8
+.subckt NE555 gnd trig out reset ctrl thres dis vcc
+RA vcc  ctrl 5k
+RB ctrl low  5k
+RC low  gnd  5k
+BQ q 0 V = v(reset,gnd) < 0.7 ? 0 : (v(trig,gnd) < v(low,gnd) ? 1 : (v(thres,gnd) > v(ctrl,gnd) ? 0 : (v(qd) > 0.5 ? 1 : 0)))
+RQ q qd 1k
+CQ qd 0 1n
+BO o gnd V = v(qd) > 0.5 ? v(vcc,gnd) - 1.4 : 0.1
+RO o out 10
+BN off 0 V = 1 - v(qd)
+SD dis gnd off 0 SWDIS
+.model SWDIS SW(VT=0.5 VH=0.1 RON=10 ROFF=100Meg)
+.ends
+
+.control
+set noaskquit
+tran 5u 3 0 5u uic
+echo "Tone: length of one period and frequency"
+meas tran period TRIG v(out) VAL=4 RISE=100 TARG v(out) VAL=4 RISE=101
+let frequency = 1 / period
+print frequency
+echo "The tone starts and ends (in seconds)"
+meas tran tone_starts WHEN v(out)=4 RISE=1
+meas tran tone_ends WHEN v(out)=4 FALL=LAST
+let speaker_mA = v(e) / 8 * 1000
+echo "Peak current of the speaker in mA"
+meas tran speaker_peak MAX speaker_mA from=0.2 to=0.3
+quit
+.endc
+.end

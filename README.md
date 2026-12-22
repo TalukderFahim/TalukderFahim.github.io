@@ -24,6 +24,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 | Hybrid Analog Circuit & Resonance Analysis | LTspice | [`rlc-resonance`](rlc-resonance) |
 | Automatic Fire Extinguisher System | KiCad | [`fire-extinguisher`](fire-extinguisher) |
 | LED Chaser Circuit (555 Timer + 4017 IC) | KiCad | [`led-chaser`](led-chaser) |
+| Tone Burst Generator (555 Timer) | KiCad | [`tone-burst-generator`](tone-burst-generator) |
 | 6-Story Building AutoCAD Design & Cost Budget | AutoCAD | [`building-design`](building-design) |
 
 ## Files
@@ -33,7 +34,7 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 | `index.html` | The whole website: content, styles and scripts in one file |
 | `Picsart_26-04-09_15-19-53-458.jpg` | Portrait |
 | `*.pdf` | Project reports, linked from the project cards |
-| `cmos-comparator/`, `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/`, `ieee-5-bus-load-flow/`, `rlc-resonance/`, `fire-extinguisher/`, `led-chaser/`, `building-design/` | Code, figures and descriptions of these projects |
+| `cmos-comparator/`, `dc-motor-pid/`, `ecg-pulse-rate/`, `speech-enhancement/`, `bpsk-ber-simulation/`, `ieee-5-bus-load-flow/`, `rlc-resonance/`, `fire-extinguisher/`, `led-chaser/`, `tone-burst-generator/`, `building-design/` | Code, figures and descriptions of these projects |
 
 ## How to change it
 

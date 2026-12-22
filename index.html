@@ -1239,10 +1239,10 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
       <p class="sec-lead">Featured engineering projects, Python simulations, and hardware prototypes.</p>
 
       <div class="flt" role="group" aria-label="Filter projects">
-        <button type="button" data-f="all" aria-pressed="true">All<span>10</span></button>
+        <button type="button" data-f="all" aria-pressed="true">All<span>11</span></button>
         <button type="button" data-f="sig" aria-pressed="false">Signals &amp; comms<span>3</span></button>
         <button type="button" data-f="pow" aria-pressed="false">Power &amp; control<span>2</span></button>
-        <button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>4</span></button>
+        <button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>5</span></button>
         <button type="button" data-f="oth" aria-pressed="false">Other<span>1</span></button>
       </div>
       <p id="flt-live" class="sr-only" aria-live="polite"></p>
@@ -1372,6 +1372,18 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           <div class="pc-f">
             <ul class="chips"><li>NE555 timer</li><li>CD4017 IC</li><li>Breadboard</li></ul>
             <div class="docs"><a class="doc" href="PROJECT-dld%20report.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>10 pages · 348 KB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/led-chaser" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View circuit<small>KiCad</small></span></a></div>
+          </div>
+        </article>
+
+        <article id="tone-burst" class="pc" data-g="ckt">
+          <div class="pc-h"><span class="pc-cat">Audio electronics</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M2 24H12M44 24H54"/><path d="M12 24V8H16V24H20V8H24V24H28V8H32V24H36V8H40V24H44"/></svg></div>
+          <h3>Tone Burst Generator (555 Timer)</h3>
+          <p class="d">Built a push-button tone generator on veroboard: an NE555 timer in astable mode produces the tone, and a 2N2222 transistor drives the speaker.</p>
+          <div class="kv"><div><p class="lbl">Battery</p><b>9<small>V</small></b></div><div><p class="lbl">Speaker</p><b>8<small>Ω</small></b></div><div><p class="lbl">Resistors</p><b>0.1–100<small>kΩ</small></b></div><div><p class="lbl">Parts cost</p><b>187<small>TK</small></b></div></div>
+          <details class="more"><summary>How it was done</summary><ul><li>Pressing the button lifts the reset pin of the timer, and the tone starts.</li><li>A 100 µF capacitor keeps the tone going for a moment after the button is released.</li><li>The transistor supplies the current for the speaker.</li></ul></details>
+          <div class="pc-f">
+            <ul class="chips"><li>NE555 timer</li><li>2N2222</li><li>Veroboard</li></ul>
+            <div class="docs"><a class="doc" href="Tone%20burst%20generator%20ET53.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>4 pages · 284 KB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/tone-burst-generator" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View circuit<small>KiCad</small></span></a></div>
           </div>
         </article>
 
