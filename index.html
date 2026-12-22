@@ -747,6 +747,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
 .docs{display:flex;flex-wrap:wrap;gap:8px}
 @media (max-width:640px){.docs{width:100%;gap:6px}.docs .doc{flex:1 1 auto}}
+@media print{.docs{flex:none}}
 /* large project cards have their notes in two columns; a last card without a neighbour (.wide, set by the script) fills the row */
 @media screen and (min-width:900px){
   .feat .more ul,.wide .more ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
@@ -1230,18 +1231,18 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
          To add a project, copy one <article class="pc" ...> ... </article> block,
          give it a new id and set data-g to its filter group:
          sig (Signals & comms), pow (Power & control), ckt (Circuits & hardware)
-         or oth (Research & other). The counts on the filter buttons update by themselves. -->
+         or oth (Other). The counts on the filter buttons update by themselves. -->
     <section id="projects" class="sheet dusk" aria-labelledby="h-projects">
       <p class="plate"><svg class="sld" viewBox="0 0 60 88" aria-hidden="true" focusable="false"><path class="s" d="M30 3V8M30 20V85M30 36H47M30 52H13M30 68H47"/><path class="tip" d="M53 36l-8-3.6v7.2zM7 52l8-3.6v7.2zM53 68l-8-3.6v7.2z"/><rect class="cb" x="24" y="8" width="12" height="12"/><circle class="tip" cx="30" cy="36" r="2.2"/><circle class="tip" cx="30" cy="52" r="2.2"/><circle class="tip" cx="30" cy="68" r="2.2"/></svg><b>Distribution line</b><span>11 kV</span></p>
       <header class="sec-h"><span class="sec-n">5</span><h2 id="h-projects">Projects</h2><p class="lbl sec-k">Application notes</p></header>
-      <p class="sec-lead">Featured engineering projects, Python simulations, hardware prototypes, and research presentations.</p>
+      <p class="sec-lead">Featured engineering projects, Python simulations, and hardware prototypes.</p>
 
       <div class="flt" role="group" aria-label="Filter projects">
-        <button type="button" data-f="all" aria-pressed="true">All<span>11</span></button>
+        <button type="button" data-f="all" aria-pressed="true">All<span>10</span></button>
         <button type="button" data-f="sig" aria-pressed="false">Signals &amp; comms<span>3</span></button>
         <button type="button" data-f="pow" aria-pressed="false">Power &amp; control<span>2</span></button>
         <button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>4</span></button>
-        <button type="button" data-f="oth" aria-pressed="false">Research &amp; other<span>2</span></button>
+        <button type="button" data-f="oth" aria-pressed="false">Other<span>1</span></button>
       </div>
       <p id="flt-live" class="sr-only" aria-live="polite"></p>
 
@@ -1373,22 +1374,10 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           </div>
         </article>
 
-        <article id="hydrogen-storage" class="pc" data-g="oth">
-          <div class="pc-h"><span class="pc-cat">Research study</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path d="M24.9 14.2L18.9 17.7L18.9 24.7L25 28.2L31 24.7L31 17.7L24.9 14.2L24.9 7.2L31 3.7L37.1 7.2L37.1 14.2L31 17.7M31 24.7L37.1 28.2L43.1 24.7L43.1 17.7L37.1 14.2M37.1 7.2L43.1 3.7L49.2 7.2L49.2 14.2L43.1 17.7M43.1 24.7L49.2 28.2L55.3 24.7L55.3 17.7L49.2 14.2"/></svg></div>
-          <h3>DFT Approaches for Hydrogen Storage in Graphene</h3>
-          <p class="d">Evaluated Density Functional Theory (DFT) transition metal decoration and vacancy defects in graphene (DVG-4-Ti) for optimal ambient hydrogen storage.</p>
-          <div class="kv"><div><p class="lbl">Energy density</p><b>142<small>MJ/kg</small></b></div><div><p class="lbl">Best binding</p><b>−0.2 to −0.6<small>eV</small></b></div><div><p class="lbl">H₂ molecules</p><b>up to 9</b></div><div><p class="lbl">Storage target</p><b>5.5<small>wt.%</small></b></div></div>
-          <details class="more"><summary>How it was done</summary><ul><li>Based on published work (Cruz-Martínez et al., Molecules, 2024).</li><li>Decoration, doping and vacancies compared as ways to hold hydrogen on graphene.</li><li>Key finding: DVG-4-Ti stays in the best binding range for all nine molecules.</li></ul></details>
-          <div class="pc-f">
-            <ul class="chips"><li>DFT analysis</li><li>Materials Studio</li><li>Research review</li></ul>
-            <a class="doc" href="ET233053%20Presentation%20Slide.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>6 slides · 409 KB</small></span></a>
-          </div>
-        </article>
-
         <article id="building-design" class="pc" data-g="oth">
           <div class="pc-h"><span class="pc-cat">Civil engineering</span></div>
           <h3>6-Story Building AutoCAD Design &amp; Cost Budget</h3>
-          <p class="d">Calculated Mouza map area, designed a 4-bed floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a 6-story building.</p>
+          <p class="d">Calculated Mouza map area, designed a <span class="nw">4-bed</span> floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a <span class="nw">6-story</span> building.</p>
           <div class="kv"><div><p class="lbl">Plan size</p><b>50 × 44<small>ft</small></b></div><div><p class="lbl">Land</p><b>25,860<small>sq ft</small></b></div><div><p class="lbl">Road</p><b>24<small>ft</small></b></div><div><p class="lbl">Cost rate</p><b>2,098<small>TK/sq ft</small></b></div></div>
           <details class="more"><summary>How it was done</summary><ul><li>Four bedrooms, dining area, kitchen, three toilets and a balcony on one floor.</li><li>The largest room is the dining area with 23 × 12 ft.</li><li>The budget lists materials, work, foundation, excavation, labour and design.</li></ul></details>
           <div class="pc-f">
