@@ -1300,10 +1300,10 @@ h1 .pre{display:block;margin-bottom:.17em;font-size:.46em;font-weight:500;letter
       <p class="sec-lead">Featured engineering projects, Python simulations, and hardware prototypes.</p>
 
       <div class="flt" role="group" aria-label="Filter projects">
-        <button type="button" data-f="all" aria-pressed="true">All<span>11</span></button>
+        <button type="button" data-f="all" aria-pressed="true">All<span>12</span></button>
         <button type="button" data-f="sig" aria-pressed="false">Signals &amp; comms<span>3</span></button>
         <button type="button" data-f="pow" aria-pressed="false">Power &amp; control<span>2</span></button>
-        <button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>5</span></button>
+        <button type="button" data-f="ckt" aria-pressed="false">Circuits &amp; hardware<span>6</span></button>
         <button type="button" data-f="oth" aria-pressed="false">Other<span>1</span></button>
       </div>
       <p id="flt-live" class="sr-only" aria-live="polite"></p>
@@ -1352,15 +1352,15 @@ h1 .pre{display:block;margin-bottom:.17em;font-size:.46em;font-weight:500;letter
           </div>
         </article>
 
-        <article id="ecg" class="pc" data-g="sig">
-          <div class="pc-h"><span class="pc-cat">Biomedical DSP</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path d="M6 20H15c1.6 0 2-4 4-4s2.5 4 4.2 4H27l1.8 3L32.5 3.5 36.5 27.5 38.7 20H42c2.2 0 2.8-6.5 5.7-6.5S51.2 20 53 20H56"/></svg></div>
-          <h3>Noise Removal and Pulse Rate Estimation from an ECG Signal</h3>
-          <p class="d">Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.</p>
-          <div class="kv"><div><p class="lbl">Heart rate</p><b>75.95<small>BPM</small></b></div><div><p class="lbl">From spectrum</p><b>75.00<small>BPM</small></b></div><div><p class="lbl">Mean RR interval</p><b>0.790<small>s</small></b></div><div><p class="lbl">Samples</p><b>65,536</b></div></div>
-          <details class="more"><summary>How it was done</summary><ul><li>Recording with 128 samples per second, loaded from a MATLAB file.</li><li>4th-order bandpass from 0.5 to 45&nbsp;Hz, applied without phase shift.</li><li>Wavelet denoising with sym4, four levels and soft thresholds.</li><li>Both ways give the same heart rate: the wavelet signal is smoother, the Butterworth filter simpler.</li></ul></details>
+        <article id="scr-quiz" class="pc" data-g="ckt">
+          <div class="pc-h"><span class="pc-cat">Power electronics</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path class="wr" d="M2 13H20M35 13H54M44 23V31"/><path d="M20 4V22L35 13ZM35 4V22M35 13L44 23"/></svg></div>
+          <h3>Design of an <span class="nw">SCR-Based</span> <span class="nw">Fastest Finger First</span> Quiz System with a Custom <span class="nw">AC-DC</span> Linear Power Supply</h3>
+          <p class="d">Designed, simulated and built a quiz system for two players without a microcontroller: the first press latches an SCR, and a transistor interlock blocks the other player. It runs on its own linear power supply.</p>
+          <div class="kv"><div><p class="lbl">Mains input</p><b>220<small>V AC</small></b></div><div><p class="lbl">Output</p><b>9<small>V DC</small></b></div><div><p class="lbl">Load current</p><b>7.67<small>mA</small></b></div><div><p class="lbl">Parts cost</p><b>401<small>TK</small></b></div></div>
+          <details class="more"><summary>How it was done</summary><ul><li>The SCR stays on by itself after the press, so its LED keeps showing who was first.</li><li>The same SCR switches on a transistor that holds the other gate near 0&nbsp;V, so a later press does nothing.</li><li>The reset button interrupts the 9&nbsp;V line, and the SCR switches off.</li><li>Simulated in Proteus, then soldered on a perforated board.</li></ul></details>
           <div class="pc-f">
-            <ul class="chips"><li>Python</li><li>PyWavelets</li><li>SciPy</li></ul>
-            <div class="docs"><a class="doc" href="Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>11 pages · 697 KB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View code<small>Python</small></span></a></div>
+            <ul class="chips"><li>Proteus</li><li>SCR</li><li>LM7809</li></ul>
+            <div class="docs"><a class="doc" href="Design%20of%20an%20SCR-Based%20Fastest%20Finger%20First%20Quiz%20System%20with%20a%20Custom%20AC-DC%20Linear%20Power%20Supply.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>8 pages · 691 KB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/Design%20of%20an%20SCR-Based%20Fastest%20Finger%20First%20Quiz%20System%20with%20a%20Custom%20AC-DC%20Linear%20Power%20Supply" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View circuit<small>KiCad</small></span></a></div>
           </div>
         </article>
 
@@ -1373,6 +1373,18 @@ h1 .pre{display:block;margin-bottom:.17em;font-size:.46em;font-weight:500;letter
           <div class="pc-f">
             <ul class="chips"><li>Python</li><li>STFT</li><li>FIR/IIR</li></ul>
             <div class="docs"><a class="doc" href="Speech%20Enhancement%20Using%20Spectral%20Subtraction%20with%20FIR%20and%20IIR%20Filters.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>20 pages · 1.0 MB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/Speech%20Enhancement%20Using%20Spectral%20Subtraction%20with%20FIR%20and%20IIR%20Filters" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View code<small>Python</small></span></a></div>
+          </div>
+        </article>
+
+        <article id="ecg" class="pc" data-g="sig">
+          <div class="pc-h"><span class="pc-cat">Biomedical DSP</span><svg class="sign mark" viewBox="0 0 56 32" width="56" height="32" aria-hidden="true" focusable="false"><path d="M6 20H15c1.6 0 2-4 4-4s2.5 4 4.2 4H27l1.8 3L32.5 3.5 36.5 27.5 38.7 20H42c2.2 0 2.8-6.5 5.7-6.5S51.2 20 53 20H56"/></svg></div>
+          <h3>Noise Removal and Pulse Rate Estimation from an ECG Signal</h3>
+          <p class="d">Processed real biomedical ECG data to extract heart rates. Compared IIR Butterworth bandpass filtering with Discrete Wavelet Transform (DWT) denoising, utilizing Welch's PSD for analysis.</p>
+          <div class="kv"><div><p class="lbl">Heart rate</p><b>75.95<small>BPM</small></b></div><div><p class="lbl">From spectrum</p><b>75.00<small>BPM</small></b></div><div><p class="lbl">Mean RR interval</p><b>0.790<small>s</small></b></div><div><p class="lbl">Samples</p><b>65,536</b></div></div>
+          <details class="more"><summary>How it was done</summary><ul><li>Recording with 128 samples per second, loaded from a MATLAB file.</li><li>4th-order bandpass from 0.5 to 45&nbsp;Hz, applied without phase shift.</li><li>Wavelet denoising with sym4, four levels and soft thresholds.</li><li>Both ways give the same heart rate: the wavelet signal is smoother, the Butterworth filter simpler.</li></ul></details>
+          <div class="pc-f">
+            <ul class="chips"><li>Python</li><li>PyWavelets</li><li>SciPy</li></ul>
+            <div class="docs"><a class="doc" href="Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span>View project PDF<small>11 pages · 697 KB</small></span></a><a class="doc code" href="https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>View code<small>Python</small></span></a></div>
           </div>
         </article>
 
@@ -1448,7 +1460,7 @@ h1 .pre{display:block;margin-bottom:.17em;font-size:.46em;font-weight:500;letter
           </div>
         </article>
 
-        <article id="building-design" class="pc wide" data-g="oth">
+        <article id="building-design" class="pc" data-g="oth">
           <div class="pc-h"><span class="pc-cat">Civil engineering</span></div>
           <h3>Budget for Completing the <span class="nw">Six-Story</span> Building</h3>
           <p class="d">Calculated Mouza map area, designed a <span class="nw">4-bed</span> floor plan and electrical wiring schematic in AutoCAD, and engineered a complete material and structural cost budget for a <span class="nw">6-story</span> building.</p>

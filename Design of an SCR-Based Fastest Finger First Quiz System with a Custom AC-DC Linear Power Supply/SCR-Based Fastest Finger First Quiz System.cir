@@ -1,0 +1,95 @@
+* Design of an SCR-Based Fastest Finger First Quiz System with a Custom AC-DC Linear Power Supply
+* Drawn from the project report. Run with: ngspice -b "SCR-Based Fastest Finger First Quiz System.cir"
+
+* When the buttons are pressed, in seconds. Reset is closed (1) and opens while it is pressed (0).
+VP1  press1 0 PWL(0 0 0.4 0 0.400001 1 0.6 1 0.600001 0 2 0 2.000001 1 2.2 1 2.200001 0)
+VP2  press2 0 PWL(0 0 0.8 0 0.800001 1 1 1 1.000001 0 1.6 0 1.600001 1 1.8 1 1.800001 0)
+VRST closed 0 PWL(0 1 1.2 1 1.200001 0 1.4 0 1.400001 1)
+
+* Power supply: mains, transformer, bridge rectifier, filter capacitor, 9 V regulator
+VAC  mains 0 SIN(0 314 50)
+ETR1 sec ac2 mains 0 0.05766      ; one 12 V half of the transformer, 12.8 V without load
+RTR1 sec ac1 1                    ; resistance of the winding
+D3   0 ac1 D1N4007
+D5   ac1 filter D1N4007
+D4   0 ac2 D1N4007
+D6   ac2 filter D1N4007
+C1   filter 0 1000u IC=0
+XU3  filter 0 out LM7809
+VLOAD out line 0                  ; measures the load current
+
+* Reset button, normally closed
+SW3  line rail closed 0 CONTACT
+
+* Player 1
+SW1  rail b1 press1 0 CONTACT
+R1   b1 gate1 270
+R3   gate1 0 10k
+XU1  rail gate1 cathode1 SCR2N5063
+D1   cathode1 led1 LEDRED
+R6   led1 0 1k
+R2   cathode1 base1 10k
+Q1   gate2 base1 0 BC547          ; holds the gate of player 2 at ground
+
+* Player 2
+SW2  rail b2 press2 0 CONTACT
+R4   b2 gate2 270
+R7   gate2 0 10k
+XU2  rail gate2 cathode2 SCR2N5063
+D2   cathode2 led2 LEDGREEN
+R8   led2 0 1k
+R5   cathode2 base2 10k
+Q2   gate1 base2 0 BC547          ; holds the gate of player 1 at ground
+
+* SCR: two transistors that keep each other on. The two resistors set it to the limits in the data
+* sheet of the 2N5063: it fires at 0.2 mA and needs 5 mA to stay on. Most real parts need less.
+.subckt SCR2N5063 anode gate cathode
+QP   gate n anode PSCR
+QN   n gate cathode NSCR
+RN   anode n 142
+RG   gate cathode 5.9k
+.model PSCR PNP(IS=1E-15 BF=5 BR=0.1 RE=0.3 TF=0.4U CJE=12P CJC=8P)
+.model NSCR NPN(IS=1E-15 BF=60 BR=0.5 RE=0.3 TF=0.1U CJE=12P CJC=8P)
+.ends
+
+* Regulator: holds 9 V as long as the input is 2 V higher, and takes 5 mA for itself
+.subckt LM7809 in gnd out
+BO   o gnd V = min(9, max(0, v(in,gnd) - 2))
+VS   o x 0
+RO   x out 0.02
+BI   in gnd I = i(VS) + 0.005*min(1, max(0, v(in,gnd)/3))
+.ends
+
+.model CONTACT SW(VT=0.5 VH=0.1 RON=0.05 ROFF=1G)
+.model D1N4007 D(IS=7.02767E-9 RS=0.0341512 N=1.80803 BV=1000 IBV=5E-8 CJO=1E-11 VJ=0.7 M=0.5 TT=1E-7)
+.model LEDRED D(IS=1.1E-20 N=1.8 RS=4)
+.model LEDGREEN D(IS=1.55E-22 N=1.8 RS=4)
+.model BC547 NPN(IS=2.39E-14 BF=294 VAF=63.2 IKF=0.1357 ISE=3.545E-15 NE=1.541 BR=7.946 RB=1 RE=0.4683 RC=0.85 CJE=1.358E-11 CJC=3.728E-12 TF=4.391E-10)
+.options method=gear reltol=1e-4
+
+.control
+set noaskquit
+tran 50u 2.4 0 50u uic
+let red_mA = v(led1)
+let green_mA = v(led2)
+let load_mA = i(VLOAD) * 1000
+let winding = v(sec) - v(ac2)
+echo "Power supply: transformer (V AC), filter capacitor (V DC), output (V DC)"
+meas tran transformer RMS winding from=0.7 to=0.78
+meas tran capacitor AVG v(filter) from=0.7 to=0.78
+meas tran output AVG v(line) from=0.7 to=0.78
+echo "Load current in mA with the red LED on, and with the green LED on"
+meas tran load_red AVG load_mA from=0.7 to=0.78
+meas tran load_green AVG load_mA from=1.9 to=1.98
+echo "Player 1 was first. LED currents in mA after player 2 has pressed as well"
+meas tran red_1 FIND red_mA AT=1.1
+meas tran green_1 FIND green_mA AT=1.1
+echo "After the reset"
+meas tran red_0 FIND red_mA AT=1.5
+meas tran green_0 FIND green_mA AT=1.5
+echo "Player 2 was first. LED currents in mA after player 1 has pressed as well"
+meas tran red_2 FIND red_mA AT=2.3
+meas tran green_2 FIND green_mA AT=2.3
+quit
+.endc
+.end

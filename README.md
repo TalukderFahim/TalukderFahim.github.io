@@ -17,8 +17,9 @@ I am Md. Nazmul Hossan Talukder Fahim, an Electrical and Electronic Engineering 
 |---|---|
 | [Design of an Integrated Circuit (IC) for Comparison of Two Binary Digits](Design%20of%20an%20Integrated%20Circuit%20%28IC%29%20for%20Comparison%20of%20Two%20Binary%20Digits) | LTspice |
 | [DC Gear Motor Position Control Using a PID Controller](DC%20Gear%20Motor%20Position%20Control%20Using%20a%20PID%20Controller) | MATLAB |
-| [Noise Removal and Pulse Rate Estimation from an ECG Signal](Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal) | Python |
+| [Design of an SCR-Based Fastest Finger First Quiz System with a Custom AC-DC Linear Power Supply](Design%20of%20an%20SCR-Based%20Fastest%20Finger%20First%20Quiz%20System%20with%20a%20Custom%20AC-DC%20Linear%20Power%20Supply) | KiCad |
 | [Speech Enhancement Using Spectral Subtraction with FIR and IIR Filters](Speech%20Enhancement%20Using%20Spectral%20Subtraction%20with%20FIR%20and%20IIR%20Filters) | Python |
+| [Noise Removal and Pulse Rate Estimation from an ECG Signal](Noise%20Removal%20and%20Pulse%20Rate%20Estimation%20from%20an%20ECG%20Signal) | Python |
 | [End-to-End Digital Communication System Using Python](End-to-End%20Digital%20Communication%20System%20Using%20Python) | Python |
 | [Load Flow Analysis Using Any Suitable Load Flow Method](Load%20Flow%20Analysis%20Using%20Any%20Suitable%20Load%20Flow%20Method) | MATLAB |
 | [Hybrid Analog Circuit Analysis Using Circuit-Simulation Techniques](Hybrid%20Analog%20Circuit%20Analysis%20Using%20Circuit-Simulation%20Techniques) | LTspice |
