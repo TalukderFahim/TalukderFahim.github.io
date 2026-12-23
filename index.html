@@ -182,49 +182,61 @@ h3{font-stretch:104%}
 .kv b{display:block;margin-top:2px;font:700 24px/1.15 var(--sans);font-stretch:104%}
 .kv b small{margin-left:3px;font:500 12.5px var(--mono);color:var(--mute)}
 
-/* ---------- 1 Overview ---------- */
+/* ---------- 1 Overview ----------
+   Two columns: on the left the photo and the basic information, on the right the name, the
+   introduction and the personal qualities. The name stands on a dark band that runs behind
+   the photo. --photo is the width of the left column. */
 .sheet.hero{padding-top:0}
-.docbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 calc(-1*var(--pad)) 38px;padding:12px var(--pad);border-radius:10px 10px 0 0;background:var(--dk);color:var(--dk-fg2);font:500 11.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
-.docbar b{color:#fff;font-weight:600}
-.hero-g{display:grid;grid-template-columns:minmax(0,1fr) clamp(250px,22vw,300px);gap:44px}
-h1{font:800 clamp(42px,5.2vw,68px)/.95 var(--sans);letter-spacing:-.035em}
-h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-spacing:-.015em;color:var(--ink2)}
-.tagline{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;font:650 clamp(16px,1.55vw,18px)/1.3 var(--sans);font-stretch:108%}
+.hero{--photo:308px;--gap:44px;--top:36px}
+.hero-g{display:grid;grid-template-columns:var(--photo) minmax(0,1fr);gap:38px var(--gap)}
+.main{container-type:inline-size;position:relative;z-index:0;grid-area:1/2;display:flex;flex-direction:column}
+.side{display:contents}
+.who{position:relative;padding:var(--top) 0 28px}
+.who::before{content:"";position:absolute;z-index:-1;inset:0 calc(-1*var(--pad)) 0 calc(-1*(var(--photo) + var(--gap) + var(--pad)));border-radius:11px 11px 0 0;background:var(--dk)}
+h1{font:800 clamp(34px,13.6cqi,68px)/.95 var(--sans);letter-spacing:-.035em;color:#fff}
+h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-spacing:-.015em;color:var(--dk-fg2)}
+.tagline{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;font:650 17px/1.3 var(--sans);font-size:clamp(15.5px,4.55cqi,17px);font-stretch:108%;color:#fff}
 .tagline li{display:flex;align-items:center}
-.tagline li::before{content:"";flex:none;width:8px;height:8px;margin-right:9px;border:1px solid var(--ink);border-radius:2px;background:var(--lit)}
-/* The introduction is a straight-edged block, as wide as the tagline above it. Its
-   letters scale with the column (100cqi), so the lines break at the same words on
-   every screen, at places where the last line is full as well. After changing the
-   text, adjust the numbers after "100cqi/" (four here, one for print) until the
+.tagline li::before{content:"";flex:none;width:8px;height:8px;margin-right:9px;border-radius:2px;background:var(--lit)}
+@container (min-width:500px){.tagline{flex-wrap:nowrap;justify-content:space-between;gap:0;font-size:min(18px,3.15cqi)}}
+/* The introduction is a straight-edged block. Its letters scale with the column (100cqi), so the
+   lines break at the same words on every screen, at places where the last line is full as well.
+   After changing the text, adjust the numbers after "100cqi/" (four here, one for print) until the
    last line is full again. */
-.hero-g>div{container-type:inline-size;display:flex;flex-direction:column;justify-content:space-between}
-@container (min-width:560px){.tagline{justify-content:space-between;column-gap:0}}
-.lead{margin:16px 0 0;font-size:18.1px;font-size:min(19px,calc(100cqi/31.86));line-height:1.64;color:var(--ink2);text-align:justify;text-align-last:justify}
+.lead{margin:28px 0 0;font-size:17.5px;font-size:calc(100cqi/32.22);line-height:1.64;color:var(--ink2);text-align:justify;text-align-last:justify}
 @media screen{
-  @container (max-width:499px){.lead{font-size:calc(100cqi/28.14);line-height:1.55}}
+  @container (max-width:499px){.lead{font-size:calc(100cqi/27.08);line-height:1.55}}
 }
 @media screen and (max-width:1099px){
-  @container (max-width:424px){.lead{font-size:calc(100cqi/23.72);line-height:1.45}}
+  @container (max-width:424px){.lead{font-size:calc(100cqi/23.54);line-height:1.5}}
 }
 @media screen and (max-width:759px){
-  @container (max-width:368px){.lead{font-size:calc(100cqi/21.37);font-stretch:88%;line-height:1.6}}
+  @container (max-width:368px){.lead{font-size:calc(100cqi/21.18);font-stretch:88%;line-height:1.6}}
 }
+/* the button below the introduction */
+.see{align-self:flex-start;margin-top:22px;border-color:var(--dk);background:var(--dk);color:#fff}
+.see:hover{border-color:var(--acc);background:var(--acc);color:#fff}
+.photo{position:relative;z-index:1;grid-area:1/1;margin-top:var(--top)}
 .photo .frame{position:relative;padding:10px;border:1px solid var(--line2);border-radius:12px;background:#fff}
 /* the whole picture, nothing cut off */
 .photo img{display:block;width:100%;height:auto;aspect-ratio:1086/1448;border-radius:5px}
 .photo figcaption{margin-top:14px}
-.quals{margin-top:44px;padding-top:22px;border-top:1px solid var(--ink)}
-.quals h2{display:flex;gap:10px;align-items:baseline;margin-bottom:18px;font:700 16px/1.3 var(--sans);font-stretch:104%}
-.quals h2 span{font:500 12px var(--mono);color:var(--acc)}
-.quals dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px}
-.quals dl>div{padding-left:14px;border-left:2px solid var(--acc)}
-.quals dt{font:700 16px/1.3 var(--sans);font-stretch:104%}
-.quals dd{margin-top:4px;font-size:14.5px;line-height:1.5;color:var(--ink2);text-wrap:pretty}
-.devinfo{margin-top:34px}
 .dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r)}
 .dl>div{padding:12px 16px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
 .dl dt{font:500 11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
 .dl dd{margin-top:3px;font-size:15px;font-weight:600;line-height:1.45}
+.devinfo{grid-area:2/1;display:flex;flex-direction:column}
+.quals{grid-area:2/2}
+.devinfo .cap,.quals h2{height:24px;margin-bottom:12px;line-height:24px}
+.devinfo .dl{flex:1;grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr}
+.devinfo .dl>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:0 12px;align-items:center;padding:8px 14px}
+.devinfo .dl dd{margin:0;font-size:14.5px}
+.quals h2{display:flex;gap:10px;align-items:baseline;font:700 16px/24px var(--sans);font-stretch:104%}
+.quals h2 span{font:500 12px var(--mono);color:var(--acc)}
+.quals dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px}
+.quals dl>div{padding-left:14px;border-left:2px solid var(--acc)}
+.quals dt{font:700 16px/1.3 var(--sans);font-stretch:104%}
+.quals dd{margin-top:4px;font-size:14.5px;line-height:1.5;color:var(--ink2);text-wrap:pretty}
 
 /* ---------- 2 Approach ---------- */
 .feat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
@@ -357,12 +369,13 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
    stagger in --d. The Projects section stays still, and nothing moves when the
    device asks for reduced motion. */
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.photo,#name,.tagline li,.lead,.quals,.devinfo{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.photo,#name,.tagline li,.lead,.see,.quals,.devinfo{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 #name{animation-delay:.1s}
 .tagline li:nth-child(1){animation-delay:.22s}
 .tagline li:nth-child(2){--k:1;animation-delay:.3s}
 .tagline li:nth-child(3){--k:2;animation-delay:.38s}
 .lead{animation-delay:.48s}
+.see{animation-delay:.55s}
 .quals{animation-delay:.62s}
 .devinfo{animation-delay:.72s}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
@@ -730,7 +743,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 /* first page: a light runs through the name when the loop round the photo has closed; the lines beside the qualities draw in one after another */
 @media screen{
   @supports ((-webkit-background-clip:text) or (background-clip:text)){
-    #name{background:linear-gradient(100deg,var(--ink) 46%,#e08a00 49%,#ffb21e 50%,#e08a00 51%,var(--ink) 54%) 0 0/320% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .8s cubic-bezier(.2,.7,.2,1) .1s both,sweep 1.7s cubic-bezier(.45,.05,.4,1) calc(var(--go) + 1.3s) backwards}
+    #name{background:linear-gradient(100deg,#fff 46%,#ffd27a 49%,#ffb21e 50%,#ffd27a 51%,#fff 54%) 0 0/320% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .8s cubic-bezier(.2,.7,.2,1) .1s both,sweep 1.7s cubic-bezier(.45,.05,.4,1) calc(var(--go) + 1.3s) backwards}
   }
 }
 @keyframes sweep{from{background-position:100% 0}}
@@ -777,20 +790,17 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 }
 @media screen and (max-width:1099px){
   .layout{grid-template-columns:minmax(0,1fr);max-width:960px}
-  .hero-g{grid-template-columns:minmax(0,1fr) clamp(250px,34vw,300px)}
   .menu-btn{display:inline-flex}
   #toc{position:fixed;top:60px;left:0;right:0;z-index:45;display:none;max-height:calc(100vh - 60px);overflow:auto;padding:16px 20px 20px;border:0;border-bottom:1px solid var(--b-line);border-radius:0;background:var(--bar-solid);box-shadow:0 18px 30px -20px rgba(13,17,23,.35)}
   #toc.open{display:block}
   .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
 }
 @media screen and (max-width:899px){
-  .hero-g{gap:32px}
   :root{--pad:32px}
   .feat3{grid-template-columns:minmax(0,1fr)}
   .feat3{margin-top:22px}
   .feat3::before,.feat3::after,.feat3 article::before,.feat3 article::after{display:none}
   .feat3 article{animation-name:stage-v}
-  .quals dl{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sk-grp{grid-template-columns:minmax(0,1fr);gap:16px}
   .sk-head{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center}
   .sk-head h3{margin-top:0}
@@ -816,7 +826,6 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .layout{padding:72px 10px 24px}
   .tb{padding:3px 14px 0;gap:10px}
   .sheet{padding-top:30px;border-radius:8px}
-  .docbar{margin-bottom:28px;border-radius:8px 8px 0 0}
   .xf{position:static;width:min(100%,350px);margin-top:4px}
   .dl{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ld{grid-template-columns:minmax(0,1fr)}
@@ -836,23 +845,8 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .sk-head .sk-n,.sk-head p:not(.lbl){grid-column:1/3}
   .sk-head .fig{grid-area:1/3/4;height:auto;margin:0}
 }
-@media screen and (max-width:659px){
-  .hero-g{grid-template-columns:minmax(0,1fr);gap:0;container-type:inline-size}
-  .hero-g>div{display:contents;container-type:normal}
-  .photo{margin-top:20px}
-  .tagline,.lead{order:1}
-}
-@media screen and (min-width:480px) and (max-width:659px){
-  .hero-g{grid-template-columns:300px minmax(0,1fr);column-gap:28px}
-  h1,.lead{grid-column:1/-1}
-  .tagline{flex-direction:column;flex-wrap:nowrap;justify-content:center;gap:14px;order:0;grid-area:2/2}
-  .photo{grid-area:2/1}
-}
 @media screen and (max-width:479px){
-  .tagline{flex-direction:column;gap:4px}
-}
-@media screen and (max-width:479px){
-  .quals dl,.dl{grid-template-columns:minmax(0,1fr)}
+  .dl{grid-template-columns:minmax(0,1fr)}
   .rules{grid-template-columns:minmax(0,1fr)}
   .rules li+li{border-left:0;border-top:1px solid var(--line)}
   .toc{grid-template-columns:minmax(0,1fr)}
@@ -871,6 +865,58 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .feat3::after{display:none}
 }
 
+/* first page: the information grows with the qualities beside it */
+@media screen and (min-width:900px) and (max-width:1279px){
+  .hero{--photo:clamp(270px,25vw,300px);--gap:32px}
+  .side{display:flex;flex-direction:column;gap:38px;grid-area:1/1/3/2}
+  .devinfo{flex:1}
+  .devinfo .dl>div{grid-template-columns:minmax(0,1fr);gap:1px;align-content:center}
+}
+@media screen and (min-width:900px) and (max-width:1099px){
+  .hero{--photo:clamp(284px,30vw,300px);--gap:40px}
+}
+/* tablets: the information and the qualities below, as wide as the page */
+@media screen and (min-width:660px) and (max-width:899px){
+  .hero{--photo:min(34.9vw + 27px,100vw - 493px);--gap:28px;--top:24px}      /* wide enough to end level with the text */
+  .hero-g{row-gap:32px}
+  .who{padding-bottom:18px}
+  .lead,.see{margin-top:18px}
+  .devinfo,.quals{grid-area:auto/1/auto/-1}
+  .devinfo .dl{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .devinfo .dl>div{grid-column:span 2;grid-template-columns:minmax(0,1fr);gap:2px;padding:11px 14px}
+  .devinfo .dl>div:nth-child(n+4){grid-column:span 3}
+  .quals dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media screen and (min-width:660px) and (max-width:759px){
+  .hero{--photo:min(37.7vw + 34px,100vw - 383px)}
+  .who::before{border-radius:7px 7px 0 0}
+}
+/* phones: one column, the band runs on behind the top of the photo */
+@media screen and (max-width:659px){
+  .hero{--top:26px}
+  .hero-g{grid-template-columns:minmax(0,1fr);gap:0;container-type:inline-size;position:relative;z-index:0}
+  .main,.side{display:contents;container-type:normal}
+  .who{order:0;padding-bottom:90px}
+  .who::before{left:calc(-1*var(--pad));border-radius:7px 7px 0 0}
+  .photo{order:1;grid-area:auto;margin-top:-66px}
+  .lead{order:2;margin-top:22px}
+  .see{order:3;justify-self:stretch}
+  .devinfo{order:4;grid-area:auto;margin-top:34px}
+  .quals{order:5;grid-area:auto;margin-top:34px}
+  .devinfo .dl>div{padding:11px 16px}
+}
+@media screen and (min-width:480px) and (max-width:659px){
+  .hero-g{grid-template-columns:clamp(244px,50%,290px) minmax(0,1fr);column-gap:20px}
+  .who,.lead,.see,.quals{grid-column:1/-1}
+  .devinfo{order:1;margin-top:18px}
+  .devinfo .cap{height:auto;margin-bottom:8px;line-height:1.4}
+  .devinfo .dl>div{grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:5px 12px}
+  .see{justify-self:start}
+}
+@media screen and (max-width:479px){
+  .tagline{flex-direction:column;gap:4px;font-size:17px}
+  .quals dl{grid-template-columns:minmax(0,1fr)}
+}
 /* ---------- Paper: print or save as PDF ---------- */
 @media print{
   @page{size:A4;margin:12mm}
@@ -879,18 +925,22 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   html.smooth{scroll-behavior:auto}
   body{background:#fff;font-size:10.5pt}
   html{background:none}
-  .sky,.still,#world,.plate,.topbar,#toc,.skip,.flt,.copy,.pwm,.fcap{display:none!important}
+  .sky,.still,#world,.plate,.topbar,#toc,.skip,.flt,.copy,.see,.pwm,.fcap{display:none!important}
   .layout{display:block;max-width:none;padding:0 1px 0 0}
   .sheet,.sheet+.sheet,#home,#contact{margin:0 0 6mm;padding:0;border:0;border-radius:0;box-shadow:none;background:none}
   .sheet{--card:#fff;--paper:#fff;--soft:#f1f5f5;--ink:#0f2a32;--ink2:#2a464e;--mute:#456068;--on:#fff;--line:#d3dcde;--line2:#b3c1c4;--acc:#0b6575;--tint2:#dcebed;color:var(--ink)}
-  .docbar{margin:0 0 6mm;padding:8px 10px;border-radius:0}
   .pc[hidden]{display:flex!important}
   .pc,.ld article,.revs>li,.feat3 article,.sk-items li,.sk-head,figure,.tbl tr,.kv,#education,#leadership,#contact{break-inside:avoid}
   .sec-h,h3,.lbl{break-after:avoid}
   #about,#skills,#projects{break-before:page}
   .sec-h{margin-bottom:20px;padding-bottom:12px}
   .sec-lead{margin-bottom:20px;font-size:15px}
-  .hero-g{grid-template-columns:minmax(0,1fr) 270px;gap:36px}
+  .hero{--photo:250px;--gap:30px;--top:24px}
+  .hero-g{row-gap:26px}
+  .who{padding-bottom:18px}
+  .who::before{border-radius:0}
+  .tagline{flex-direction:column;flex-wrap:nowrap;gap:2px;margin-top:12px;font-size:15px}
+  .lead{margin-top:18px;font-size:calc(100cqi/27.08);line-height:1.6}
   .feat3{gap:12px;margin-top:16px}
   .feat3 article{padding:16px}
   .feat3 h3{font-size:18px}
@@ -923,8 +973,6 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   .cn-p{margin-top:12px;font-size:15px}
   .mailrow{margin:12px 0 16px}
   .chan tbody th,.chan tbody td{padding:6px 12px}
-  .tagline{flex-direction:column;gap:2px}
-  .lead{font-size:calc(100cqi/28.14);line-height:1.65}
   .pc:hover{box-shadow:none}
   .ring{display:none}
   .photo figcaption{margin-top:8px}
@@ -1002,6 +1050,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
   <symbol id="i-facebook" viewBox="-96 0 512 512"><path fill="currentColor" d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z"/></symbol>
   <symbol id="i-instagram" viewBox="0 32 448 448"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></symbol>
   <symbol id="i-whatsapp" viewBox="0 32 448 448"><path fill="currentColor" d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></g></symbol>
   <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g></symbol>
   <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g></symbol>
@@ -1050,42 +1099,46 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
 
     <!-- ===================== 1 · OVERVIEW ===================== -->
     <section id="home" class="sheet hero" aria-labelledby="name">
-      <div class="docbar"><span><b>B.Sc. EEE</b> · IIUC</span></div>
       <div class="hero-g">
-        <div>
-          <h1 id="name"><span class="pre">Md. Nazmul Hossan</span> Talukder Fahim</h1>
-          <ul class="tagline" aria-label="Focus">
-            <li>Shaping Signals</li>
-            <li>Powering Systems</li>
-            <li>Building Solutions</li>
-          </ul>
-          <p class="lead">An ambitious Electrical &amp; Electronic Engineering student driven by a passion for solving complex technical challenges, building innovative systems, and transforming theoretical knowledge into impactful real-world applications. Enjoys seeing an idea grow from a rough sketch into something that works, and learns even more when the first attempt does not. Believes good engineering takes patience and care as much as skill. The long-term aim is to become an engineer whose work people can trust and whose designs make daily life safer and easier for everyone.</p>
+        <div class="main">
+          <div class="who">
+            <h1 id="name"><span class="pre">Md. Nazmul Hossan</span> Talukder Fahim</h1>
+            <ul class="tagline" aria-label="Focus">
+              <li>Shaping Signals</li>
+              <li>Powering Systems</li>
+              <li>Building Solutions</li>
+            </ul>
+          </div>
+          <p class="lead">I am an ambitious Electrical &amp; Electronic Engineering student with a passion for solving complex technical challenges. I enjoy designing innovative systems and turning theoretical knowledge into practical solutions. I believe good engineering requires patience and care as much as technical skill. My goal is to become an engineer whose work people can trust and whose designs make daily life safer and easier for everyone.</p>
+          <a class="btn see" href="#projects">See my Projects<svg class="ico" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
         </div>
-        <figure class="photo">
-          <div class="frame"><img src="Fahim%27s%20website%20photo.jpg" alt="Portrait of Md. Nazmul Hossan Talukder Fahim" width="1086" height="1448" fetchpriority="high" decoding="async"><svg class="ring" aria-hidden="true" focusable="false"><rect class="wire" width="100%" height="100%" rx="12" pathLength="100"/><g class="light"><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:22;--o:0.06"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:19;--o:0.074"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:16.5;--o:0.092"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:14;--o:0.114"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:11.5;--o:0.143"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:9.5;--o:0.183"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:7.5;--o:0.245"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:5.5;--o:0.351"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:4;--o:0.542"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:2.8;--o:1.0"/></g></svg></div>
-          <figcaption class="lbl"><b>Figure 1-1</b> · The engineer</figcaption>
-        </figure>
-      </div>
-
-      <div class="quals">
-        <h2><span>1.1</span>Personal qualities</h2>
-        <dl>
-          <div style="--n:0"><dt>Analytical</dt><dd>Thinks problems through logically and backs decisions with evidence.</dd></div>
-          <div style="--n:1"><dt>Curious</dt><dd>Always wants to know how things work and why.</dd></div>
-          <div style="--n:2"><dt>Adaptable</dt><dd>Learns new tools fast and adjusts to change.</dd></div>
-          <div style="--n:3"><dt>Organized</dt><dd>Plans ahead, meets deadlines and follows through.</dd></div>
-          <div style="--n:4"><dt>Team player</dt><dd>Works well with others and respects different views.</dd></div>
-          <div style="--n:5"><dt>Clear communicator</dt><dd>Explains technical ideas in simple words.</dd></div>
-        </dl>
-      </div>
-
-      <div class="devinfo">
-        <p class="lbl cap"><b>Table 1-1</b> · Basic information</p>
-        <dl class="dl">
-          <div><dt>Birthday</dt><dd>4 January</dd></div>
-          <div><dt>Blood group</dt><dd>A+</dd></div>
-          <div><dt>Location</dt><dd>Chattogram, Bangladesh</dd></div>
-        </dl>
+        <div class="side">
+          <figure class="photo">
+            <div class="frame"><img src="Fahim%27s%20website%20photo.jpg" alt="Portrait of Md. Nazmul Hossan Talukder Fahim" width="1086" height="1448" fetchpriority="high" decoding="async"><svg class="ring" aria-hidden="true" focusable="false"><rect class="wire" width="100%" height="100%" rx="12" pathLength="100"/><g class="light"><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:22;--o:0.06"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:19;--o:0.074"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:16.5;--o:0.092"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:14;--o:0.114"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:11.5;--o:0.143"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:9.5;--o:0.183"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:7.5;--o:0.245"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:5.5;--o:0.351"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:4;--o:0.542"/><rect width="100%" height="100%" rx="12" pathLength="100" style="--l:2.8;--o:1.0"/></g></svg></div>
+            <figcaption class="lbl"><b>Figure 1-1</b> · The engineer</figcaption>
+          </figure>
+          <div class="devinfo">
+            <p class="lbl cap"><b>Table 1-1</b> · Basic information</p>
+            <dl class="dl">
+              <div><dt>Program</dt><dd>B.Sc. in EEE</dd></div>
+              <div><dt>University</dt><dd>IIUC</dd></div>
+              <div><dt>Birthday</dt><dd>4 January</dd></div>
+              <div><dt>Blood group</dt><dd>A+</dd></div>
+              <div><dt>Location</dt><dd>Chattogram, Bangladesh</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="quals">
+          <h2><span>1.1</span>Personal qualities</h2>
+          <dl>
+            <div style="--n:0"><dt>Analytical</dt><dd>Thinks problems through logically and backs decisions with evidence.</dd></div>
+            <div style="--n:1"><dt>Curious</dt><dd>Always wants to know how things work and why.</dd></div>
+            <div style="--n:2"><dt>Adaptable</dt><dd>Learns new tools fast and adjusts to change.</dd></div>
+            <div style="--n:3"><dt>Organized</dt><dd>Plans ahead, meets deadlines and follows through.</dd></div>
+            <div style="--n:4"><dt>Team player</dt><dd>Works well with others and respects different views.</dd></div>
+            <div style="--n:5"><dt>Clear communicator</dt><dd>Explains technical ideas in simple words.</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
@@ -1134,7 +1187,7 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
       <header class="sec-h"><span class="sec-n">3</span><h2 id="h-edu">Education</h2><p class="lbl sec-k">Revision history</p></header>
       <ol class="revs">
         <li class="cur">
-          <div class="rv-tag"><b>Rev E</b><span>Current</span></div>
+          <div class="rv-tag"><b>Rev D</b><span>Current</span></div>
           <div class="rv-body">
             <p class="lbl">Undergraduate</p>
             <h3>International Islamic University Chittagong</h3>
@@ -1143,20 +1196,16 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
           </div>
         </li>
         <li>
-          <div class="rv-tag"><b>Rev D</b></div>
+          <div class="rv-tag"><b>Rev C</b></div>
           <div class="rv-body"><p class="lbl">Higher secondary</p><h3>Rangunia Government College</h3><p>Science Group</p></div>
         </li>
         <li>
-          <div class="rv-tag"><b>Rev C</b></div>
+          <div class="rv-tag"><b>Rev B</b></div>
           <div class="rv-body"><p class="lbl">Secondary education</p><h3>Rangunia Public School and College</h3></div>
         </li>
         <li>
-          <div class="rv-tag"><b>Rev B</b></div>
-          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Chittagong Engineering University School and College</h3></div>
-        </li>
-        <li>
           <div class="rv-tag"><b>Rev A</b></div>
-          <div class="rv-body"><p class="lbl">Primary education</p><h3>J. C. Das Govt. Primary School</h3></div>
+          <div class="rv-body"><p class="lbl">Secondary education</p><h3>Chittagong Engineering University School and College</h3></div>
         </li>
       </ol>
     </section>
@@ -1610,21 +1659,40 @@ h1 .pre{display:block;margin-bottom:.16em;font-size:.5em;font-weight:500;letter-
     if (out) out.textContent = `${n} ${n === 1 ? 'tool' : 'tools'}`;
   });
 
-  /* First page: the introduction's last line is stretched to the full width only if
-     it nearly fills it by itself. Otherwise (after a change to the text, or with
-     larger letters set on the phone) it stays short, so its words are not pulled apart. */
+  /* First page: all lines of the introduction are as wide as the column. The stylesheet gives the letter size
+     at which the last line is full too. A browser that rounds the widths of letters breaks the lines at other
+     words: then sizes close by are tried, and the one with the fullest last line is taken. If none fits (after
+     a change to the text, or with larger letters set on the phone), the last line stays short, so its words
+     are not pulled apart. */
   const lead = $('.lead');
   if (lead) {
-    const even = () => {
+    const full = () => {
       const r = document.createRange();
       r.selectNodeContents(lead);
-      lead.style.textAlignLast = 'left';
       const last = [...r.getClientRects()].pop();
-      if (last && last.width > lead.clientWidth * 0.85) lead.style.textAlignLast = '';
+      return last ? last.width / lead.clientWidth : 1;
+    };
+    const even = () => {
+      lead.style.fontSize = '';
+      lead.style.textAlignLast = 'left';
+      let best = full();
+      if (best < 0.85) {
+        const size = parseFloat(getComputedStyle(lead).fontSize);
+        let take = '';
+        for (let i = 1; i < 16 && best < 0.93; i++) [1 - i * 0.004, 1 + i * 0.004].forEach(k => {
+          lead.style.fontSize = size * k + 'px';
+          const now = full();
+          if (now > best && now <= 1.001) { best = now; take = lead.style.fontSize; }
+        });
+        lead.style.fontSize = take;
+      }
+      if (best > 0.85) lead.style.textAlignLast = '';
     };
     even();
     document.fonts.ready.then(even);
     addEventListener('resize', even);
+    addEventListener('beforeprint', () => { lead.style.fontSize = ''; });
+    addEventListener('afterprint', even);
   }
 
   /* Looping animations rest while they are off screen */
