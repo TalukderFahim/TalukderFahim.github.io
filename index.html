@@ -183,32 +183,34 @@ h3{font-stretch:104%}
 .kv b small{margin-left:3px;font:500 12.5px var(--mono);color:var(--mute)}
 
 /* ---------- 1 Overview ----------
-   The name stands on a dark band, the photo on its left and half in front of the landscape. Below the band
-   follow the introduction and, side by side, the basic information and the qualities. --photo is the width of
-   the photo with its white frame; it is always shown complete. */
-:root{--cover:clamp(190px,35vh,380px)}
-.sheet.hero{padding:0}
-.hero{--photo:228px;--gap:38px;--in:52px;--deep:18px}
-.band{display:grid;grid-template-columns:var(--photo) minmax(0,1fr);column-gap:var(--gap);padding:24px var(--in) 26px;border-radius:11px 11px 0 0;background:var(--dk);color:#fff;container-type:inline-size;--col:calc(100cqi - var(--photo) - var(--gap))}
-/* the photo rises above the band and reaches a little (--deep) into the page below it */
-.photo{position:relative;grid-area:1/1/3/2;margin-bottom:-26px}
-.photo .frame{position:absolute;inset:auto 0 calc(-1*var(--deep));border:6px solid #fff;border-radius:14px;background:#fff}
-.photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;border-radius:9px}
-.photo .ring{inset:-6px;width:calc(100% + 12px);height:calc(100% + 12px)}
-h1{--ink:#fff;grid-column:2;font:800 min(88px,calc(var(--col)/7.16))/.95 var(--sans);letter-spacing:-.038em;color:#fff;white-space:nowrap}
-h1 .pre{display:block;margin-bottom:.2em;font-size:.36em;font-weight:500;letter-spacing:-.01em;color:var(--dk-fg2)}
-.tagline{grid-column:2;display:flex;justify-content:space-between;margin-top:18px;font:650 min(19px,calc(var(--col)/31.9))/1.3 var(--sans);font-stretch:106%}
-.tagline li{display:flex;align-items:center;white-space:nowrap}
+   On the left the name on a dark band, the introduction and the button, on the right the photo; below them the
+   basic information and the qualities side by side. --photo is the width of the photo with its white frame. The
+   photo is always shown complete and ends level with the button: the wider the photo, the higher it is, and the
+   narrower and so higher is the text beside it. --k is how much the introduction grows per pixel of width, --t
+   the height of everything else, so --photo is the width at which both are equally high. */
+.sheet.hero{padding:0;container:first/inline-size}
+.hero{--gap:42px;--in:52px;--top:28px;--k:.333;--t:234px}
+.hero-g{--photo:calc((var(--t) + var(--k)*(100cqi - 2*var(--in) - var(--gap)))/(1.3333 + var(--k)));--col:calc(100cqi - 2*var(--in) - var(--photo) - var(--gap));display:grid;grid-template-columns:minmax(0,1fr) var(--photo);column-gap:var(--gap);padding:0 var(--in)}
+/* the dark band behind the name and the upper part of the photo */
+.hero-g::before{content:"";grid-area:1/1/3/-1;margin:0 calc(-1*var(--in));border-radius:11px 11px 0 0;background:var(--dk)}
+h1{--ink:#fff;grid-area:1/1;padding-top:var(--top);font:800 min(64px,calc(var(--col)/7.6))/.95 var(--sans);letter-spacing:-.036em;color:#fff;white-space:nowrap}
+h1 .pre{display:block;margin-bottom:.17em;font-size:.46em;font-weight:500;letter-spacing:-.012em;color:var(--dk-fg2)}
+.tagline{grid-area:2/1;display:flex;justify-content:space-between;padding:17px 0 22px;font:650 min(18px,calc(var(--col)/31.9))/1.3 var(--sans);font-stretch:106%;color:#fff}
+.tagline li{display:flex;align-items:center;background:var(--dk);white-space:nowrap}
 .tagline li::before{content:"";flex:none;width:8px;height:8px;margin-right:9px;border-radius:2px;background:var(--lit)}
+.photo{position:relative;grid-area:1/2/4/3}
+.photo .frame{position:absolute;inset:var(--top) 0 0;border:6px solid #fff;border-radius:14px;background:#fff}
+.photo img{display:block;width:100%;height:100%;border-radius:9px;object-fit:contain;object-position:50% 100%}
+.photo .ring{inset:-6px;width:calc(100% + 12px);height:calc(100% + 12px)}
 /* The introduction is a straight-edged block. Its letters scale with the column (100cqi), so the
    lines break at the same words on every screen, at places where the last line is full as well.
    After changing the text, adjust the numbers after "100cqi/" (six here, one for print) until the
    last line is full again. */
-.about{margin:calc(var(--deep) + 26px) var(--in) 0;container-type:inline-size}
-.lead{margin:0;font-size:19px;font-size:calc(100cqi/45.6);line-height:1.6;color:var(--ink2);text-align:justify;text-align-last:justify}
+.about{grid-area:3/1;padding-top:20px;container-type:inline-size}
+.lead{margin:0;font-size:17px;font-size:calc(100cqi/33.2);line-height:1.56;color:var(--ink2);text-align:justify;text-align-last:justify}
 @media screen{
-  @container (max-width:759px){.lead{font-size:calc(100cqi/38.4)}}
-  @container (max-width:619px){.lead{font-size:calc(100cqi/32.9)}}
+  @container (min-width:640px){.lead{font-size:calc(100cqi/38.4)}}
+  @container (min-width:760px){.lead{font-size:calc(100cqi/45.6)}}
   @container (max-width:519px){.lead{font-size:calc(100cqi/28.82)}}
   @container (max-width:424px){.lead{font-size:calc(100cqi/23.18);line-height:1.55}}
 }
@@ -216,10 +218,10 @@ h1 .pre{display:block;margin-bottom:.2em;font-size:.36em;font-weight:500;letter-
   @container (max-width:368px){.lead{font-size:calc(100cqi/20.8);font-stretch:88%;line-height:1.6}}
 }
 /* the button below the introduction */
-.see{margin-top:22px;border-color:var(--dk);background:var(--dk);color:#fff}
+.see{margin-top:20px;border-color:var(--dk);background:var(--dk);color:#fff}
 .see:hover{border-color:var(--acc);background:var(--acc);color:#fff}
 /* basic information and qualities side by side; both end level */
-.two{display:grid;grid-template-columns:316px minmax(0,1fr);gap:0 44px;margin:32px var(--in) 0;padding:28px 0 40px;border-top:1px solid var(--line2)}
+.two{grid-column:1/-1;display:grid;grid-template-columns:316px minmax(0,1fr);gap:0 44px;margin-top:34px;padding:28px 0 40px;border-top:1px solid var(--line2)}
 .two>div{display:flex;flex-direction:column}
 .two h2{margin-bottom:16px;font:750 20px/1.2 var(--sans);font-stretch:104%;letter-spacing:-.012em}
 .info{flex:1;display:grid;grid-auto-rows:1fr;border:1px solid var(--line2);border-radius:8px;background:var(--card)}
@@ -857,32 +859,52 @@ h1 .pre{display:block;margin-bottom:.2em;font-size:.36em;font-weight:500;letter-
 
 /* first page on small laptops and tablets */
 @media screen and (min-width:660px) and (max-width:1279px){
-  .hero{--photo:clamp(176px,23vw,226px);--gap:clamp(22px,3vw,34px);--in:clamp(24px,3.6vw,44px)}
+  .hero{--gap:30px;--in:40px;--top:26px}
   .two{grid-template-columns:308px minmax(0,1fr);gap:0 32px}
   .info>div{grid-template-columns:82px minmax(0,1fr);gap:0 12px;padding:9px 14px}
   .quals{gap:18px 22px}
   .quals dt{font-size:16px;font-stretch:98%}
 }
+@media screen and (min-width:660px){
+  /* less room: eight lines beside the photo */
+  @container first (max-width:937px){
+    .hero-g{--k:.433;--t:230px}
+    .tagline{font-size:calc(var(--col)/28.6);font-stretch:92%}
+    .tagline li::before{margin-right:7px}
+  }
+  /* still less: the photo beside the name only, a little above the band; the introduction over the full width */
+  @container first (max-width:859px){
+    .hero-g{--photo:clamp(200px,29cqi,240px);--in:clamp(24px,4.4cqi,40px);--deep:20px;column-gap:26px}
+    h1{padding-top:22px;font-size:min(52px,calc(var(--col)/7.2))}
+    .tagline{flex-direction:column;justify-content:flex-start;gap:3px;padding:14px 0 22px;font-size:17px;font-stretch:106%}
+    .tagline li::before{margin-right:9px}
+    .photo{grid-area:1/2/3/3}
+    .photo .frame{inset:auto 0 calc(-1*var(--deep))}
+    .photo img{height:auto;aspect-ratio:3/4}
+    .about{grid-area:3/1/4/-1;padding-top:calc(var(--deep) + 24px)}
+  }
+}
 @media screen and (min-width:660px) and (max-width:959px){
-  .tagline{font-size:calc(var(--col)/28.6);font-stretch:92%}
-  .tagline li::before{margin-right:7px}
   .two{grid-template-columns:minmax(218px,.8fr) minmax(0,1.5fr);gap:0 26px}
   .info>div{grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:8px 14px}
   .quals{gap:16px 18px}
   .quals>div{padding-left:13px}
   .quals dt{font-size:15px;font-stretch:92%}
 }
-/* phones: photo and name side by side, everything else below each other */
+/* phones: the name above, the photo on the right below it, the three words on its left */
 @media screen and (max-width:659px){
-  .hero{--photo:clamp(118px,37vw,216px);--gap:18px;--in:20px;--deep:0px}
-  .band{padding:20px var(--in) 20px;border-radius:7px 7px 0 0}
-  .photo{grid-area:1/1;margin:0}
-  .photo .frame{border-width:5px}
+  .hero{--gap:14px;--in:20px;--top:20px;--deep:56px}
+  .hero-g{--photo:clamp(140px,66vw - 52px,290px)}
+  .hero-g::before{margin-bottom:calc(var(--deep) - 1px);border-radius:7px 7px 0 0}
+  h1{grid-area:1/1/2/-1;font-size:min(48px,calc((100cqi - 40px)/8.7))}
+  .tagline{grid-area:2/1;flex-direction:column;justify-content:center;gap:14px;padding:16px 0 calc(var(--deep) + 14px);font-size:clamp(14px,4.3vw,21px);line-height:1.22}
+  .tagline li{align-items:flex-start;white-space:normal}
+  .tagline li::before{margin:.36em 8px 0 0}
+  .photo{grid-area:2/2;margin-top:16px}
+  .photo .frame{position:relative;inset:auto;border-width:5px}
   .photo .ring{inset:-5px;width:calc(100% + 10px);height:calc(100% + 10px)}
-  h1{align-self:end;white-space:normal;font-size:calc(var(--col)/4.2);line-height:.92}
-  h1 .pre{margin-bottom:.36em;font-size:calc(var(--col)/9.2);line-height:1.1;letter-spacing:0;white-space:nowrap}      /* as wide as the word below it */
-  .tagline{grid-column:1/-1;margin-top:20px;font-size:calc(100cqi/28.6);font-stretch:92%}
-  .about{margin-top:22px}
+  .photo img{height:auto;aspect-ratio:3/4}
+  .about{grid-area:3/1/4/-1;padding-top:22px}
   .two{grid-template-columns:minmax(0,1fr);margin-top:26px;padding:22px 0 24px}
   .strong{margin-top:28px}
   .info{grid-auto-rows:auto}
@@ -890,10 +912,6 @@ h1 .pre{display:block;margin-bottom:.2em;font-size:.36em;font-weight:500;letter-
   .quals{grid-auto-rows:auto;gap:18px 20px}
 }
 @media screen and (max-width:479px){
-  /* two words below each other, so all three stand in one row */
-  .tagline{font-size:calc(100cqi/21.4);line-height:1.25}
-  .tagline li{align-items:flex-start;width:min-content;white-space:normal}
-  .tagline li::before{margin:.36em 7px 0 0}
   .see{width:100%}
   .quals{grid-template-columns:minmax(0,1fr);gap:16px}
   .info>div{grid-template-columns:82px minmax(0,1fr);gap:0 10px;padding:11px 12px}
@@ -916,15 +934,14 @@ h1 .pre{display:block;margin-bottom:.2em;font-size:.36em;font-weight:500;letter-
   #about,#skills,#projects{break-before:page}
   .sec-h{margin-bottom:20px;padding-bottom:12px}
   .sec-lead{margin-bottom:20px;font-size:15px}
-  .hero{--photo:176px;--gap:24px;--in:22px;--deep:12px}
-  .hero-g{margin-top:64px}
-  .band{padding:18px var(--in) 20px;border-radius:0}
-  .photo{margin-bottom:-20px}
+  .hero{--gap:28px;--in:22px;--top:20px}
+  .hero-g{--photo:232px}
+  .hero-g::before{border-radius:0}
   .photo .frame{outline:1px solid var(--line2)}
-  .tagline{margin-top:12px}
-  .about{margin:28px 0 0}
-  .lead{font-size:calc(100cqi/45.6)}
-  .two{grid-template-columns:222px minmax(0,1fr);gap:0 28px;margin:24px 0 0;padding:20px 0 0;break-inside:avoid}
+  h1{font-size:50px}
+  .tagline{padding:12px 0 20px;font-size:calc(var(--col)/28.6);font-stretch:92%}
+  .lead{font-size:calc(100cqi/28.82);line-height:1.5}
+  .two{grid-template-columns:222px minmax(0,1fr);gap:0 28px;margin-top:26px;padding:20px 0 0;break-inside:avoid}
   .info>div{grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:8px 14px}
   .quals{gap:16px 20px}
   .quals dt{font-size:15.5px;font-stretch:96%}
@@ -1085,17 +1102,15 @@ h1 .pre{display:block;margin-bottom:.2em;font-size:.36em;font-weight:500;letter-
     <!-- ===================== 1 · OVERVIEW ===================== -->
     <section id="home" class="sheet hero" aria-labelledby="name">
       <div class="hero-g">
-        <div class="band">
-          <figure class="photo">
-            <div class="frame"><img src="Fahim%27s%20website%20photo.jpg" alt="Portrait of Md. Nazmul Hossan Talukder Fahim" width="1086" height="1448" fetchpriority="high" decoding="async"><svg class="ring" aria-hidden="true" focusable="false"><rect class="wire" width="100%" height="100%" rx="14" pathLength="100"/><g class="light"><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:22;--o:0.06"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:19;--o:0.074"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:16.5;--o:0.092"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:14;--o:0.114"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:11.5;--o:0.143"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:9.5;--o:0.183"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:7.5;--o:0.245"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:5.5;--o:0.351"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:4;--o:0.542"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:2.8;--o:1.0"/></g></svg></div>
-          </figure>
-          <h1 id="name"><span class="pre">Md. Nazmul Hossan</span> Talukder Fahim</h1>
-          <ul class="tagline" aria-label="Focus">
-            <li>Shaping Signals</li>
-            <li>Powering Systems</li>
-            <li>Building Solutions</li>
-          </ul>
-        </div>
+        <h1 id="name"><span class="pre">Md. Nazmul Hossan</span> Talukder Fahim</h1>
+        <ul class="tagline" aria-label="Focus">
+          <li>Shaping Signals</li>
+          <li>Powering Systems</li>
+          <li>Building Solutions</li>
+        </ul>
+        <figure class="photo">
+          <div class="frame"><img src="Fahim%27s%20website%20photo.jpg" alt="Portrait of Md. Nazmul Hossan Talukder Fahim" width="1086" height="1448" fetchpriority="high" decoding="async"><svg class="ring" aria-hidden="true" focusable="false"><rect class="wire" width="100%" height="100%" rx="14" pathLength="100"/><g class="light"><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:22;--o:0.06"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:19;--o:0.074"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:16.5;--o:0.092"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:14;--o:0.114"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:11.5;--o:0.143"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:9.5;--o:0.183"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:7.5;--o:0.245"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:5.5;--o:0.351"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:4;--o:0.542"/><rect width="100%" height="100%" rx="14" pathLength="100" style="--l:2.8;--o:1.0"/></g></svg></div>
+        </figure>
         <div class="about">
           <p class="lead">An ambitious Electrical &amp; Electronic Engineering student driven by a passion for solving complex technical problems and creating innovative systems. Combines theoretical knowledge with simulation, measurement and hands-on work to build reliable, real-world solutions. Values precision, patience and persistence, and treats every setback as a chance to refine the design. Aspires to become an engineer whose work people can trust and whose innovations make daily life safer, smarter and more sustainable.</p>
           <a class="btn see" href="#projects">See my Projects<svg class="ico" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
@@ -1617,7 +1632,7 @@ h1 .pre{display:block;margin-bottom:.2em;font-size:.36em;font-weight:500;letter-
         setTimeout(() => { el.classList.remove('rv', 'in'); el.style.removeProperty('--d'); }, d + 1400);
       });
     }, { rootMargin: '0px 0px -8% 0px' });
-    $$('.basic, .quals>div, .sec-h, .sec-lead, .feat3 article, .rules-cap, .rules li, .revs>li, .sk-head, .sk-items li, .pwm, .parts .dl>div, .cn-big, .cn-p, .mailrow, .xf, .chan')
+    $$('.two>div, .sec-h, .sec-lead, .feat3 article, .rules-cap, .rules li, .revs>li, .sk-head, .sk-items li, .pwm, .parts .dl>div, .cn-big, .cn-p, .mailrow, .xf, .chan')
       .filter(el => !el.closest('#projects, #leadership') && el.getBoundingClientRect().top > innerHeight)
       .forEach(el => { el.classList.add('rv'); io.observe(el); });
   }
